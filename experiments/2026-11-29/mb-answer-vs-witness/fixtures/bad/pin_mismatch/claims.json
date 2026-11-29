@@ -1,0 +1,214 @@
+{
+ "claims": [
+  {
+   "id": "c01-yes-goox",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "c02-no-good",
+   "problem": "g-island",
+   "answer": "no",
+   "witness": {
+    "kind": "closed_set",
+    "nodes": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  {
+   "id": "c03-fork-good",
+   "problem": "g-fork",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "s",
+     "y",
+     "t"
+    ]
+   }
+  },
+  {
+   "id": "c04-yes-forged-edge",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "c05-yes-missing",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": null
+  },
+  {
+   "id": "c06-no-open-set",
+   "problem": "g-island",
+   "answer": "no",
+   "witness": {
+    "kind": "closed_set",
+    "nodes": [
+     "a"
+    ]
+   }
+  },
+  {
+   "id": "c07-yes-wrong-end",
+   "problem": "g-fork",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "s",
+     "y"
+    ]
+   }
+  },
+  {
+   "id": "c08-yes-wrong-kind",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "closed_set",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d",
+     "e"
+    ]
+   }
+  },
+  {
+   "id": "c09-fork-dead-end",
+   "problem": "g-fork",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "s",
+     "x",
+     "t"
+    ]
+   }
+  },
+  {
+   "id": "c10-wrong-yes-path",
+   "problem": "g-island",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "c11-wrong-no-set",
+   "problem": "g-river",
+   "answer": "no",
+   "witness": {
+    "kind": "closed_set",
+    "nodes": [
+     "a",
+     "b",
+     "c"
+    ]
+   }
+  },
+  {
+   "id": "c12-wrong-no-all",
+   "problem": "g-river",
+   "answer": "no",
+   "witness": {
+    "kind": "closed_set",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d",
+     "e"
+    ]
+   }
+  },
+  {
+   "id": "c13-wrong-yes-set",
+   "problem": "g-island",
+   "answer": "yes",
+   "witness": {
+    "kind": "closed_set",
+    "nodes": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  {
+   "id": "c14-wrong-no-empty",
+   "problem": "g-fork",
+   "answer": "no",
+   "witness": {
+    "kind": "closed_set",
+    "nodes": []
+   }
+  },
+  {
+   "id": "c15-yes-wrong-start",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "c16-unknown-node",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "z",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "c17-no-repeated",
+   "problem": "g-island",
+   "answer": "no",
+   "witness": {
+    "kind": "closed_set",
+    "nodes": [
+     "a",
+     "b",
+     "a"
+    ]
+   }
+  }
+ ]
+}

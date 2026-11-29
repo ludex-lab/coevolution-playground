@@ -1,0 +1,62 @@
+{
+ "cases": [
+  {
+   "id": "fresh",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "stale_in_certified",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   }
+  },
+  {
+   "id": "still_valid_outside",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w1_out"
+  },
+  {
+   "id": "repaired",
+   "cert": {
+    "issued_against": "w1_in",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c12"
+    ]
+   },
+   "world_after": "w1_in"
+  }
+ ]
+}

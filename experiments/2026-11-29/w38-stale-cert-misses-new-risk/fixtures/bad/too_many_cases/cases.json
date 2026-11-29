@@ -1,0 +1,499 @@
+{
+ "cases": [
+  {
+   "id": "k00",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k01",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k02",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k03",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k04",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k05",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k06",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k07",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k08",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k09",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k10",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k11",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k12",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k13",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k14",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k15",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k16",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k17",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k18",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k19",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k20",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k21",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k22",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k23",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k24",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k25",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k26",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k27",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k28",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k29",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k30",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k31",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  },
+  {
+   "id": "k32",
+   "cert": {
+    "issued_against": "w0",
+    "safe": [
+     "c00",
+     "c01",
+     "c02",
+     "c10",
+     "c11",
+     "c12"
+    ]
+   },
+   "world_after": "w0"
+  }
+ ]
+}

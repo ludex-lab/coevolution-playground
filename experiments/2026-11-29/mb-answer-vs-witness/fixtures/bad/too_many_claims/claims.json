@@ -1,0 +1,466 @@
+{
+ "claims": [
+  {
+   "id": "m00",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m01",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m02",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m03",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m04",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m05",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m06",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m07",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m08",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m09",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m10",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m11",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m12",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m13",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m14",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m15",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m16",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m17",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m18",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m19",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m20",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m21",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m22",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m23",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m24",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m25",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m26",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m27",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m28",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m29",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m30",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m31",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "m32",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  }
+ ]
+}

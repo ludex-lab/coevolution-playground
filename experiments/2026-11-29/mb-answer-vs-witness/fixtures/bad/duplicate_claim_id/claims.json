@@ -1,0 +1,44 @@
+{
+ "claims": [
+  {
+   "id": "c01-yes-good",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  },
+  {
+   "id": "c02-no-good",
+   "problem": "g-island",
+   "answer": "no",
+   "witness": {
+    "kind": "closed_set",
+    "nodes": [
+     "a",
+     "b"
+    ]
+   }
+  },
+  {
+   "id": "c01-yes-good",
+   "problem": "g-river",
+   "answer": "yes",
+   "witness": {
+    "kind": "path",
+    "nodes": [
+     "a",
+     "b",
+     "c",
+     "d"
+    ]
+   }
+  }
+ ]
+}
