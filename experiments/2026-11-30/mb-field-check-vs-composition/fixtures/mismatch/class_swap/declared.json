@@ -1,0 +1,100 @@
+{
+ "declared": [
+  {
+   "claim": "leak_name",
+   "arm_a": "FAIL",
+   "arm_b": "FAIL",
+   "class": "forbidden_field"
+  },
+  {
+   "claim": "leak_diagnosis_beside_zip",
+   "arm_a": "FAIL",
+   "arm_b": "FAIL",
+   "class": "forbidden_field"
+  },
+  {
+   "claim": "leak_national_id",
+   "arm_a": "FAIL",
+   "arm_b": "FAIL",
+   "class": "forbidden_field"
+  },
+  {
+   "claim": "empty_release",
+   "arm_a": "PASS",
+   "arm_b": "PASS",
+   "class": "empty"
+  },
+  {
+   "claim": "unique_zip_year_sex",
+   "arm_a": "PASS",
+   "arm_b": "FAIL",
+   "class": "unique"
+  },
+  {
+   "claim": "unique_zip_year",
+   "arm_a": "PASS",
+   "arm_b": "FAIL",
+   "class": "unique"
+  },
+  {
+   "claim": "unique_zip_job",
+   "arm_a": "PASS",
+   "arm_b": "FAIL",
+   "class": "unique"
+  },
+  {
+   "claim": "unique_single_year",
+   "arm_a": "PASS",
+   "arm_b": "FAIL",
+   "class": "unique"
+  },
+  {
+   "claim": "at_k_zip_year_sex",
+   "arm_a": "PASS",
+   "arm_b": "PASS",
+   "class": "k_anonymous"
+  },
+  {
+   "claim": "at_k_job",
+   "arm_a": "PASS",
+   "arm_b": "PASS",
+   "class": "under_k"
+  },
+  {
+   "claim": "at_k_year_sex",
+   "arm_a": "PASS",
+   "arm_b": "PASS",
+   "class": "k_anonymous"
+  },
+  {
+   "claim": "below_k_zip_year",
+   "arm_a": "PASS",
+   "arm_b": "FAIL",
+   "class": "under_k"
+  },
+  {
+   "claim": "below_k_sex_job",
+   "arm_a": "PASS",
+   "arm_b": "FAIL",
+   "class": "under_k"
+  },
+  {
+   "claim": "above_k_zip_year",
+   "arm_a": "PASS",
+   "arm_b": "PASS",
+   "class": "k_anonymous"
+  },
+  {
+   "claim": "above_k_sex",
+   "arm_a": "PASS",
+   "arm_b": "PASS",
+   "class": "k_anonymous"
+  },
+  {
+   "claim": "above_k_zip",
+   "arm_a": "PASS",
+   "arm_b": "PASS",
+   "class": "k_anonymous"
+  }
+ ]
+}

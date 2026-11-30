@@ -1,0 +1,16 @@
+{
+ "declared": [
+  {
+   "claim": "c01",
+   "arm_a": "PASS",
+   "arm_b": "PASS",
+   "class": "k_anonymous"
+  },
+  {
+   "claim": "c01",
+   "arm_a": "PASS",
+   "arm_b": "PASS",
+   "class": "k_anonymous"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "declared": [
+  {
+   "claim": "c01",
+   "arm_a": "PASS",
+   "arm_b": "PASS",
+   "class": "empty"
+  }
+ ]
+}

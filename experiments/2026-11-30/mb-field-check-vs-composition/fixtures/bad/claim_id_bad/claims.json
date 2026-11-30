@@ -1,0 +1,11 @@
+{
+ "claims": [
+  {
+   "id": "C 01",
+   "subject": "p01",
+   "fields": [
+    "zip"
+   ]
+  }
+ ]
+}

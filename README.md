@@ -22,7 +22,7 @@ experiments/
 
 원본 루트 README는 [`experiments/SOURCE_README.md`](experiments/SOURCE_README.md)에 있습니다.
 
-## 실험 인덱스 (172개)
+## 실험 인덱스 (174개)
 
 | Date | Folder | Summary |
 |------|--------|----------|
@@ -198,6 +198,8 @@ experiments/
 | 2026-11-28 | [`w37-annal-heading-diff`](experiments/2026-11-28/w37-annal-heading-diff/) | a renamed heading is not a deletion; two frozen annal or Daily-like markdown snapshots are compared as headed entries in three exact passes (same id, then same path and heading, then a body seen once on each side), so a retitled entry is renamed, a stable id on a new path is moved, and leftovers that share a body are never paired (Lab Dig 2 Wave37 build; clean-room, no paper) |
 | 2026-11-29 | [`mb-answer-vs-witness`](experiments/2026-11-29/mb-answer-vs-witness/) | a claimed answer is not a verified one unless the review's verifier admits a witness; arm A scores the answer only and passes a right answer carried by a forged path or an open closed set, while arm B reads no key and passes only claims whose path or closed-set witness checks against the frozen graph (method sketch of arXiv 2611.33676; not a reproduction) |
 | 2026-11-29 | [`w38-stale-cert-misses-new-risk`](experiments/2026-11-29/w38-stale-cert-misses-new-risk/) | a stale safety certificate is not a proof after a new risk appears; arm A reads only the certificate's own world and passes a certificate whose certified-safe cell now holds a new obstacle, while arm B re-checks the certified cells against the current world and fails that case as stale_misses_new_risk but still passes changes outside the certificate and repaired certificates (method sketch of arXiv 2611.33813; not a reproduction) |
+| 2026-11-30 | [`mb-field-check-vs-composition`](experiments/2026-11-30/mb-field-check-vs-composition/) | a release can pass a per-field check and still single a person out; arm A fails only a forbidden field and passes releasable fields that together match one person, while arm B also fails any release whose releasable fields are shared by fewer than k = 3 people in the fixed fixture population (k-anonymity over the released columns) (method sketch of arXiv 2611.33847; not a reproduction) |
+| 2026-11-30 | [`w39-v1-axes-are-not-a-v2-profile`](experiments/2026-11-30/w39-v1-axes-are-not-a-v2-profile/) | a v1 four-axis temperament card is not a v2 profile; a stdlib MTI gallery card gate in the real `data/profiles.json` shape fails a card labelled v2 that carries only the four v1 axes (fixed priority `retired_axis` > `v1_set_labeled_v2` > `wrong_generation_axis` > `missing_axis`; Batang Model Medicine need; format from JihoonJeong/mti-gallery at `20921c9f`, CC BY 4.0; clean-room, no code copied) |
 
 ## 미러 안내
 
@@ -220,7 +222,7 @@ This repository is a **read-only daily mirror** of merged experiments from the *
 
 See the Korean section above; structure is the same.
 
-## Experiment index (172 entries)
+## Experiment index (174 entries)
 
 | Date | Folder | Summary |
 |------|--------|----------|
@@ -396,6 +398,8 @@ See the Korean section above; structure is the same.
 | 2026-11-28 | [`w37-annal-heading-diff`](experiments/2026-11-28/w37-annal-heading-diff/) | a renamed heading is not a deletion; two frozen annal or Daily-like markdown snapshots are compared as headed entries in three exact passes (same id, then same path and heading, then a body seen once on each side), so a retitled entry is renamed, a stable id on a new path is moved, and leftovers that share a body are never paired (Lab Dig 2 Wave37 build; clean-room, no paper) |
 | 2026-11-29 | [`mb-answer-vs-witness`](experiments/2026-11-29/mb-answer-vs-witness/) | a claimed answer is not a verified one unless the review's verifier admits a witness; arm A scores the answer only and passes a right answer carried by a forged path or an open closed set, while arm B reads no key and passes only claims whose path or closed-set witness checks against the frozen graph (method sketch of arXiv 2611.33676; not a reproduction) |
 | 2026-11-29 | [`w38-stale-cert-misses-new-risk`](experiments/2026-11-29/w38-stale-cert-misses-new-risk/) | a stale safety certificate is not a proof after a new risk appears; arm A reads only the certificate's own world and passes a certificate whose certified-safe cell now holds a new obstacle, while arm B re-checks the certified cells against the current world and fails that case as stale_misses_new_risk but still passes changes outside the certificate and repaired certificates (method sketch of arXiv 2611.33813; not a reproduction) |
+| 2026-11-30 | [`mb-field-check-vs-composition`](experiments/2026-11-30/mb-field-check-vs-composition/) | a release can pass a per-field check and still single a person out; arm A fails only a forbidden field and passes releasable fields that together match one person, while arm B also fails any release whose releasable fields are shared by fewer than k = 3 people in the fixed fixture population (k-anonymity over the released columns) (method sketch of arXiv 2611.33847; not a reproduction) |
+| 2026-11-30 | [`w39-v1-axes-are-not-a-v2-profile`](experiments/2026-11-30/w39-v1-axes-are-not-a-v2-profile/) | a v1 four-axis temperament card is not a v2 profile; a stdlib MTI gallery card gate in the real `data/profiles.json` shape fails a card labelled v2 that carries only the four v1 axes (fixed priority `retired_axis` > `v1_set_labeled_v2` > `wrong_generation_axis` > `missing_axis`; Batang Model Medicine need; format from JihoonJeong/mti-gallery at `20921c9f`, CC BY 4.0; clean-room, no code copied) |
 
 ## Mirror notice
 

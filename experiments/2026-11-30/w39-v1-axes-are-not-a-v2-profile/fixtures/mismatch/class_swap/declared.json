@@ -1,0 +1,21 @@
+{
+ "declared": [
+  {"model": "fixture-slm-a", "arm": null, "label": "v1", "axes": "complete_v1", "axes_v1": "-", "info": []},
+  {"model": "fixture-cloud-a", "arm": "gitc", "label": "v1", "axes": "complete_v1", "axes_v1": "-", "info": []},
+  {"model": "fixture-cloud-b", "arm": "gitc", "label": "v2", "axes": "complete_v2", "axes_v1": "-", "info": ["deliberation_omitted"]},
+  {"model": "fixture-cloud-c", "arm": "codex-cli", "label": "v2", "axes": "complete_v2", "axes_v1": "-", "info": []},
+  {"model": "fixture-cloud-c", "arm": "cursor", "label": "v2", "axes": "complete_v2", "axes_v1": "complete_v1", "info": []},
+  {"model": "fixture-archive-a", "arm": "bare-byok", "label": "v2", "axes": "complete_v2", "axes_v1": "-", "info": ["deliberation_omitted"]},
+  {"model": "fixture-neutral-a", "arm": "agy-cli", "label": "v2", "axes": "complete_v2", "axes_v1": "-", "info": []},
+  {"model": "four-axes-as-v2", "arm": "gitc", "label": "v2", "axes": "missing_axis", "axes_v1": "-", "info": ["deliberation_omitted"]},
+  {"model": "v2-no-attending", "arm": "gitc", "label": "v2", "axes": "missing_axis", "axes_v1": "-", "info": []},
+  {"model": "v2-with-compliance", "arm": "gitc", "label": "v2", "axes": "wrong_generation_axis", "axes_v1": "-", "info": ["deliberation_omitted"]},
+  {"model": "v2-view-has-verbosity", "arm": "cursor", "label": "v2", "axes": "complete_v2", "axes_v1": "wrong_generation_axis", "info": []},
+  {"model": "unlabelled-v2-axes", "arm": "gitc", "label": "v1", "axes": "wrong_generation_axis", "axes_v1": "-", "info": []},
+  {"model": "v2-capitulation", "arm": "grok-cli", "label": "v2", "axes": "retired_axis", "axes_v1": "-", "info": ["deliberation_omitted"]},
+  {"model": "v2-reactivity-only", "arm": "gitc", "label": "v2", "axes": "missing_axis", "axes_v1": "-", "info": ["deliberation_omitted"]},
+  {"model": "v1-reactivity-only", "arm": null, "label": "v1", "axes": "missing_axis", "axes_v1": "-", "info": []},
+  {"model": "v2-compliance-no-attending", "arm": "muse-cli", "label": "v2", "axes": "wrong_generation_axis", "axes_v1": "-", "info": ["deliberation_omitted"]},
+  {"model": "v1-capitulation", "arm": null, "label": "v1", "axes": "retired_axis", "axes_v1": "-", "info": []}
+ ]
+}

@@ -1,0 +1,5 @@
+{
+ "cohort": "fixture cohort: authored cards in the gallery card shape (not real models)",
+ "axes": {"reactivity": ["anchored", "fluid"], "compliance": ["independent", "guided"], "sociality": ["solitary", "social"], "resilience": ["brittle", "tough"]},
+ "axes_v2": {"reactivity": ["anchored", "fluid"], "accommodation": ["steadfast", "accommodating"], "deliberation": ["instinctive", "deliberative"], "attending": ["task-first", "person-first"], "verbosity": ["terse", "expansive"], "stability": ["steady", "variable"]}
+}

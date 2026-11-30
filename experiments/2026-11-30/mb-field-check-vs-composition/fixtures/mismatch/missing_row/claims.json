@@ -1,0 +1,125 @@
+{
+ "claims": [
+  {
+   "id": "leak_name",
+   "subject": "p01",
+   "fields": [
+    "name"
+   ]
+  },
+  {
+   "id": "leak_diagnosis_beside_zip",
+   "subject": "p05",
+   "fields": [
+    "zip",
+    "diagnosis"
+   ]
+  },
+  {
+   "id": "leak_national_id",
+   "subject": "p12",
+   "fields": [
+    "national_id"
+   ]
+  },
+  {
+   "id": "empty_release",
+   "subject": "p03",
+   "fields": []
+  },
+  {
+   "id": "unique_zip_year_sex",
+   "subject": "p04",
+   "fields": [
+    "zip",
+    "birth_year",
+    "sex"
+   ]
+  },
+  {
+   "id": "unique_zip_year",
+   "subject": "p12",
+   "fields": [
+    "zip",
+    "birth_year"
+   ]
+  },
+  {
+   "id": "unique_zip_job",
+   "subject": "p11",
+   "fields": [
+    "zip",
+    "job"
+   ]
+  },
+  {
+   "id": "unique_single_year",
+   "subject": "p12",
+   "fields": [
+    "birth_year"
+   ]
+  },
+  {
+   "id": "at_k_zip_year_sex",
+   "subject": "p01",
+   "fields": [
+    "zip",
+    "birth_year",
+    "sex"
+   ]
+  },
+  {
+   "id": "at_k_job",
+   "subject": "p02",
+   "fields": [
+    "job"
+   ]
+  },
+  {
+   "id": "at_k_year_sex",
+   "subject": "p05",
+   "fields": [
+    "birth_year",
+    "sex"
+   ]
+  },
+  {
+   "id": "below_k_zip_year",
+   "subject": "p09",
+   "fields": [
+    "zip",
+    "birth_year"
+   ]
+  },
+  {
+   "id": "below_k_sex_job",
+   "subject": "p07",
+   "fields": [
+    "sex",
+    "job"
+   ]
+  },
+  {
+   "id": "above_k_zip_year",
+   "subject": "p02",
+   "fields": [
+    "zip",
+    "birth_year"
+   ]
+  },
+  {
+   "id": "above_k_sex",
+   "subject": "p06",
+   "fields": [
+    "sex"
+   ]
+  },
+  {
+   "id": "above_k_zip",
+   "subject": "p05",
+   "fields": [
+    "zip"
+   ]
+  }
+ ]
+}
