@@ -1,0 +1,38 @@
+{
+ "modules": [
+  {
+   "name": "zeta",
+   "declarations": [
+    "partial_sum"
+   ]
+  },
+  {
+   "name": "scratch",
+   "declarations": [
+    "probe"
+   ]
+  },
+  {
+   "name": "main_thm",
+   "declarations": [
+    "statement"
+   ]
+  }
+ ],
+ "uses": [
+  {
+   "user": "scratch.probe",
+   "used": "zeta.partial_sum"
+  },
+  {
+   "user": "main_thm.statement",
+   "used": "scratch.probe"
+  }
+ ],
+ "deleted_modules": [
+  "scratch"
+ ],
+ "roots": [
+  "main_thm.statement"
+ ]
+}

@@ -1,0 +1,664 @@
+{
+ "k": 3,
+ "policy": {
+  "name": "forbidden",
+  "national_id": "forbidden",
+  "diagnosis": "forbidden",
+  "zip": "releasable",
+  "birth_year": "releasable",
+  "sex": "releasable",
+  "job": "releasable"
+ },
+ "people": [
+  {
+   "id": "q00",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q01",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q02",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q03",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q04",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q05",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q06",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q07",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q08",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q09",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q10",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q11",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q12",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q13",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q14",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q15",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q16",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q17",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q18",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q19",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q20",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q21",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q22",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q23",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q24",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q25",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q26",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q27",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q28",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q29",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q30",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q31",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q32",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q33",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q34",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q35",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q36",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q37",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q38",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q39",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q40",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q41",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q42",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q43",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q44",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q45",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q46",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q47",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q48",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q49",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q50",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q51",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q52",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q53",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q54",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q55",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q56",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q57",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q58",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q59",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q60",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q61",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q62",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q63",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "q64",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  }
+ ]
+}

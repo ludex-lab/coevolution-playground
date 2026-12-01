@@ -1,0 +1,134 @@
+{
+ "k": 3,
+ "policy": {
+  "name": "forbidden",
+  "national_id": "forbidden",
+  "diagnosis": "forbidden",
+  "zip": "forbidden",
+  "birth_year": "forbidden",
+  "sex": "forbidden",
+  "job": "forbidden"
+ },
+ "people": [
+  {
+   "id": "p01",
+   "name": "Resident 01",
+   "national_id": "ID-0001",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "p02",
+   "name": "Resident 02",
+   "national_id": "ID-0002",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "teacher",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "p03",
+   "name": "Resident 03",
+   "national_id": "ID-0003",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "F",
+   "job": "nurse",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "p04",
+   "name": "Resident 04",
+   "national_id": "ID-0004",
+   "zip": "13001",
+   "birth_year": "1980",
+   "sex": "M",
+   "job": "clerk",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "p05",
+   "name": "Resident 05",
+   "national_id": "ID-0005",
+   "zip": "13001",
+   "birth_year": "1975",
+   "sex": "M",
+   "job": "clerk",
+   "diagnosis": "asthma"
+  },
+  {
+   "id": "p06",
+   "name": "Resident 06",
+   "national_id": "ID-0006",
+   "zip": "13002",
+   "birth_year": "1975",
+   "sex": "M",
+   "job": "clerk",
+   "diagnosis": "diabetes"
+  },
+  {
+   "id": "p07",
+   "name": "Resident 07",
+   "national_id": "ID-0007",
+   "zip": "13002",
+   "birth_year": "1975",
+   "sex": "M",
+   "job": "driver",
+   "diagnosis": "diabetes"
+  },
+  {
+   "id": "p08",
+   "name": "Resident 08",
+   "national_id": "ID-0008",
+   "zip": "13002",
+   "birth_year": "1975",
+   "sex": "F",
+   "job": "driver",
+   "diagnosis": "diabetes"
+  },
+  {
+   "id": "p09",
+   "name": "Resident 09",
+   "national_id": "ID-0009",
+   "zip": "13002",
+   "birth_year": "1990",
+   "sex": "F",
+   "job": "teacher",
+   "diagnosis": "migraine"
+  },
+  {
+   "id": "p10",
+   "name": "Resident 10",
+   "national_id": "ID-0010",
+   "zip": "13002",
+   "birth_year": "1990",
+   "sex": "F",
+   "job": "teacher",
+   "diagnosis": "migraine"
+  },
+  {
+   "id": "p11",
+   "name": "Resident 11",
+   "national_id": "ID-0011",
+   "zip": "13003",
+   "birth_year": "1990",
+   "sex": "M",
+   "job": "nurse",
+   "diagnosis": "migraine"
+  },
+  {
+   "id": "p12",
+   "name": "Resident 12",
+   "national_id": "ID-0012",
+   "zip": "13003",
+   "birth_year": "1985",
+   "sex": "M",
+   "job": "driver",
+   "diagnosis": "migraine"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "modules": [
+  {
+   "name": "m",
+   "declarations": [
+    "a"
+   ]
+  }
+ ],
+ "uses": [],
+ "deleted_modules": [],
+ "roots": [
+  [
+   [
+    [
+     [
+      [
+       "m.a"
+      ]
+     ]
+    ]
+   ]
+  ]
+ ]
+}

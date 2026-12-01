@@ -1,0 +1,38 @@
+{
+ "cells": [
+  "c00",
+  "c01",
+  "c02",
+  "c10",
+  "c11",
+  "c12",
+  "c20",
+  "c21",
+  "c22"
+ ],
+ "worlds": [
+  {
+   "id": "w0",
+   "follows": null,
+   "unsafe": [
+    "c22"
+   ]
+  },
+  {
+   "id": "w1_in",
+   "follows": "w0",
+   "unsafe": [
+    "c11",
+    "c22"
+   ]
+  },
+  {
+   "id": "w1_out",
+   "follows": "w9",
+   "unsafe": [
+    "c20",
+    "c22"
+   ]
+  }
+ ]
+}

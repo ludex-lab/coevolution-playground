@@ -1,0 +1,28 @@
+{
+ "declared": [
+  {
+   "case": "fresh",
+   "arm_a": "PASS",
+   "arm_b": "PASS",
+   "class": "repaired"
+  },
+  {
+   "case": "stale_in_certified",
+   "arm_a": "PASS",
+   "arm_b": "FAIL",
+   "class": "stale_misses_new_risk"
+  },
+  {
+   "case": "still_valid_outside",
+   "arm_a": "PASS",
+   "arm_b": "PASS",
+   "class": "still_valid_outside"
+  },
+  {
+   "case": "repaired",
+   "arm_a": "PASS",
+   "arm_b": "PASS",
+   "class": "fresh"
+  }
+ ]
+}

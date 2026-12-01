@@ -1,0 +1,170 @@
+{
+ "modules": [
+  {
+   "name": "primes",
+   "declarations": [
+    "sieve_step",
+    "sieve",
+    "prime_count",
+    "old_bound",
+    "bound",
+    "Bound",
+    "gcd_rec",
+    "leaf",
+    "legacy_hook"
+   ]
+  },
+  {
+   "name": "zeta",
+   "declarations": [
+    "euler_product",
+    "dirichlet_rec",
+    "partial_sum",
+    "even_aux",
+    "odd_aux",
+    "sieve",
+    "tail",
+    "Tail",
+    "probe_feed",
+    "tail_sum"
+   ]
+  },
+  {
+   "name": "scratch",
+   "declarations": [
+    "try_sum",
+    "try_helper",
+    "probe"
+   ]
+  },
+  {
+   "name": "legacy",
+   "declarations": [
+    "old_sum",
+    "bridge",
+    "core_step"
+   ]
+  },
+  {
+   "name": "scratchpad",
+   "declarations": [
+    "note"
+   ]
+  },
+  {
+   "name": "main_thm",
+   "declarations": [
+    "statement"
+   ]
+  }
+ ],
+ "uses": [
+  {
+   "user": "primes.sieve",
+   "used": "primes.sieve_step"
+  },
+  {
+   "user": "primes.sieve",
+   "used": "primes.prime_count"
+  },
+  {
+   "user": "primes.sieve",
+   "used": "zeta.sieve"
+  },
+  {
+   "user": "primes.gcd_rec",
+   "used": "primes.gcd_rec"
+  },
+  {
+   "user": "zeta.euler_product",
+   "used": "primes.sieve"
+  },
+  {
+   "user": "zeta.euler_product",
+   "used": "primes.prime_count"
+  },
+  {
+   "user": "zeta.euler_product",
+   "used": "zeta.dirichlet_rec"
+  },
+  {
+   "user": "zeta.euler_product",
+   "used": "zeta.Tail"
+  },
+  {
+   "user": "zeta.dirichlet_rec",
+   "used": "zeta.dirichlet_rec"
+  },
+  {
+   "user": "zeta.even_aux",
+   "used": "zeta.odd_aux"
+  },
+  {
+   "user": "zeta.odd_aux",
+   "used": "zeta.even_aux"
+  },
+  {
+   "user": "zeta.Tail",
+   "used": "zeta.tail"
+  },
+  {
+   "user": "scratch.try_sum",
+   "used": "zeta.partial_sum"
+  },
+  {
+   "user": "scratch.try_sum",
+   "used": "scratch.try_helper"
+  },
+  {
+   "user": "scratch.probe",
+   "used": "zeta.probe_feed"
+  },
+  {
+   "user": "legacy.old_sum",
+   "used": "legacy.old_sum"
+  },
+  {
+   "user": "legacy.old_sum",
+   "used": "primes.legacy_hook"
+  },
+  {
+   "user": "legacy.bridge",
+   "used": "legacy.core_step"
+  },
+  {
+   "user": "legacy.core_step",
+   "used": "primes.leaf"
+  },
+  {
+   "user": "scratchpad.note",
+   "used": "zeta.tail_sum"
+  },
+  {
+   "user": "main_thm.statement",
+   "used": "zeta.euler_product"
+  },
+  {
+   "user": "main_thm.statement",
+   "used": "primes.Bound"
+  },
+  {
+   "user": "main_thm.statement",
+   "used": "scratch.probe"
+  },
+  {
+   "user": "main_thm.statement",
+   "used": "legacy.bridge"
+  },
+  {
+   "user": "primes.sieve",
+   "used": "primes.BOUND"
+  }
+ ],
+ "deleted_modules": [
+  "scratch",
+  "legacy"
+ ],
+ "roots": [
+  "main_thm.statement"
+ ]
+}

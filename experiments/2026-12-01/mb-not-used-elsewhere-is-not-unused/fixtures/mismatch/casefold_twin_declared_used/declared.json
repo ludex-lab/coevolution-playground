@@ -1,0 +1,166 @@
+{
+ "declared": [
+  {
+   "decl": "primes.sieve_step",
+   "class": "same_module_use",
+   "arm_a": "deletable",
+   "arm_b": "still_used"
+  },
+  {
+   "decl": "primes.sieve",
+   "class": "cross_module_use",
+   "arm_a": "still_used",
+   "arm_b": "still_used"
+  },
+  {
+   "decl": "primes.prime_count",
+   "class": "cross_module_use",
+   "arm_a": "still_used",
+   "arm_b": "still_used"
+  },
+  {
+   "decl": "primes.old_bound",
+   "class": "unused",
+   "arm_a": "deletable",
+   "arm_b": "deletable"
+  },
+  {
+   "decl": "primes.bound",
+   "class": "cross_module_use",
+   "arm_a": "still_used",
+   "arm_b": "still_used"
+  },
+  {
+   "decl": "primes.Bound",
+   "class": "cross_module_use",
+   "arm_a": "still_used",
+   "arm_b": "still_used"
+  },
+  {
+   "decl": "primes.gcd_rec",
+   "class": "self_only",
+   "arm_a": "deletable",
+   "arm_b": "deletable"
+  },
+  {
+   "decl": "primes.leaf",
+   "class": "cross_module_use",
+   "arm_a": "still_used",
+   "arm_b": "still_used"
+  },
+  {
+   "decl": "primes.legacy_hook",
+   "class": "deleted_module_only",
+   "arm_a": "still_used",
+   "arm_b": "deletable"
+  },
+  {
+   "decl": "zeta.euler_product",
+   "class": "cross_module_use",
+   "arm_a": "still_used",
+   "arm_b": "still_used"
+  },
+  {
+   "decl": "zeta.dirichlet_rec",
+   "class": "same_module_use",
+   "arm_a": "deletable",
+   "arm_b": "still_used"
+  },
+  {
+   "decl": "zeta.partial_sum",
+   "class": "deleted_module_only",
+   "arm_a": "still_used",
+   "arm_b": "deletable"
+  },
+  {
+   "decl": "zeta.even_aux",
+   "class": "same_module_use",
+   "arm_a": "deletable",
+   "arm_b": "still_used"
+  },
+  {
+   "decl": "zeta.odd_aux",
+   "class": "same_module_use",
+   "arm_a": "deletable",
+   "arm_b": "still_used"
+  },
+  {
+   "decl": "zeta.sieve",
+   "class": "cross_module_use",
+   "arm_a": "still_used",
+   "arm_b": "still_used"
+  },
+  {
+   "decl": "zeta.tail",
+   "class": "same_module_use",
+   "arm_a": "deletable",
+   "arm_b": "still_used"
+  },
+  {
+   "decl": "zeta.Tail",
+   "class": "same_module_use",
+   "arm_a": "deletable",
+   "arm_b": "still_used"
+  },
+  {
+   "decl": "zeta.probe_feed",
+   "class": "cross_module_use",
+   "arm_a": "still_used",
+   "arm_b": "still_used"
+  },
+  {
+   "decl": "zeta.tail_sum",
+   "class": "cross_module_use",
+   "arm_a": "still_used",
+   "arm_b": "still_used"
+  },
+  {
+   "decl": "scratch.try_sum",
+   "class": "unused",
+   "arm_a": "deletable",
+   "arm_b": "deletable"
+  },
+  {
+   "decl": "scratch.try_helper",
+   "class": "deleted_module_only",
+   "arm_a": "deletable",
+   "arm_b": "deletable"
+  },
+  {
+   "decl": "scratch.probe",
+   "class": "cross_module_use",
+   "arm_a": "still_used",
+   "arm_b": "still_used"
+  },
+  {
+   "decl": "legacy.old_sum",
+   "class": "self_only",
+   "arm_a": "deletable",
+   "arm_b": "deletable"
+  },
+  {
+   "decl": "legacy.bridge",
+   "class": "cross_module_use",
+   "arm_a": "still_used",
+   "arm_b": "still_used"
+  },
+  {
+   "decl": "legacy.core_step",
+   "class": "same_module_use",
+   "arm_a": "deletable",
+   "arm_b": "still_used"
+  },
+  {
+   "decl": "scratchpad.note",
+   "class": "unused",
+   "arm_a": "deletable",
+   "arm_b": "deletable"
+  },
+  {
+   "decl": "main_thm.statement",
+   "class": "root",
+   "arm_a": "still_used",
+   "arm_b": "still_used"
+  }
+ ]
+}

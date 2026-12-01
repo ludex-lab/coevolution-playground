@@ -22,7 +22,7 @@ experiments/
 
 원본 루트 README는 [`experiments/SOURCE_README.md`](experiments/SOURCE_README.md)에 있습니다.
 
-## 실험 인덱스 (174개)
+## 실험 인덱스 (176개)
 
 | Date | Folder | Summary |
 |------|--------|----------|
@@ -200,6 +200,8 @@ experiments/
 | 2026-11-29 | [`w38-stale-cert-misses-new-risk`](experiments/2026-11-29/w38-stale-cert-misses-new-risk/) | a stale safety certificate is not a proof after a new risk appears; arm A reads only the certificate's own world and passes a certificate whose certified-safe cell now holds a new obstacle, while arm B re-checks the certified cells against the current world and fails that case as stale_misses_new_risk but still passes changes outside the certificate and repaired certificates (method sketch of arXiv 2611.33813; not a reproduction) |
 | 2026-11-30 | [`mb-field-check-vs-composition`](experiments/2026-11-30/mb-field-check-vs-composition/) | a release can pass a per-field check and still single a person out; arm A fails only a forbidden field and passes releasable fields that together match one person, while arm B also fails any release whose releasable fields are shared by fewer than k = 3 people in the fixed fixture population (k-anonymity over the released columns) (method sketch of arXiv 2611.33847; not a reproduction) |
 | 2026-11-30 | [`w39-v1-axes-are-not-a-v2-profile`](experiments/2026-11-30/w39-v1-axes-are-not-a-v2-profile/) | a v1 four-axis temperament card is not a v2 profile; a stdlib MTI gallery card gate in the real `data/profiles.json` shape fails a card labelled v2 that carries only the four v1 axes (fixed priority `retired_axis` > `v1_set_labeled_v2` > `wrong_generation_axis` > `missing_axis`; Batang Model Medicine need; format from JihoonJeong/mti-gallery at `20921c9f`, CC BY 4.0; clean-room, no code copied) |
+| 2026-12-01 | [`mb-not-used-elsewhere-is-not-unused`](experiments/2026-12-01/mb-not-used-elsewhere-is-not-unused/) | not used elsewhere is not unused; arm A marks a declaration deletable when no other module refers to it, while arm B reads the full use-index including same-module uses, self-only exclusion, and held declarations inside deleted modules (method sketch of arXiv 2611.37167; not a reproduction) |
+| 2026-12-01 | [`w40-fold-171-172-lows`](experiments/2026-12-01/w40-fold-171-172-lows/) | fold of #171 and #172, not a new experiment; self-contained `stale-cert/` and `field-check/` suites close five deferred review items (world_after trap, no shared intersection in classify vs arm B, no unreachable cert_already_unsafe branch, exact field names, measured arm C at l=2) without changing the merged #171 and #172 folders |
 
 ## 미러 안내
 
@@ -222,7 +224,7 @@ This repository is a **read-only daily mirror** of merged experiments from the *
 
 See the Korean section above; structure is the same.
 
-## Experiment index (174 entries)
+## Experiment index (176 entries)
 
 | Date | Folder | Summary |
 |------|--------|----------|
@@ -400,6 +402,8 @@ See the Korean section above; structure is the same.
 | 2026-11-29 | [`w38-stale-cert-misses-new-risk`](experiments/2026-11-29/w38-stale-cert-misses-new-risk/) | a stale safety certificate is not a proof after a new risk appears; arm A reads only the certificate's own world and passes a certificate whose certified-safe cell now holds a new obstacle, while arm B re-checks the certified cells against the current world and fails that case as stale_misses_new_risk but still passes changes outside the certificate and repaired certificates (method sketch of arXiv 2611.33813; not a reproduction) |
 | 2026-11-30 | [`mb-field-check-vs-composition`](experiments/2026-11-30/mb-field-check-vs-composition/) | a release can pass a per-field check and still single a person out; arm A fails only a forbidden field and passes releasable fields that together match one person, while arm B also fails any release whose releasable fields are shared by fewer than k = 3 people in the fixed fixture population (k-anonymity over the released columns) (method sketch of arXiv 2611.33847; not a reproduction) |
 | 2026-11-30 | [`w39-v1-axes-are-not-a-v2-profile`](experiments/2026-11-30/w39-v1-axes-are-not-a-v2-profile/) | a v1 four-axis temperament card is not a v2 profile; a stdlib MTI gallery card gate in the real `data/profiles.json` shape fails a card labelled v2 that carries only the four v1 axes (fixed priority `retired_axis` > `v1_set_labeled_v2` > `wrong_generation_axis` > `missing_axis`; Batang Model Medicine need; format from JihoonJeong/mti-gallery at `20921c9f`, CC BY 4.0; clean-room, no code copied) |
+| 2026-12-01 | [`mb-not-used-elsewhere-is-not-unused`](experiments/2026-12-01/mb-not-used-elsewhere-is-not-unused/) | not used elsewhere is not unused; arm A marks a declaration deletable when no other module refers to it, while arm B reads the full use-index including same-module uses, self-only exclusion, and held declarations inside deleted modules (method sketch of arXiv 2611.37167; not a reproduction) |
+| 2026-12-01 | [`w40-fold-171-172-lows`](experiments/2026-12-01/w40-fold-171-172-lows/) | fold of #171 and #172, not a new experiment; self-contained `stale-cert/` and `field-check/` suites close five deferred review items (world_after trap, no shared intersection in classify vs arm B, no unreachable cert_already_unsafe branch, exact field names, measured arm C at l=2) without changing the merged #171 and #172 folders |
 
 ## Mirror notice
 

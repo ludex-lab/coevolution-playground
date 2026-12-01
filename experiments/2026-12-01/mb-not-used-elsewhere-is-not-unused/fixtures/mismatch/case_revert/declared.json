@@ -1,0 +1,22 @@
+{
+ "declared": [
+  {
+   "decl": "zeta.partial_sum",
+   "class": "deleted_module_only",
+   "arm_a": "still_used",
+   "arm_b": "deletable"
+  },
+  {
+   "decl": "scratch.probe",
+   "class": "cross_module_use",
+   "arm_a": "still_used",
+   "arm_b": "still_used"
+  },
+  {
+   "decl": "main_thm.statement",
+   "class": "root",
+   "arm_a": "still_used",
+   "arm_b": "still_used"
+  }
+ ]
+}
