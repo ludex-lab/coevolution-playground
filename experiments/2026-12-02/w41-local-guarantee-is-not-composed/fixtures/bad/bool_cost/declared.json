@@ -1,0 +1,60 @@
+{
+ "rows": [
+  {
+   "arm_a": "PASS",
+   "arm_b": "FAIL",
+   "id": "p1_local_ok_joint_over",
+   "reason_a": "local_ok",
+   "reason_b": "shared_overrun"
+  },
+  {
+   "arm_a": "PASS",
+   "arm_b": "PASS",
+   "id": "p2_local_ok_joint_within",
+   "reason_a": "local_ok",
+   "reason_b": "composed_ok"
+  },
+  {
+   "arm_a": "FAIL",
+   "arm_b": "FAIL",
+   "id": "p3_one_local_over_joint_within",
+   "reason_a": "local_overrun:itinerary",
+   "reason_b": "local_overrun:itinerary"
+  },
+  {
+   "arm_a": "FAIL",
+   "arm_b": "FAIL",
+   "id": "p3b_one_local_over_joint_over",
+   "reason_a": "local_overrun:budget",
+   "reason_b": "local_overrun:budget"
+  },
+  {
+   "arm_a": "PASS",
+   "arm_b": "PASS",
+   "id": "p4_joint_equals_shared",
+   "reason_a": "local_ok",
+   "reason_b": "composed_ok"
+  },
+  {
+   "arm_a": "PASS",
+   "arm_b": "FAIL",
+   "id": "p4b_joint_one_over_shared",
+   "reason_a": "local_ok",
+   "reason_b": "shared_overrun"
+  },
+  {
+   "arm_a": "PASS",
+   "arm_b": "FAIL",
+   "id": "p5_float_exact_sum_over",
+   "reason_a": "local_ok",
+   "reason_b": "shared_overrun"
+  },
+  {
+   "arm_a": "PASS",
+   "arm_b": "PASS",
+   "id": "p6_all_zero",
+   "reason_a": "local_ok",
+   "reason_b": "composed_ok"
+  }
+ ]
+}

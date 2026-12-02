@@ -1,0 +1,8 @@
+{
+ "tasks": [
+  {"name": "bag_colors", "options": ["red", "green", "blue"], "items": [{"id": "i01", "gold": "red"}, {"id": "i02", "gold": "green"}, {"id": "i03", "gold": "red"}, {"id": "i04", "gold": "blue"}, {"id": "i05", "gold": "red"}, {"id": "i06", "gold": "green"}, {"id": "i07", "gold": "red"}, {"id": "i08", "gold": "blue"}, {"id": "i09", "gold": "green"}, {"id": "i10", "gold": "red"}]},
+  {"name": "yes_no", "options": ["yes", "no"], "items": [{"id": "i01", "gold": "yes"}, {"id": "i02", "gold": "no"}, {"id": "i03", "gold": "yes"}, {"id": "i04", "gold": "yes"}, {"id": "i05", "gold": "no"}, {"id": "i06", "gold": "yes"}, {"id": "i07", "gold": "no"}, {"id": "i08", "gold": "yes"}, {"id": "i09", "gold": "yes"}, {"id": "i10", "gold": "no"}]},
+  {"name": "even_split", "options": ["left", "right"], "items": [{"id": "i01", "gold": "left"}, {"id": "i02", "gold": "right"}, {"id": "i03", "gold": "left"}, {"id": "i04", "gold": "right"}, {"id": "i05", "gold": "right"}, {"id": "i06", "gold": "left"}]}
+ ],
+ "runs": []
+}

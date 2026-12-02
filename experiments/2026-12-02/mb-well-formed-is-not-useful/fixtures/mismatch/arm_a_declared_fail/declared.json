@@ -1,0 +1,23 @@
+{
+ "rows": [
+  {"run": "inverted/r1", "class": "below_base_rate", "arm_a": "FAIL", "arm_b": "FAIL"},
+  {"run": "useful/r1", "class": "beats_base_rate", "arm_a": "PASS", "arm_b": "PASS"},
+  {"run": "useful/r2", "class": "beats_base_rate", "arm_a": "PASS", "arm_b": "PASS"},
+  {"run": "hosted_flip/r1", "class": "type_reversal", "arm_a": "PASS", "arm_b": "FAIL"},
+  {"run": "hosted_flip/r2", "class": "type_reversal", "arm_a": "PASS", "arm_b": "FAIL"},
+  {"run": "hosted_flip/r3", "class": "below_base_rate", "arm_a": "PASS", "arm_b": "FAIL"},
+  {"run": "half_good/r1", "class": "beats_base_rate", "arm_a": "PASS", "arm_b": "PASS"},
+  {"run": "half_bad/r1", "class": "below_base_rate", "arm_a": "PASS", "arm_b": "FAIL"},
+  {"run": "loose_bool/r1", "class": "beats_base_rate", "arm_a": "PASS", "arm_b": "PASS"},
+  {"run": "twin/r1", "class": "beats_base_rate", "arm_a": "PASS", "arm_b": "PASS"},
+  {"run": "Twin/r1", "class": "beats_base_rate", "arm_a": "PASS", "arm_b": "PASS"},
+  {"run": "task_hop/r1", "class": "beats_base_rate", "arm_a": "PASS", "arm_b": "PASS"},
+  {"run": "steady/r1", "class": "beats_base_rate", "arm_a": "PASS", "arm_b": "PASS"},
+  {"run": "steady/r2", "class": "beats_base_rate", "arm_a": "PASS", "arm_b": "PASS"},
+  {"run": "edge/r1", "class": "below_base_rate", "arm_a": "PASS", "arm_b": "FAIL"},
+  {"run": "tie_sys/r1", "class": "at_base_rate", "arm_a": "PASS", "arm_b": "FAIL"},
+  {"run": "task_hop/r2", "class": "beats_base_rate", "arm_a": "PASS", "arm_b": "PASS"},
+  {"run": "flat/r1", "class": "beats_base_rate", "arm_a": "PASS", "arm_b": "PASS"},
+  {"run": "even/r1", "class": "beats_base_rate", "arm_a": "PASS", "arm_b": "PASS"}
+ ]
+}

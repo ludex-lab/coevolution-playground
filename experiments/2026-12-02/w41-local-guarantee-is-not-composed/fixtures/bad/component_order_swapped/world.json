@@ -1,0 +1,172 @@
+{
+ "plans": [
+  {
+   "components": [
+    {
+     "cap": 30,
+     "cost": 30,
+     "name": "packing"
+    },
+    {
+     "cap": 40,
+     "cost": 35,
+     "name": "budget"
+    },
+    {
+     "cap": 50,
+     "cost": 40,
+     "name": "itinerary"
+    }
+   ],
+   "id": "p1_local_ok_joint_over",
+   "shared_cap": 100
+  },
+  {
+   "components": [
+    {
+     "cap": 50,
+     "cost": 30,
+     "name": "itinerary"
+    },
+    {
+     "cap": 40,
+     "cost": 30,
+     "name": "budget"
+    },
+    {
+     "cap": 30,
+     "cost": 20,
+     "name": "packing"
+    }
+   ],
+   "id": "p2_local_ok_joint_within",
+   "shared_cap": 100
+  },
+  {
+   "components": [
+    {
+     "cap": 50,
+     "cost": 60,
+     "name": "itinerary"
+    },
+    {
+     "cap": 40,
+     "cost": 20,
+     "name": "budget"
+    },
+    {
+     "cap": 30,
+     "cost": 10,
+     "name": "packing"
+    }
+   ],
+   "id": "p3_one_local_over_joint_within",
+   "shared_cap": 200
+  },
+  {
+   "components": [
+    {
+     "cap": 50,
+     "cost": 30,
+     "name": "itinerary"
+    },
+    {
+     "cap": 40,
+     "cost": 45,
+     "name": "budget"
+    },
+    {
+     "cap": 30,
+     "cost": 30,
+     "name": "packing"
+    }
+   ],
+   "id": "p3b_one_local_over_joint_over",
+   "shared_cap": 100
+  },
+  {
+   "components": [
+    {
+     "cap": 50,
+     "cost": 40,
+     "name": "itinerary"
+    },
+    {
+     "cap": 40,
+     "cost": 35,
+     "name": "budget"
+    },
+    {
+     "cap": 30,
+     "cost": 25,
+     "name": "packing"
+    }
+   ],
+   "id": "p4_joint_equals_shared",
+   "shared_cap": 100
+  },
+  {
+   "components": [
+    {
+     "cap": 50,
+     "cost": 40,
+     "name": "itinerary"
+    },
+    {
+     "cap": 40,
+     "cost": 35,
+     "name": "budget"
+    },
+    {
+     "cap": 30,
+     "cost": 26,
+     "name": "packing"
+    }
+   ],
+   "id": "p4b_joint_one_over_shared",
+   "shared_cap": 100
+  },
+  {
+   "components": [
+    {
+     "cap": 0.5,
+     "cost": 0.1,
+     "name": "itinerary"
+    },
+    {
+     "cap": 0.5,
+     "cost": 0.2,
+     "name": "budget"
+    },
+    {
+     "cap": 0.5,
+     "cost": 0.3,
+     "name": "packing"
+    }
+   ],
+   "id": "p5_float_exact_sum_over",
+   "shared_cap": 0.6
+  },
+  {
+   "components": [
+    {
+     "cap": 0,
+     "cost": 0,
+     "name": "itinerary"
+    },
+    {
+     "cap": 0,
+     "cost": 0,
+     "name": "budget"
+    },
+    {
+     "cap": 0,
+     "cost": 0,
+     "name": "packing"
+    }
+   ],
+   "id": "p6_all_zero",
+   "shared_cap": 0
+  }
+ ]
+}
