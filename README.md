@@ -22,7 +22,7 @@ experiments/
 
 원본 루트 README는 [`experiments/SOURCE_README.md`](experiments/SOURCE_README.md)에 있습니다.
 
-## 실험 인덱스 (176개)
+## 실험 인덱스 (178개)
 
 | Date | Folder | Summary |
 |------|--------|----------|
@@ -204,6 +204,8 @@ experiments/
 | 2026-12-01 | [`w40-fold-171-172-lows`](experiments/2026-12-01/w40-fold-171-172-lows/) | fold of #171 and #172, not a new experiment; self-contained `stale-cert/` and `field-check/` suites close five deferred review items (world_after trap, no shared intersection in classify vs arm B, no unreachable cert_already_unsafe branch, exact field names, measured arm C at l=2) without changing the merged #171 and #172 folders |
 | 2026-12-02 | [`mb-well-formed-is-not-useful`](experiments/2026-12-02/mb-well-formed-is-not-useful/) | a typed probability can pass every form check and still decide worse than the base rate; arm A checks form only (exact types, finite, in [0, 1], a Choice summing to 1 within 1e-06), while arm B scores the question type the run acts on against the gold and an always-majority base-rate policy (exactly matching the base rate fails) and fails a run whose better question type reverses between runs of the same system name on the same task (method sketch of arXiv 2611.40528; not a reproduction) |
 | 2026-12-02 | [`w41-local-guarantee-is-not-composed`](experiments/2026-12-02/w41-local-guarantee-is-not-composed/) | three components can each stay within their own cap and still overrun the one budget they share; arm A checks each component against its own cap only and never sums, while arm B also compares the exact joint total with the shared cap (over means strictly greater; a total exactly at the cap is within) and fails `shared_overrun` (method sketch of arXiv 2611.39149; not a reproduction) |
+| 2026-12-03 | [`mb-higher-score-is-not-a-grade`](experiments/2026-12-03/mb-higher-score-is-not-a-grade/) | the same reference and candidate can be valid under one wording and invalid under another, and a higher verifier score on the valid side is not a correct grade; arm A passes when the valid side scores higher or one side's grade looks right alone, while arm B passes only when the grade is right on both wordings at the default threshold (exactly at threshold rejects) and numerals are read in the requested base, flagging hex pairs a naive decimal read accepts (method sketch of arXiv 2612.00605; not a reproduction) |
+| 2026-12-03 | [`w42-numerically-correct-is-not-justified-precision`](experiments/2026-12-03/w42-numerically-correct-is-not-justified-precision/) | an answer can be numerically correct and still report more digits than measured inputs justify; arm A checks only that the reported value equals the exact result rounded at its last written digit, while arm B caps digits (fewest significant figures for mul/div, fewest decimal places for add/sub, exact inputs set no cap) and fails `false_precision` or escalates ambiguous trailing zeros (method sketch of arXiv 2612.02818; not a reproduction) |
 
 ## 미러 안내
 
@@ -226,7 +228,7 @@ This repository is a **read-only daily mirror** of merged experiments from the *
 
 See the Korean section above; structure is the same.
 
-## Experiment index (176 entries)
+## Experiment index (178 entries)
 
 | Date | Folder | Summary |
 |------|--------|----------|
@@ -408,6 +410,8 @@ See the Korean section above; structure is the same.
 | 2026-12-01 | [`w40-fold-171-172-lows`](experiments/2026-12-01/w40-fold-171-172-lows/) | fold of #171 and #172, not a new experiment; self-contained `stale-cert/` and `field-check/` suites close five deferred review items (world_after trap, no shared intersection in classify vs arm B, no unreachable cert_already_unsafe branch, exact field names, measured arm C at l=2) without changing the merged #171 and #172 folders |
 | 2026-12-02 | [`mb-well-formed-is-not-useful`](experiments/2026-12-02/mb-well-formed-is-not-useful/) | a typed probability can pass every form check and still decide worse than the base rate; arm A checks form only (exact types, finite, in [0, 1], a Choice summing to 1 within 1e-06), while arm B scores the question type the run acts on against the gold and an always-majority base-rate policy (exactly matching the base rate fails) and fails a run whose better question type reverses between runs of the same system name on the same task (method sketch of arXiv 2611.40528; not a reproduction) |
 | 2026-12-02 | [`w41-local-guarantee-is-not-composed`](experiments/2026-12-02/w41-local-guarantee-is-not-composed/) | three components can each stay within their own cap and still overrun the one budget they share; arm A checks each component against its own cap only and never sums, while arm B also compares the exact joint total with the shared cap (over means strictly greater; a total exactly at the cap is within) and fails `shared_overrun` (method sketch of arXiv 2611.39149; not a reproduction) |
+| 2026-12-03 | [`mb-higher-score-is-not-a-grade`](experiments/2026-12-03/mb-higher-score-is-not-a-grade/) | the same reference and candidate can be valid under one wording and invalid under another, and a higher verifier score on the valid side is not a correct grade; arm A passes when the valid side scores higher or one side's grade looks right alone, while arm B passes only when the grade is right on both wordings at the default threshold (exactly at threshold rejects) and numerals are read in the requested base, flagging hex pairs a naive decimal read accepts (method sketch of arXiv 2612.00605; not a reproduction) |
+| 2026-12-03 | [`w42-numerically-correct-is-not-justified-precision`](experiments/2026-12-03/w42-numerically-correct-is-not-justified-precision/) | an answer can be numerically correct and still report more digits than measured inputs justify; arm A checks only that the reported value equals the exact result rounded at its last written digit, while arm B caps digits (fewest significant figures for mul/div, fewest decimal places for add/sub, exact inputs set no cap) and fails `false_precision` or escalates ambiguous trailing zeros (method sketch of arXiv 2612.02818; not a reproduction) |
 
 ## Mirror notice
 

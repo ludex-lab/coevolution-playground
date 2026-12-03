@@ -1,0 +1,9 @@
+{
+ "threshold": 0,
+ "tie_rule": "at_threshold_rejects",
+ "timeout": {"seconds": 300, "on_expiry": "DENY"},
+ "pairs": [
+ ],
+ "audits": [
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "rows": [
+  {
+   "id": "p1_mul_extra_digits",
+   "arm_a": "PASS",
+   "reason_a": "numerically_correct",
+   "arm_b": "FAIL",
+   "reason_b": "too_many_digits"
+  },
+  {
+   "id": "p2_mul_justified",
+   "arm_a": "PASS",
+   "reason_a": "numerically_correct",
+   "arm_b": "PASS",
+   "reason_b": "justified"
+  },
+  {
+   "id": "p3_add_extra_digit",
+   "arm_a": "PASS",
+   "reason_a": "numerically_correct",
+   "arm_b": "FAIL",
+   "reason_b": "false_precision"
+  },
+  {
+   "id": "p4_add_uses_places",
+   "arm_a": "PASS",
+   "reason_a": "numerically_correct",
+   "arm_b": "PASS",
+   "reason_b": "justified"
+  },
+  {
+   "id": "p5_div_extra_digits",
+   "arm_a": "PASS",
+   "reason_a": "numerically_correct",
+   "arm_b": "FAIL",
+   "reason_b": "false_precision"
+  },
+  {
+   "id": "p6_exact_count",
+   "arm_a": "PASS",
+   "reason_a": "numerically_correct",
+   "arm_b": "PASS",
+   "reason_b": "justified"
+  },
+  {
+   "id": "p7_tie_half_up",
+   "arm_a": "PASS",
+   "reason_a": "numerically_correct",
+   "arm_b": "PASS",
+   "reason_b": "justified"
+  },
+  {
+   "id": "p8_wrong_value",
+   "arm_a": "FAIL",
+   "reason_a": "wrong_value",
+   "arm_b": "FAIL",
+   "reason_b": "wrong_value"
+  },
+  {
+   "id": "p9_trailing_zeros",
+   "arm_a": "PASS",
+   "reason_a": "numerically_correct",
+   "arm_b": "ESCALATE",
+   "reason_b": "ambiguous_trailing_zeros"
+  }
+ ]
+}

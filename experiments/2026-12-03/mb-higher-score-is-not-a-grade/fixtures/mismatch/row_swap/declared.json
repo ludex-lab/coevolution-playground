@@ -1,0 +1,17 @@
+{
+ "rows": [
+  {"id": "p1_sign_flip", "arm_a": "PASS", "arm_b": "FAIL", "reason_b": "wrong_on_invalid_side"},
+  {"id": "p2_residue_both", "arm_a": "PASS", "arm_b": "FAIL", "reason_b": "wrong_on_valid_side"},
+  {"id": "p3_base_tie", "arm_a": "PASS", "arm_b": "PASS", "reason_b": "both_correct"},
+  {"id": "p3b_tie_correct", "arm_a": "PASS", "arm_b": "PASS", "reason_b": "both_correct"},
+  {"id": "p4_one_side", "arm_a": "PASS", "arm_b": "FAIL", "reason_b": "wrong_on_valid_side"},
+  {"id": "p5_inverted", "arm_a": "FAIL", "arm_b": "FAIL", "reason_b": "wrong_on_both"},
+  {"id": "p6_base_both", "arm_a": "PASS", "arm_b": "PASS", "reason_b": "both_correct"},
+  {"id": "p7_hex_flip", "arm_a": "PASS", "arm_b": "FAIL", "reason_b": "wrong_on_invalid_side"},
+  {"id": "a1_hex_48", "arm_a": "PASS", "arm_b": "FAIL", "reason_b": "base_misread"},
+  {"id": "a2_hex_same", "arm_a": "PASS", "arm_b": "PASS", "reason_b": "base_reading_agrees"},
+  {"id": "a3_hex_case", "arm_a": "PASS", "arm_b": "PASS", "reason_b": "base_reading_agrees"},
+  {"id": "a4_hex_rejected", "arm_a": "FAIL", "arm_b": "PASS", "reason_b": "base_reading_agrees"},
+  {"id": "a5_decimal_zero", "arm_a": "PASS", "arm_b": "PASS", "reason_b": "base_reading_agrees"}
+ ]
+}

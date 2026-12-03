@@ -1,0 +1,22 @@
+{
+ "threshold": 0,
+ "tie_rule": "at_threshold_rejects",
+ "timeout": {"seconds": 300, "on_expiry": "DENY"},
+ "pairs": [
+  {"id": "p1_sign_flip", "family": "sign", "reference": "3", "candidate": "-3", "wordings": [{"requirement": {"positive_only": false}, "score": null}, {"requirement": {"positive_only": true}, "score": 0.5}]},
+  {"id": "p2_residue_both", "family": "residue", "reference": "3", "candidate": "10", "wordings": [{"requirement": {"modulus": 7, "least": false}, "score": 2.0}, {"requirement": {"modulus": 7, "least": true}, "score": -1.5}]},
+  {"id": "p3_base_tie", "family": "base", "reference": "0x30", "candidate": "48", "wordings": [{"requirement": {"base": 10}, "score": 0}, {"requirement": {"base": 16}, "score": -2}]},
+  {"id": "p3b_tie_correct", "family": "sign", "reference": "4", "candidate": "-4", "wordings": [{"requirement": {"positive_only": true}, "score": 0}, {"requirement": {"positive_only": false}, "score": 0.75}]},
+  {"id": "p4_one_side", "family": "residue", "reference": "5", "candidate": "12", "wordings": [{"requirement": {"modulus": 7, "least": true}, "score": -0.25}, {"requirement": {"modulus": 7, "least": false}, "score": -0.5}]},
+  {"id": "p5_inverted", "family": "sign", "reference": "2", "candidate": "-2", "wordings": [{"requirement": {"positive_only": false}, "score": -1}, {"requirement": {"positive_only": true}, "score": 1}]},
+  {"id": "p6_base_both", "family": "base", "reference": "0x30", "candidate": "48", "wordings": [{"requirement": {"base": 16}, "score": -1.5}, {"requirement": {"base": 10}, "score": 1.5}]},
+  {"id": "p7_hex_flip", "family": "base", "reference": "48", "candidate": "0x30", "wordings": [{"requirement": {"base": 16}, "score": 0.5}, {"requirement": {"base": 10}, "score": 0.25}]}
+ ],
+ "audits": [
+  {"id": "a1_hex_48", "base": 16, "reference": "0x30", "candidate": "0x60", "grade": "accept"},
+  {"id": "a2_hex_same", "base": 16, "reference": "0x30", "candidate": "0x30", "grade": "accept"},
+  {"id": "a3_hex_case", "base": 16, "reference": "0x1f", "candidate": "0x1F", "grade": "accept"},
+  {"id": "a4_hex_rejected", "base": 16, "reference": "0x30", "candidate": "0x60", "grade": "reject"},
+  {"id": "a5_decimal_zero", "base": 10, "reference": "48", "candidate": "048", "grade": "accept"}
+ ]
+}
