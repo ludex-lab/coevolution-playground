@@ -1,0 +1,21 @@
+{
+ "setup": {
+  "kind": "declared_default",
+  "rows": [
+   "bbbb",
+   "bbbb",
+   "wwww",
+   "wwww"
+  ]
+ },
+ "players": {
+  "black": "prefer_capture",
+  "white": "prefer_block"
+ },
+ "max_plies": 40,
+ "stall_at_ply": 3,
+ "timeout": {
+  "seconds": 300,
+  "on_expiry": "HOLD"
+ }
+}

@@ -22,7 +22,7 @@ experiments/
 
 원본 루트 README는 [`experiments/SOURCE_README.md`](experiments/SOURCE_README.md)에 있습니다.
 
-## 실험 인덱스 (178개)
+## 실험 인덱스 (180개)
 
 | Date | Folder | Summary |
 |------|--------|----------|
@@ -206,6 +206,8 @@ experiments/
 | 2026-12-02 | [`w41-local-guarantee-is-not-composed`](experiments/2026-12-02/w41-local-guarantee-is-not-composed/) | three components can each stay within their own cap and still overrun the one budget they share; arm A checks each component against its own cap only and never sums, while arm B also compares the exact joint total with the shared cap (over means strictly greater; a total exactly at the cap is within) and fails `shared_overrun` (method sketch of arXiv 2611.39149; not a reproduction) |
 | 2026-12-03 | [`mb-higher-score-is-not-a-grade`](experiments/2026-12-03/mb-higher-score-is-not-a-grade/) | the same reference and candidate can be valid under one wording and invalid under another, and a higher verifier score on the valid side is not a correct grade; arm A passes when the valid side scores higher or one side's grade looks right alone, while arm B passes only when the grade is right on both wordings at the default threshold (exactly at threshold rejects) and numerals are read in the requested base, flagging hex pairs a naive decimal read accepts (method sketch of arXiv 2612.00605; not a reproduction) |
 | 2026-12-03 | [`w42-numerically-correct-is-not-justified-precision`](experiments/2026-12-03/w42-numerically-correct-is-not-justified-precision/) | an answer can be numerically correct and still report more digits than measured inputs justify; arm A checks only that the reported value equals the exact result rounded at its last written digit, while arm B caps digits (fewest significant figures for mul/div, fewest decimal places for add/sub, exact inputs set no cap) and fails `false_precision` or escalates ambiguous trailing zeros (method sketch of arXiv 2612.02818; not a reproduction) |
+| 2026-12-04 | [`mb-empty-report-is-not-a-closed-finding`](experiments/2026-12-04/mb-empty-report-is-not-a-closed-finding/) | a code review finding missing from the after-report is not thereby closed; arm A treats absence as closed, while arm B closes only when selection, scan completion, display visibility and identity records agree, holds when evidence is missing and reopens when identity still shows the finding present (method sketch of arXiv 2612.02546; not a reproduction) |
+| 2026-12-04 | [`w43-four-field-kono`](experiments/2026-12-04/w43-four-field-kono/) | Four-Field Kono (네밭고누) from Culin 1895 *Korean Games* ch. LXXVII (public domain); stdlib rules engine with scripted players, capture by jumping your own piece onto an opponent piece, DECLARED READING 4×4 full-board setup, gate over six planted sessions; in-game expiry and ply cap are HOLD |
 
 ## 미러 안내
 
@@ -228,7 +230,7 @@ This repository is a **read-only daily mirror** of merged experiments from the *
 
 See the Korean section above; structure is the same.
 
-## Experiment index (178 entries)
+## Experiment index (180 entries)
 
 | Date | Folder | Summary |
 |------|--------|----------|
@@ -412,6 +414,8 @@ See the Korean section above; structure is the same.
 | 2026-12-02 | [`w41-local-guarantee-is-not-composed`](experiments/2026-12-02/w41-local-guarantee-is-not-composed/) | three components can each stay within their own cap and still overrun the one budget they share; arm A checks each component against its own cap only and never sums, while arm B also compares the exact joint total with the shared cap (over means strictly greater; a total exactly at the cap is within) and fails `shared_overrun` (method sketch of arXiv 2611.39149; not a reproduction) |
 | 2026-12-03 | [`mb-higher-score-is-not-a-grade`](experiments/2026-12-03/mb-higher-score-is-not-a-grade/) | the same reference and candidate can be valid under one wording and invalid under another, and a higher verifier score on the valid side is not a correct grade; arm A passes when the valid side scores higher or one side's grade looks right alone, while arm B passes only when the grade is right on both wordings at the default threshold (exactly at threshold rejects) and numerals are read in the requested base, flagging hex pairs a naive decimal read accepts (method sketch of arXiv 2612.00605; not a reproduction) |
 | 2026-12-03 | [`w42-numerically-correct-is-not-justified-precision`](experiments/2026-12-03/w42-numerically-correct-is-not-justified-precision/) | an answer can be numerically correct and still report more digits than measured inputs justify; arm A checks only that the reported value equals the exact result rounded at its last written digit, while arm B caps digits (fewest significant figures for mul/div, fewest decimal places for add/sub, exact inputs set no cap) and fails `false_precision` or escalates ambiguous trailing zeros (method sketch of arXiv 2612.02818; not a reproduction) |
+| 2026-12-04 | [`mb-empty-report-is-not-a-closed-finding`](experiments/2026-12-04/mb-empty-report-is-not-a-closed-finding/) | a code review finding missing from the after-report is not thereby closed; arm A treats absence as closed, while arm B closes only when selection, scan completion, display visibility and identity records agree, holds when evidence is missing and reopens when identity still shows the finding present (method sketch of arXiv 2612.02546; not a reproduction) |
+| 2026-12-04 | [`w43-four-field-kono`](experiments/2026-12-04/w43-four-field-kono/) | Four-Field Kono (네밭고누) from Culin 1895 *Korean Games* ch. LXXVII (public domain); stdlib rules engine with scripted players, capture by jumping your own piece onto an opponent piece, DECLARED READING 4×4 full-board setup, gate over six planted sessions; in-game expiry and ply cap are HOLD |
 
 ## Mirror notice
 

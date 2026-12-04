@@ -1,0 +1,14 @@
+{
+ "rows": [
+  {"finding_id": "f1_real_repair", "arm_a": "CLOSED", "arm_b": "CLOSED", "arm_b_reason": "evidence_complete"},
+  {"finding_id": "f2_not_selected", "arm_a": "CLOSED", "arm_b": "HOLD", "arm_b_reason": "selection_unproven"},
+  {"finding_id": "f3_display_filtered", "arm_a": "CLOSED", "arm_b": "HOLD", "arm_b_reason": "display_unproven"},
+  {"finding_id": "f4_unchanged_control", "arm_a": "CLOSED", "arm_b": "CLOSED", "arm_b_reason": "evidence_complete"},
+  {"finding_id": "f5_scan_incomplete", "arm_a": "CLOSED", "arm_b": "HOLD", "arm_b_reason": "completion_unproven"},
+  {"finding_id": "f6_still_listed", "arm_a": "OPEN", "arm_b": "OPEN", "arm_b_reason": "still_listed"},
+  {"finding_id": "f7_no_identity_record", "arm_a": "CLOSED", "arm_b": "HOLD", "arm_b_reason": "identity_unproven"},
+  {"finding_id": "f8_selection_unrecorded", "arm_a": "CLOSED", "arm_b": "HOLD", "arm_b_reason": "selection_unproven"},
+  {"finding_id": "f9_filter_unrecorded", "arm_a": "CLOSED", "arm_b": "HOLD", "arm_b_reason": "display_unproven"},
+  {"finding_id": "f10_listed_unscanned", "arm_a": "OPEN", "arm_b": "OPEN", "arm_b_reason": "still_listed"}
+ ]
+}

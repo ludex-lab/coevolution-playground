@@ -1,0 +1,24 @@
+{
+ "setup": {
+  "kind": "listed",
+  "rows": [
+   "b...",
+   "b...",
+   "w...",
+   "...."
+  ],
+  "to_move": "black"
+ },
+ "players": {
+  "black": "prefer_capture",
+  "white": "prefer_block"
+ },
+ "max_plies": 40,
+ "moves": [
+  "step b1-b2"
+ ],
+ "timeout": {
+  "seconds": 300,
+  "on_expiry": "HOLD"
+ }
+}

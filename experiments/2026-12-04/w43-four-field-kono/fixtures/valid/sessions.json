@@ -1,0 +1,155 @@
+{
+ "sessions": [
+  {
+   "id": "opening_must_capture",
+   "game": {
+    "setup": {
+     "kind": "declared_default",
+     "rows": [
+      "bbbb",
+      "bbbb",
+      "wwww",
+      "wwww"
+     ]
+    },
+    "players": {
+     "black": "prefer_capture",
+     "white": "prefer_block"
+    },
+    "max_plies": 1,
+    "moves": [
+     "step a2-a3"
+    ],
+    "timeout": {
+     "seconds": 300,
+     "on_expiry": "HOLD"
+    }
+   }
+  },
+  {
+   "id": "draughts_jump_is_illegal",
+   "game": {
+    "setup": {
+     "kind": "listed",
+     "rows": [
+      "b...",
+      "w...",
+      "....",
+      "...w"
+     ],
+     "to_move": "black"
+    },
+    "players": {
+     "black": "prefer_capture",
+     "white": "prefer_block"
+    },
+    "max_plies": 40,
+    "moves": [
+     "jump a1xa3"
+    ],
+    "timeout": {
+     "seconds": 300,
+     "on_expiry": "HOLD"
+    }
+   }
+  },
+  {
+   "id": "jump_needs_opponent_on_landing",
+   "game": {
+    "setup": {
+     "kind": "listed",
+     "rows": [
+      "b...",
+      "b...",
+      "....",
+      "...w"
+     ],
+     "to_move": "black"
+    },
+    "players": {
+     "black": "prefer_capture",
+     "white": "prefer_block"
+    },
+    "max_plies": 40,
+    "moves": [
+     "jump a1xa3"
+    ],
+    "timeout": {
+     "seconds": 300,
+     "on_expiry": "HOLD"
+    }
+   }
+  },
+  {
+   "id": "win_by_block",
+   "game": {
+    "setup": {
+     "kind": "listed",
+     "rows": [
+      "....",
+      "....",
+      "..b.",
+      "..bw"
+     ],
+     "to_move": "black"
+    },
+    "players": {
+     "black": "prefer_block",
+     "white": "prefer_block"
+    },
+    "max_plies": 40,
+    "timeout": {
+     "seconds": 300,
+     "on_expiry": "HOLD"
+    }
+   }
+  },
+  {
+   "id": "win_by_capture",
+   "game": {
+    "setup": {
+     "kind": "listed",
+     "rows": [
+      "b...",
+      "b...",
+      "w...",
+      "...."
+     ],
+     "to_move": "black"
+    },
+    "players": {
+     "black": "prefer_capture",
+     "white": "prefer_block"
+    },
+    "max_plies": 40,
+    "timeout": {
+     "seconds": 300,
+     "on_expiry": "HOLD"
+    }
+   }
+  },
+  {
+   "id": "cap_is_hold",
+   "game": {
+    "setup": {
+     "kind": "declared_default",
+     "rows": [
+      "bbbb",
+      "bbbb",
+      "wwww",
+      "wwww"
+     ]
+    },
+    "players": {
+     "black": "first_legal",
+     "white": "first_legal"
+    },
+    "max_plies": 12,
+    "timeout": {
+     "seconds": 300,
+     "on_expiry": "HOLD"
+    }
+   }
+  }
+ ]
+}

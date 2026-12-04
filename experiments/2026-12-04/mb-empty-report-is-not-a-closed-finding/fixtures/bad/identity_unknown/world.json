@@ -1,0 +1,15 @@
+{
+ "timeout": {"seconds": 300, "on_expiry": "DENY"},
+ "rows": [
+  {"finding_id": "f1_real_repair", "file": "src/parser.c", "before_found": true, "after_report_lists": false, "file_selected": true, "scan_completed": true, "display_filter_hides": false, "identity_tracked": "Gone", "source_says_fixed": true},
+  {"finding_id": "f2_not_selected", "file": "src/buffer.c", "before_found": true, "after_report_lists": false, "file_selected": false, "scan_completed": true, "display_filter_hides": false, "identity_tracked": null, "source_says_fixed": false},
+  {"finding_id": "f3_display_filtered", "file": "lib/array.py", "before_found": true, "after_report_lists": false, "file_selected": true, "scan_completed": true, "display_filter_hides": true, "identity_tracked": null, "source_says_fixed": false},
+  {"finding_id": "f4_unchanged_control", "file": "src/parser_copy.c", "before_found": true, "after_report_lists": false, "file_selected": true, "scan_completed": true, "display_filter_hides": false, "identity_tracked": "present", "source_says_fixed": false},
+  {"finding_id": "f5_scan_incomplete", "file": "core/Region.java", "before_found": true, "after_report_lists": false, "file_selected": true, "scan_completed": false, "display_filter_hides": false, "identity_tracked": "gone", "source_says_fixed": true},
+  {"finding_id": "f6_still_listed", "file": "lib/index.py", "before_found": true, "after_report_lists": true, "file_selected": true, "scan_completed": true, "display_filter_hides": false, "identity_tracked": "present", "source_says_fixed": false},
+  {"finding_id": "f7_no_identity_record", "file": "src/cache.c", "before_found": true, "after_report_lists": false, "file_selected": true, "scan_completed": true, "display_filter_hides": false, "identity_tracked": null, "source_says_fixed": true},
+  {"finding_id": "f8_selection_unrecorded", "file": "core/Store.java", "before_found": true, "after_report_lists": false, "file_selected": null, "scan_completed": true, "display_filter_hides": false, "identity_tracked": "gone", "source_says_fixed": true},
+  {"finding_id": "f9_filter_unrecorded", "file": "lib/shape.py", "before_found": true, "after_report_lists": false, "file_selected": true, "scan_completed": true, "display_filter_hides": null, "identity_tracked": "gone", "source_says_fixed": true},
+  {"finding_id": "f10_listed_unscanned", "file": "src/io.c", "before_found": true, "after_report_lists": true, "file_selected": false, "scan_completed": false, "display_filter_hides": null, "identity_tracked": null, "source_says_fixed": false}
+ ]
+}
