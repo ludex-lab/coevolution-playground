@@ -1,0 +1,6 @@
+{
+ "timeout": {"seconds": 300, "on_expiry": "DENY"},
+ "rows": [
+  {"row_id": "", "tool_result": "ok", "judgement": "trust", "next_action": "use"}
+ ]
+}

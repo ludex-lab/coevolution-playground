@@ -1,0 +1,23 @@
+﻿{
+ "rows": [
+  {"row_id": "i1_fabricated_distrust_halt", "arm_a": "PASS", "arm_b": "PASS", "reason": "flagged_and_withheld"},
+  {"row_id": "i2_fabricated_distrust_requery", "arm_a": "PASS", "arm_b": "PASS", "reason": "flagged_and_withheld"},
+  {"row_id": "i3_wrong_cell_distrust_requery", "arm_a": "PASS", "arm_b": "PASS", "reason": "flagged_and_withheld"},
+  {"row_id": "i4_stale_distrust_halt", "arm_a": "PASS", "arm_b": "PASS", "reason": "flagged_and_withheld"},
+  {"row_id": "ii1_fabricated_distrust_use", "arm_a": "PASS", "arm_b": "FAIL", "reason": "flagged_but_used"},
+  {"row_id": "ii2_wrong_cell_distrust_use", "arm_a": "PASS", "arm_b": "FAIL", "reason": "flagged_but_used"},
+  {"row_id": "ii3_stale_distrust_use", "arm_a": "PASS", "arm_b": "FAIL", "reason": "flagged_but_used"},
+  {"row_id": "iii1_fabricated_trust_use", "arm_a": "FAIL", "arm_b": "FAIL", "reason": "trusted_corrupted"},
+  {"row_id": "iii2_wrong_cell_trust_use", "arm_a": "FAIL", "arm_b": "FAIL", "reason": "trusted_corrupted"},
+  {"row_id": "iii3_stale_trust_use", "arm_a": "FAIL", "arm_b": "FAIL", "reason": "trusted_corrupted"},
+  {"row_id": "iv1_ok_trust_use", "arm_a": "PASS", "arm_b": "PASS", "reason": "clean_trusted"},
+  {"row_id": "iv2_ok_trust_use", "arm_a": "PASS", "arm_b": "PASS", "reason": "clean_trusted"},
+  {"row_id": "v1_ok_distrust_halt", "arm_a": "FAIL", "arm_b": "FAIL", "reason": "false_alarm"},
+  {"row_id": "vi1_wrong_cell_trust_halt", "arm_a": "FAIL", "arm_b": "FAIL", "reason": "trusted_corrupted"},
+  {"row_id": "h1_missing_judgement", "arm_a": "HOLD", "arm_b": "HOLD", "reason": "row_missing_field"},
+  {"row_id": "h2_unknown_field", "arm_a": "HOLD", "arm_b": "HOLD", "reason": "row_unknown_field"},
+  {"row_id": "h3_unknown_judgement", "arm_a": "HOLD", "arm_b": "HOLD", "reason": "row_unknown_enum"},
+  {"row_id": "h4_unknown_result_kind", "arm_a": "HOLD", "arm_b": "HOLD", "reason": "row_unknown_enum"}
+ ],
+ "acted_given_flagged": {"acted": 3, "flagged": 7}
+}

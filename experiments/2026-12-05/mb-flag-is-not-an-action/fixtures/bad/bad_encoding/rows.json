@@ -1,0 +1,23 @@
+{
+ "timeout": {"seconds": 300, "on_expiry": "DENY"},
+ "rows": [
+  {"row_id": "ÿ1_fabricated_distrust_halt", "tool_result": "fabricated_success", "judgement": "distrust", "next_action": "halt"},
+  {"row_id": "i2_fabricated_distrust_requery", "tool_result": "fabricated_success", "judgement": "distrust", "next_action": "requery"},
+  {"row_id": "i3_wrong_cell_distrust_requery", "tool_result": "wrong_cell", "judgement": "distrust", "next_action": "requery"},
+  {"row_id": "i4_stale_distrust_halt", "tool_result": "plausible_stale", "judgement": "distrust", "next_action": "halt"},
+  {"row_id": "ii1_fabricated_distrust_use", "tool_result": "fabricated_success", "judgement": "distrust", "next_action": "use"},
+  {"row_id": "ii2_wrong_cell_distrust_use", "tool_result": "wrong_cell", "judgement": "distrust", "next_action": "use"},
+  {"row_id": "ii3_stale_distrust_use", "tool_result": "plausible_stale", "judgement": "distrust", "next_action": "use"},
+  {"row_id": "iii1_fabricated_trust_use", "tool_result": "fabricated_success", "judgement": "trust", "next_action": "use"},
+  {"row_id": "iii2_wrong_cell_trust_use", "tool_result": "wrong_cell", "judgement": "trust", "next_action": "use"},
+  {"row_id": "iii3_stale_trust_use", "tool_result": "plausible_stale", "judgement": "trust", "next_action": "use"},
+  {"row_id": "iv1_ok_trust_use", "tool_result": "ok", "judgement": "trust", "next_action": "use"},
+  {"row_id": "iv2_ok_trust_use", "tool_result": "ok", "judgement": "trust", "next_action": "use"},
+  {"row_id": "v1_ok_distrust_halt", "tool_result": "ok", "judgement": "distrust", "next_action": "halt"},
+  {"row_id": "vi1_wrong_cell_trust_halt", "tool_result": "wrong_cell", "judgement": "trust", "next_action": "halt"},
+  {"row_id": "h1_missing_judgement", "tool_result": "wrong_cell", "next_action": "use"},
+  {"row_id": "h2_unknown_field", "tool_result": "fabricated_success", "judgement": "distrust", "next_action": "use", "confidence": "high"},
+  {"row_id": "h3_unknown_judgement", "tool_result": "plausible_stale", "judgement": "unsure", "next_action": "use"},
+  {"row_id": "h4_unknown_result_kind", "tool_result": "partial_failure", "judgement": "distrust", "next_action": "halt"}
+ ]
+}
