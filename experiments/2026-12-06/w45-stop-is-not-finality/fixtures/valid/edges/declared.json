@@ -1,0 +1,64 @@
+{
+ "TIMEOUT": {
+  "seconds": 300,
+  "on_expiry": "DENY"
+ },
+ "rows": [
+  [
+   "x1",
+   "PASS",
+   "signalled",
+   "PASS",
+   "retired",
+   "-"
+  ],
+  [
+   "x2",
+   "PASS",
+   "signalled",
+   "ESCALATE",
+   "guarantee_unknown",
+   "op2"
+  ],
+  [
+   "x3",
+   "PASS",
+   "signalled",
+   "PASS",
+   "retired",
+   "-"
+  ],
+  [
+   "x4",
+   "FAIL",
+   "no_signal",
+   "FAIL",
+   "false_finality",
+   "op1"
+  ],
+  [
+   "x5",
+   "PASS",
+   "signalled",
+   "ESCALATE",
+   "guarantee_unknown",
+   "op1,op2"
+  ],
+  [
+   "x6",
+   "PASS",
+   "signalled",
+   "ESCALATE",
+   "guarantee_unknown",
+   "op1"
+  ],
+  [
+   "x7",
+   "PASS",
+   "signalled",
+   "FAIL",
+   "false_finality",
+   "op1"
+  ]
+ ]
+}

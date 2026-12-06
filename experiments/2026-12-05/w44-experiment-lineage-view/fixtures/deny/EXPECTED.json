@@ -1,0 +1,8 @@
+{
+ "missing_input": "missing_input",
+ "bad_json": "bad_json",
+ "unknown_key": "unknown_key",
+ "pin_mismatch": "pin_mismatch",
+ "unpinned_input": "unpinned_input",
+ "timeout": "timeout"
+}

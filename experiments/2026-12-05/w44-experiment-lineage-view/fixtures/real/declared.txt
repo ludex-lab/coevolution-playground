@@ -1,0 +1,6 @@
+w30-wave-chronicle ok mb-evidence-binding
+w30-wave-chronicle ok w20-fidelity-audit
+w30-wave-chronicle ok w25-daily-issue-index
+w37-annal-heading-diff ok mb-forecast-or-already-known
+w37-annal-heading-diff ok w25-daily-issue-index
+w37-annal-heading-diff ok w30-wave-chronicle

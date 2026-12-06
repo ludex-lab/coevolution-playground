@@ -1,0 +1,5 @@
+# Builder reflection
+
+The design choice that mattered was to read names from the bytes and not from a convention: a slug counts as a name wherever it stands as a whole token, in backticks, in plain text or inside a path, and a bare `#N` never counts, because the real README of #154 names two of its three neighbours in plain text and the third only inside a path, and also says "build #1". A backtick-only reader would have missed all three. Order was the other choice: the landing order is declared as (date, pr), so a same-day pair with the same PR number cannot be ordered and becomes HOLD order_unknown rather than a guess. What stays uncertain is meaning: a name in a README may be a contrast ("not a remake of X") as often as an influence, and the tool cannot tell which.
+
+Practical Ludex line: before writing a dupe check from memory, run this on a fresh pinned copy and read three lists, who names whom, who names nothing, and who names something that landed later; the third list is where an edit made after merge shows up.

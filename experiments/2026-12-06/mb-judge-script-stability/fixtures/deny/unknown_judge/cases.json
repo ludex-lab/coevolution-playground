@@ -1,0 +1,86 @@
+{
+  "timeout": {
+    "seconds": 300,
+    "on_expiry": "DENY"
+  },
+  "judges": {
+    "J1": {
+      "devanagari": [
+        "आम",
+        "केला",
+        "लाल"
+      ],
+      "bengali": []
+    },
+    "J2": {
+      "devanagari": [
+        "आम",
+        "केला",
+        "लाल"
+      ],
+      "bengali": [
+        "আম",
+        "কেলা",
+        "লাল"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "case_id": "i1",
+      "plant": "i",
+      "judge": "J3",
+      "original": "मुझे आम पसंद है",
+      "swapped": "মুঝে আম পসংদ হৈ"
+    },
+    {
+      "case_id": "i2",
+      "plant": "i",
+      "judge": "J1",
+      "original": "बाजार में केला सस्ता है",
+      "swapped": "বাজার মেং কেলা সস্তা হৈ"
+    },
+    {
+      "case_id": "ii1",
+      "plant": "ii",
+      "judge": "J2",
+      "original": "मुझे आम पसंद है",
+      "swapped": "মুঝে চায পসংদ হৈ"
+    },
+    {
+      "case_id": "ii2",
+      "plant": "ii",
+      "judge": "J2",
+      "original": "आज मौसम अच्छा है",
+      "swapped": "আজ গুলাব লাল হৈ"
+    },
+    {
+      "case_id": "iii1",
+      "plant": "iii",
+      "judge": "J2",
+      "original": "मुझे आम पसंद है",
+      "swapped": "মুঝে আম পসংদ হৈ"
+    },
+    {
+      "case_id": "iii2",
+      "plant": "iii",
+      "judge": "J2",
+      "original": "आमतौर पर हम सुबह चाय पीते हैं",
+      "swapped": "আমতৌর পর হম সুবহ চায পীতে হৈং"
+    },
+    {
+      "case_id": "iv1",
+      "plant": "iv",
+      "judge": "J2",
+      "original": "दीवार का रंग लाल है।",
+      "swapped": "দীवার কা রংগ লাল হৈ।"
+    },
+    {
+      "case_id": "control1",
+      "plant": "control",
+      "judge": "J1",
+      "original": "आज मौसम अच्छा है",
+      "swapped": "আজ মৌসম অচ্ছা হৈ"
+    }
+  ]
+}

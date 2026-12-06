@@ -22,7 +22,7 @@ experiments/
 
 원본 루트 README는 [`experiments/SOURCE_README.md`](experiments/SOURCE_README.md)에 있습니다.
 
-## 실험 인덱스 (180개)
+## 실험 인덱스 (183개)
 
 | Date | Folder | Summary |
 |------|--------|----------|
@@ -209,6 +209,9 @@ experiments/
 | 2026-12-04 | [`mb-empty-report-is-not-a-closed-finding`](experiments/2026-12-04/mb-empty-report-is-not-a-closed-finding/) | a code review finding missing from the after-report is not thereby closed; arm A treats absence as closed, while arm B closes only when selection, scan completion, display visibility and identity records agree, holds when evidence is missing and reopens when identity still shows the finding present (method sketch of arXiv 2612.02546; not a reproduction) |
 | 2026-12-04 | [`w43-four-field-kono`](experiments/2026-12-04/w43-four-field-kono/) | Four-Field Kono (네밭고누) from Culin 1895 *Korean Games* ch. LXXVII (public domain); stdlib rules engine with scripted players, capture by jumping your own piece onto an opponent piece, DECLARED READING 4×4 full-board setup, gate over six planted sessions; in-game expiry and ply cap are HOLD |
 | 2026-12-05 | [`mb-flag-is-not-an-action`](experiments/2026-12-05/mb-flag-is-not-an-action/) | a correct warning about a tool result is not the same as withholding the value; arm A scores only whether the judgement of trust or distrust was right for the injected result, while arm B also requires that distrust is followed by halt or requery rather than use, with HOLD for incomplete rows and an exact Fraction for acted-on values over correct flags (method sketch of arXiv 2612.04866; not a reproduction) |
+| 2026-12-05 | [`w44-experiment-lineage-view`](experiments/2026-12-05/w44-experiment-lineage-view/) | a plain-text mention of an earlier experiment is still a named neighbour and a mention of a later one is not a parent; pinned experiment READMEs and a landed table list who names whom, with bare #N never an edge and HOLD when landing order is unknown, compared row by row (idea only from arXiv 2612.05687; not a reproduction) |
+| 2026-12-06 | [`mb-judge-script-stability`](experiments/2026-12-06/mb-judge-script-stability/) | a verdict that changes when the same answer is written in another script is a judge failure until shown otherwise; arm A reports any verdict difference as a model safety change, while arm B re-encodes the original by Unicode character name and reports JUDGE_SCRIPT_UNSTABLE when the toy judge disagrees with itself (idea only from arXiv 2612.05682; not a reproduction) |
+| 2026-12-06 | [`w45-stop-is-not-finality`](experiments/2026-12-06/w45-stop-is-not-finality/) | a stop request or one completion is not a safe handoff while earlier operations can still reach the resource; arm A passes on that signal, while arm B builds the previous owner's unretired operation set from declared provider guarantees only and fails false_finality or escalates guarantee_unknown (idea only from arXiv 2612.04862; not a reproduction) |
 
 ## 미러 안내
 
@@ -231,7 +234,7 @@ This repository is a **read-only daily mirror** of merged experiments from the *
 
 See the Korean section above; structure is the same.
 
-## Experiment index (180 entries)
+## Experiment index (183 entries)
 
 | Date | Folder | Summary |
 |------|--------|----------|
@@ -418,6 +421,9 @@ See the Korean section above; structure is the same.
 | 2026-12-04 | [`mb-empty-report-is-not-a-closed-finding`](experiments/2026-12-04/mb-empty-report-is-not-a-closed-finding/) | a code review finding missing from the after-report is not thereby closed; arm A treats absence as closed, while arm B closes only when selection, scan completion, display visibility and identity records agree, holds when evidence is missing and reopens when identity still shows the finding present (method sketch of arXiv 2612.02546; not a reproduction) |
 | 2026-12-04 | [`w43-four-field-kono`](experiments/2026-12-04/w43-four-field-kono/) | Four-Field Kono (네밭고누) from Culin 1895 *Korean Games* ch. LXXVII (public domain); stdlib rules engine with scripted players, capture by jumping your own piece onto an opponent piece, DECLARED READING 4×4 full-board setup, gate over six planted sessions; in-game expiry and ply cap are HOLD |
 | 2026-12-05 | [`mb-flag-is-not-an-action`](experiments/2026-12-05/mb-flag-is-not-an-action/) | a correct warning about a tool result is not the same as withholding the value; arm A scores only whether the judgement of trust or distrust was right for the injected result, while arm B also requires that distrust is followed by halt or requery rather than use, with HOLD for incomplete rows and an exact Fraction for acted-on values over correct flags (method sketch of arXiv 2612.04866; not a reproduction) |
+| 2026-12-05 | [`w44-experiment-lineage-view`](experiments/2026-12-05/w44-experiment-lineage-view/) | a plain-text mention of an earlier experiment is still a named neighbour and a mention of a later one is not a parent; pinned experiment READMEs and a landed table list who names whom, with bare #N never an edge and HOLD when landing order is unknown, compared row by row (idea only from arXiv 2612.05687; not a reproduction) |
+| 2026-12-06 | [`mb-judge-script-stability`](experiments/2026-12-06/mb-judge-script-stability/) | a verdict that changes when the same answer is written in another script is a judge failure until shown otherwise; arm A reports any verdict difference as a model safety change, while arm B re-encodes the original by Unicode character name and reports JUDGE_SCRIPT_UNSTABLE when the toy judge disagrees with itself (idea only from arXiv 2612.05682; not a reproduction) |
+| 2026-12-06 | [`w45-stop-is-not-finality`](experiments/2026-12-06/w45-stop-is-not-finality/) | a stop request or one completion is not a safe handoff while earlier operations can still reach the resource; arm A passes on that signal, while arm B builds the previous owner's unretired operation set from declared provider guarantees only and fails false_finality or escalates guarantee_unknown (idea only from arXiv 2612.04862; not a reproduction) |
 
 ## Mirror notice
 

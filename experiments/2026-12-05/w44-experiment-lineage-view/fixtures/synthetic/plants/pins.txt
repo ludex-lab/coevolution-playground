@@ -1,0 +1,7 @@
+b8ef40cc1257135fe3a0dc8f711dff80eadad33ecf54bcaa19caee721fdc90e8  experiments/2026-01-02/w90-alpha-base/README.md
+88a50eeb5aeb95674f553796b3a9bc2a4cdd87d3bde569c57a7d5b12f49820db  experiments/2026-01-03/mb-foo-bar/README.md
+a1932aca52be123f26709045ef06428009c2502100f941569b1f19b3324e5bca  experiments/2026-01-05/w90-beta-mid/README.md
+743c697fc0ae4b66a190dc5e40fce7f64f2986f7ae189e857d93c27e636538e5  experiments/2026-01-06/w90-pr-target/README.md
+78f29133ebfb940ff4bf2e8c964d56ab682744d6a96917e7bcdf86ee6c7442f2  experiments/2026-01-09/w90-gamma-late/README.md
+38cbb32b8d1f79675b9c5604c6f57f0ebd215072582e20d4b9b1ded218fd7474  experiments/2026-01-09/w90-delta-same/README.md
+08b3986f902d30c142a208e1a5709ebd7db1389cf33e5ffc9f0ea3c0f2b47229  experiments/2026-01-12/w90-twin-one/README.md

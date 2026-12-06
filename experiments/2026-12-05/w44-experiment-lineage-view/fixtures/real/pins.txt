@@ -1,0 +1,2 @@
+29166e448deb5715255c116c5e8320baa558a994f27c123b505bd266847d3158  experiments/2026-11-21/w30-wave-chronicle/README.md
+63d32ae3d6ded9bb8821d741c8c9419d05c084aaafcfc44fd6d259c92f038b76  experiments/2026-11-28/w37-annal-heading-diff/README.md

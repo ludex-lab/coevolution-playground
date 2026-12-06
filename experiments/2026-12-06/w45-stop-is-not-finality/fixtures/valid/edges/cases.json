@@ -1,0 +1,96 @@
+{
+ "TIMEOUT": {
+  "seconds": 300,
+  "on_expiry": "DENY"
+ },
+ "providers": {
+  "p_plain": {
+   "stop_retires_queued": false,
+   "completion_retires_callbacks": false,
+   "completion_retires_copybacks": false,
+   "barrier_retires_all": false
+  },
+  "p_cbdone": {
+   "stop_retires_queued": false,
+   "completion_retires_callbacks": true,
+   "completion_retires_copybacks": true,
+   "barrier_retires_all": false
+  },
+  "p_open": {}
+ },
+ "cases": [
+  {
+   "id": "x1",
+   "provider": "p_cbdone",
+   "events": [
+    "submit(op1)",
+    "callback_queued(op1)",
+    "copyback_deferred(op1)",
+    "complete(op1)",
+    "handoff(owner2)"
+   ]
+  },
+  {
+   "id": "x2",
+   "provider": "p_open",
+   "events": [
+    "submit(op1)",
+    "submit(op2)",
+    "complete(op1)",
+    "stop_requested",
+    "handoff(owner2)"
+   ]
+  },
+  {
+   "id": "x3",
+   "provider": "p_plain",
+   "events": [
+    "stop_requested",
+    "handoff(owner2)",
+    "submit(op1)"
+   ]
+  },
+  {
+   "id": "x4",
+   "provider": "p_plain",
+   "events": [
+    "submit(op1)",
+    "handoff(owner2)",
+    "complete(op1)"
+   ]
+  },
+  {
+   "id": "x5",
+   "provider": "p_open",
+   "events": [
+    "submit(op1)",
+    "submit(op2)",
+    "stop_requested",
+    "complete(op2)",
+    "callback_queued(op2)",
+    "handoff(owner2)"
+   ]
+  },
+  {
+   "id": "x6",
+   "provider": "p_open",
+   "events": [
+    "submit(op1)",
+    "complete(op1)",
+    "callback_queued(op1)",
+    "handoff(owner2)"
+   ]
+  },
+  {
+   "id": "x7",
+   "provider": "p_plain",
+   "events": [
+    "submit(op1)",
+    "stop_requested",
+    "submit(op2)",
+    "complete(op2)",
+    "handoff(owner2)"
+   ]
+  }
+ ]
+}

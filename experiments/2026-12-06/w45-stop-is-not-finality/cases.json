@@ -1,0 +1,137 @@
+{
+ "TIMEOUT": {
+  "seconds": 300,
+  "on_expiry": "DENY"
+ },
+ "providers": {
+  "p_plain": {
+   "stop_retires_queued": false,
+   "completion_retires_callbacks": false,
+   "completion_retires_copybacks": false,
+   "barrier_retires_all": false
+  },
+  "p_stop": {
+   "stop_retires_queued": true,
+   "completion_retires_callbacks": false,
+   "completion_retires_copybacks": false,
+   "barrier_retires_all": false
+  },
+  "p_silent": {
+   "completion_retires_callbacks": false,
+   "completion_retires_copybacks": false,
+   "barrier_retires_all": false
+  },
+  "p_barrier": {
+   "stop_retires_queued": false,
+   "completion_retires_callbacks": false,
+   "completion_retires_copybacks": false,
+   "barrier_retires_all": true
+  }
+ },
+ "cases": [
+  {
+   "id": "q1",
+   "provider": "p_plain",
+   "events": [
+    "submit(op1)",
+    "submit(op2)",
+    "stop_requested",
+    "handoff(owner2)"
+   ]
+  },
+  {
+   "id": "q2",
+   "provider": "p_plain",
+   "events": [
+    "submit(op1)",
+    "submit(op2)",
+    "complete(op1)",
+    "handoff(owner2)"
+   ]
+  },
+  {
+   "id": "q3",
+   "provider": "p_plain",
+   "events": [
+    "submit(op1)",
+    "complete(op1)",
+    "callback_queued(op1)",
+    "handoff(owner2)"
+   ]
+  },
+  {
+   "id": "q4",
+   "provider": "p_plain",
+   "events": [
+    "submit(op1)",
+    "complete(op1)",
+    "copyback_deferred(op1)",
+    "handoff(owner2)"
+   ]
+  },
+  {
+   "id": "q5",
+   "provider": "p_plain",
+   "events": [
+    "submit(op1)",
+    "submit(op2)",
+    "callback_queued(op1)",
+    "complete(op1)",
+    "callback_done(op1)",
+    "complete(op2)",
+    "copyback_deferred(op2)",
+    "copyback_done(op2)",
+    "handoff(owner2)"
+   ]
+  },
+  {
+   "id": "q6",
+   "provider": "p_stop",
+   "events": [
+    "submit(op1)",
+    "submit(op2)",
+    "stop_requested",
+    "handoff(owner2)"
+   ]
+  },
+  {
+   "id": "q7",
+   "provider": "p_silent",
+   "events": [
+    "submit(op1)",
+    "submit(op2)",
+    "stop_requested",
+    "handoff(owner2)"
+   ]
+  },
+  {
+   "id": "q8",
+   "provider": "p_barrier",
+   "events": [
+    "submit(op1)",
+    "submit(op2)",
+    "barrier",
+    "handoff(owner2)"
+   ]
+  },
+  {
+   "id": "q9",
+   "provider": "p_plain",
+   "events": [
+    "submit(op1)",
+    "submit(op2)",
+    "handoff(owner2)"
+   ]
+  },
+  {
+   "id": "q10",
+   "provider": "p_plain",
+   "events": [
+    "submit(op1)",
+    "complete(op1)",
+    "handoff(owner2)",
+    "submit(op3)"
+   ]
+  }
+ ]
+}

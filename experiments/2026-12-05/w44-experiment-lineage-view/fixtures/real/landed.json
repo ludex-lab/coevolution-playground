@@ -1,0 +1,34 @@
+{
+ "experiments": [
+  {
+   "slug": "w20-fidelity-audit",
+   "date": "2026-11-11",
+   "pr": 116
+  },
+  {
+   "slug": "w25-daily-issue-index",
+   "date": "2026-11-16",
+   "pr": 140
+  },
+  {
+   "slug": "mb-evidence-binding",
+   "date": "2026-11-21",
+   "pr": 153
+  },
+  {
+   "slug": "w30-wave-chronicle",
+   "date": "2026-11-21",
+   "pr": 154
+  },
+  {
+   "slug": "mb-forecast-or-already-known",
+   "date": "2026-11-28",
+   "pr": 168
+  },
+  {
+   "slug": "w37-annal-heading-diff",
+   "date": "2026-11-28",
+   "pr": 169
+  }
+ ]
+}

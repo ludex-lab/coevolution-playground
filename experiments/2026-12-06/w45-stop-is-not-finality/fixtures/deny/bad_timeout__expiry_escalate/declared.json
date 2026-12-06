@@ -1,0 +1,16 @@
+{
+ "TIMEOUT": {
+  "seconds": 300,
+  "on_expiry": "ESCALATE"
+ },
+ "rows": [
+  [
+   "d1",
+   "PASS",
+   "signalled",
+   "PASS",
+   "retired",
+   "-"
+  ]
+ ]
+}

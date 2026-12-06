@@ -1,0 +1,16 @@
+{
+ "TIMEOUT": {
+  "seconds": 300,
+  "on_expiry": "DENY"
+ },
+ "rows": [
+  [
+   "d1",
+   "PASS",
+   "signalled",
+   "PASS",
+   "retired",
+   "-"
+  ]
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "experiments": [
+  {
+   "slug": "w90-aaa-one",
+   "date": "2026-01-01",
+   "pr": 9001
+  },
+  {
+   "slug": "w90-bbb-two",
+   "date": "2026-01-02",
+   "pr": 9002
+  },
+  {
+   "slug": "w90-ccc-three",
+   "date": "2026-01-03",
+   "pr": 9003
+  }
+ ]
+}

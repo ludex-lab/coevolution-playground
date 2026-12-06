@@ -1,0 +1,54 @@
+{
+ "experiments": [
+  {
+   "slug": "w90-build-one",
+   "date": "2026-01-01",
+   "pr": 1
+  },
+  {
+   "slug": "w90-alpha-base",
+   "date": "2026-01-02",
+   "pr": 9001
+  },
+  {
+   "slug": "mb-foo-bar",
+   "date": "2026-01-03",
+   "pr": 9006
+  },
+  {
+   "slug": "w91-unmapped-thing",
+   "date": "2026-01-04",
+   "pr": 9007
+  },
+  {
+   "slug": "w90-beta-mid",
+   "date": "2026-01-05",
+   "pr": 9002
+  },
+  {
+   "slug": "w90-pr-target",
+   "date": "2026-01-06",
+   "pr": 9008
+  },
+  {
+   "slug": "w90-gamma-late",
+   "date": "2026-01-09",
+   "pr": 9003
+  },
+  {
+   "slug": "w90-delta-same",
+   "date": "2026-01-09",
+   "pr": 9004
+  },
+  {
+   "slug": "w90-twin-one",
+   "date": "2026-01-12",
+   "pr": 9005
+  },
+  {
+   "slug": "w90-twin-two",
+   "date": "2026-01-12",
+   "pr": 9005
+  }
+ ]
+}

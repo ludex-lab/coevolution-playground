@@ -1,0 +1,83 @@
+TIMEOUT={"seconds":300,"on_expiry":"DENY"}
+== unittest
+......................................................................
+----------------------------------------------------------------------
+Ran 70 tests
+
+OK
+unittest exit=0
+== demo twice, byte compare, and equal to transcript.md
+demo exit=0
+cmp demo run1 run2: identical
+cmp demo transcript.md: identical
+== real bytes (pinned copies of two landed READMEs): exit 0, output twice
+real exit=0
+cmp real run1 run2: identical
+edges of w30-wave-chronicle:
+w30-wave-chronicle ok mb-evidence-binding
+w30-wave-chronicle ok w20-fidelity-audit
+w30-wave-chronicle ok w25-daily-issue-index
+== synthetic plants: exit 0, output twice
+plants exit=0
+cmp plants run1 run2: identical
+== one fixture per DENY code: exit 2, empty stdout, one stderr line
+missing_input: exit=2 stdout_bytes=0 stderr_lines=1
+DENY missing_input: landed.json is missing
+cmp missing_input run1 run2: identical
+bad_json: exit=2 stdout_bytes=0 stderr_lines=1
+DENY bad_json: prefixes.json is not valid JSON (Expecting value: line 2 column 1 (char 20))
+cmp bad_json run1 run2: identical
+unknown_key: exit=2 stdout_bytes=0 stderr_lines=1
+DENY unknown_key: landed.json has unknown key 'extra'
+cmp unknown_key run1 run2: identical
+pin_mismatch: exit=2 stdout_bytes=0 stderr_lines=1
+DENY pin_mismatch: experiments/2026-01-03/w90-ccc-three/README.md sha256 is 3a9ff98e56f3, pinned 711ad61f8606
+cmp pin_mismatch run1 run2: identical
+unpinned_input: exit=2 stdout_bytes=0 stderr_lines=1
+DENY unpinned_input: experiments/2026-01-02/w90-bbb-two/README.md is not listed in pins.txt
+cmp unpinned_input run1 run2: identical
+timeout: exit=2 stdout_bytes=0 stderr_lines=1
+DENY timeout: deadline of 0 seconds reached (on_expiry DENY)
+cmp timeout run1 run2: identical
+== mismatch fixtures: exit 1
+wrong_class: exit=1
+cmp wrong_class run1 run2: identical
+missing_row: exit=1
+cmp missing_row run1 run2: identical
+extra_row: exit=1
+cmp extra_row run1 run2: identical
+row_order_swap: exit=1
+cmp row_order_swap run1 run2: identical
+flag_not_declared: exit=1
+cmp flag_not_declared run1 run2: identical
+== mutants (control first), output twice
+SURVIVED          control                    unmutated probe:yes
+KILLED-behaviour  backtick_only              required  probe:yes {"failures": 20, "errors": 0, "failed": 20, "errored": 0}
+KILLED-behaviour  bare_n_as_edge             required  probe:yes {"failures": 6, "errors": 0, "failed": 6, "errored": 0}
+KILLED-behaviour  drop_path_slugs            required  probe:yes {"failures": 7, "errors": 0, "failed": 7, "errored": 0}
+KILLED-behaviour  later_counts_as_parent     required  probe:yes {"failures": 6, "errors": 0, "failed": 6, "errored": 0}
+KILLED-behaviour  unresolved_counted         required  probe:yes {"failures": 5, "errors": 0, "failed": 5, "errored": 0}
+KILLED-behaviour  substring_match            required  probe:yes {"failures": 8, "errors": 0, "failed": 8, "errored": 0}
+KILLED-behaviour  self_edge                  required  probe:yes {"failures": 4, "errors": 0, "failed": 4, "errored": 0}
+KILLED-behaviour  unmapped_pr_counted        required  probe:yes {"failures": 2, "errors": 0, "failed": 2, "errored": 0}
+KILLED-behaviour  order_unknown_counted      required  probe:yes {"failures": 4, "errors": 0, "failed": 4, "errored": 0}
+KILLED-behaviour  pin_check_off              required  probe:yes {"failures": 3, "errors": 0, "failed": 3, "errored": 0}
+KILLED-behaviour  timeout_counts_as_kill     required  probe:yes {"failures": 1, "errors": 0, "failed": 1, "errored": 0}
+KILLED-behaviour  crash_counts_as_kill       required  probe:yes {"failures": 1, "errors": 0, "failed": 1, "errored": 0}
+KILLED-behaviour  probe_unchecked            required  probe:yes {"failures": 1, "errors": 0, "failed": 1, "errored": 0}
+KILLED-behaviour  unmapped_counted           extra     probe:yes {"failures": 3, "errors": 0, "failed": 3, "errored": 0}
+KILLED-behaviour  prefix_unchecked           extra     probe:yes {"failures": 3, "errors": 0, "failed": 3, "errored": 0}
+KILLED-behaviour  timeout_ignored            extra     probe:yes {"failures": 2, "errors": 0, "failed": 2, "errored": 0}
+KILLED-behaviour  deny_exit_one              extra     probe:yes {"failures": 70, "errors": 0, "failed": 70, "errored": 0}
+KILLED-behaviour  mismatch_exits_zero        extra     probe:yes {"failures": 6, "errors": 0, "failed": 6, "errored": 0}
+KILLED-behaviour  order_swap_tolerated       extra     probe:yes {"failures": 2, "errors": 0, "failed": 2, "errored": 0}
+KILLED-behaviour  unpinned_tolerated         extra     probe:yes {"failures": 4, "errors": 0, "failed": 4, "errored": 0}
+KILLED-behaviour  unknown_key_tolerated      extra     probe:yes {"failures": 4, "errors": 0, "failed": 4, "errored": 0}
+KILLED-behaviour  duplicate_key_tolerated    extra     probe:yes {"failures": 2, "errors": 0, "failed": 2, "errored": 0}
+KILLED-behaviour  pr_not_mapped_via_landed   extra     probe:yes {"failures": 2, "errors": 0, "failed": 2, "errored": 0}
+KILLED-behaviour  path_kind_dropped          extra     probe:yes {"failures": 3, "errors": 0, "failed": 3, "errored": 0}
+KILLED-behaviour  table_not_sorted           extra     probe:yes {"failures": 3, "errors": 0, "failed": 3, "errored": 0}
+KILLED-behaviour  date_order_ignored         extra     probe:yes {"failures": 3, "errors": 0, "failed": 3, "errored": 0}
+killed-behaviour 26 / crash 0 / timeout 0 / survived 0 (of 26; required 13; control survived)
+mutants exit=0
+cmp mutants run1 run2: identical

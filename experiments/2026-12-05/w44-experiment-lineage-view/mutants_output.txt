@@ -1,0 +1,28 @@
+SURVIVED          control                    unmutated probe:yes
+KILLED-behaviour  backtick_only              required  probe:yes {"failures": 20, "errors": 0, "failed": 20, "errored": 0}
+KILLED-behaviour  bare_n_as_edge             required  probe:yes {"failures": 6, "errors": 0, "failed": 6, "errored": 0}
+KILLED-behaviour  drop_path_slugs            required  probe:yes {"failures": 7, "errors": 0, "failed": 7, "errored": 0}
+KILLED-behaviour  later_counts_as_parent     required  probe:yes {"failures": 6, "errors": 0, "failed": 6, "errored": 0}
+KILLED-behaviour  unresolved_counted         required  probe:yes {"failures": 5, "errors": 0, "failed": 5, "errored": 0}
+KILLED-behaviour  substring_match            required  probe:yes {"failures": 8, "errors": 0, "failed": 8, "errored": 0}
+KILLED-behaviour  self_edge                  required  probe:yes {"failures": 4, "errors": 0, "failed": 4, "errored": 0}
+KILLED-behaviour  unmapped_pr_counted        required  probe:yes {"failures": 2, "errors": 0, "failed": 2, "errored": 0}
+KILLED-behaviour  order_unknown_counted      required  probe:yes {"failures": 4, "errors": 0, "failed": 4, "errored": 0}
+KILLED-behaviour  pin_check_off              required  probe:yes {"failures": 3, "errors": 0, "failed": 3, "errored": 0}
+KILLED-behaviour  timeout_counts_as_kill     required  probe:yes {"failures": 1, "errors": 0, "failed": 1, "errored": 0}
+KILLED-behaviour  crash_counts_as_kill       required  probe:yes {"failures": 1, "errors": 0, "failed": 1, "errored": 0}
+KILLED-behaviour  probe_unchecked            required  probe:yes {"failures": 1, "errors": 0, "failed": 1, "errored": 0}
+KILLED-behaviour  unmapped_counted           extra     probe:yes {"failures": 3, "errors": 0, "failed": 3, "errored": 0}
+KILLED-behaviour  prefix_unchecked           extra     probe:yes {"failures": 3, "errors": 0, "failed": 3, "errored": 0}
+KILLED-behaviour  timeout_ignored            extra     probe:yes {"failures": 2, "errors": 0, "failed": 2, "errored": 0}
+KILLED-behaviour  deny_exit_one              extra     probe:yes {"failures": 70, "errors": 0, "failed": 70, "errored": 0}
+KILLED-behaviour  mismatch_exits_zero        extra     probe:yes {"failures": 6, "errors": 0, "failed": 6, "errored": 0}
+KILLED-behaviour  order_swap_tolerated       extra     probe:yes {"failures": 2, "errors": 0, "failed": 2, "errored": 0}
+KILLED-behaviour  unpinned_tolerated         extra     probe:yes {"failures": 4, "errors": 0, "failed": 4, "errored": 0}
+KILLED-behaviour  unknown_key_tolerated      extra     probe:yes {"failures": 4, "errors": 0, "failed": 4, "errored": 0}
+KILLED-behaviour  duplicate_key_tolerated    extra     probe:yes {"failures": 2, "errors": 0, "failed": 2, "errored": 0}
+KILLED-behaviour  pr_not_mapped_via_landed   extra     probe:yes {"failures": 2, "errors": 0, "failed": 2, "errored": 0}
+KILLED-behaviour  path_kind_dropped          extra     probe:yes {"failures": 3, "errors": 0, "failed": 3, "errored": 0}
+KILLED-behaviour  table_not_sorted           extra     probe:yes {"failures": 3, "errors": 0, "failed": 3, "errored": 0}
+KILLED-behaviour  date_order_ignored         extra     probe:yes {"failures": 3, "errors": 0, "failed": 3, "errored": 0}
+killed-behaviour 26 / crash 0 / timeout 0 / survived 0 (of 26; required 13; control survived)

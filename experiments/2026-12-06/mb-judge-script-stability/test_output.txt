@@ -1,0 +1,59 @@
+TIMEOUT={"seconds":300,"on_expiry":"DENY"}
+== unittest
+.......................................
+----------------------------------------------------------------------
+Ran 39 tests
+
+OK
+unittest exit=0
+== demo twice, byte compare, and equal to transcript.md
+demo exit=0
+cmp demo run1 run2: identical
+cmp demo transcript.md: identical
+== valid plants: exit 0, output twice
+valid exit=0
+cmp valid run1 run2: identical
+A/B split on model change: i1 i2
+marked PARTIAL: iv1
+RESULT: MATCH (8 rows equal the declared table)
+== mismatch fixtures: exit 1
+b_reads_like_a: exit=1
+extra_row: exit=1
+missing_row: exit=1
+partial_dropped: exit=1
+row_order_swap: exit=1
+substring_view: exit=1
+unmapped_zero: exit=1
+unstable_called_change: exit=1
+== DENY fixtures: exit 2, empty stdout, one stderr line
+bad_json__declared_trailing_comma: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__nan: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__not_utf8: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__truncated: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_timeout__declared: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_timeout
+bad_timeout__expiry: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_timeout
+bad_timeout__seconds: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_timeout
+bad_type__cases_not_list: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__empty_original: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__float: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__short_row: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__unmapped_str: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_value__plant: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+duplicate_id: exit=2 stdout_bytes=0 stderr_lines=1 DENY duplicate_id
+missing_input__cases: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_input
+missing_input__declared: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_input
+missing_key__case: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+missing_key__judge: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+unknown_judge: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_judge
+unknown_key__case: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__declared: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__top: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+== mutants (control first), output twice, equal to mutants_output.txt
+mutants exit=0
+cmp mutants run1 run2: identical
+cmp mutants mutants_output.txt: identical
+killed-behaviour 24 / crash 0 / timeout 0 / survived 0 (of 24; required 11; control survived)
+== SHA256SUMS
+sha256sum -c: OK (63 files)
+pyc/__pycache__: 0
+run_tests exit=0

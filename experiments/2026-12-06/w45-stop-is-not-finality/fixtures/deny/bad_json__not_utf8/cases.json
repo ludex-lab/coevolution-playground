@@ -1,0 +1,25 @@
+{
+ "TIMEOUT": {
+  "seconds": 300,
+  "on_expiry": "DENY"
+ },
+ "providers": {
+  "p_plain": {
+   "stop_retires_queued": false,
+   "completion_retires_callbacks": false,
+   "completion_retires_copybacks": false,
+   "barrier_retires_all": false
+  }
+ },
+ "cases": [
+  {
+   "id": "dÿ",
+   "provider": "p_plain",
+   "events": [
+    "submit(op1)",
+    "complete(op1)",
+    "handoff(owner2)"
+   ]
+  }
+ ]
+}

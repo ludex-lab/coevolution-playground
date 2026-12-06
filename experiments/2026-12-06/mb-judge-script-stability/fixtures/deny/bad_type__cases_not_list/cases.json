@@ -1,0 +1,29 @@
+{
+  "timeout": {
+    "seconds": 300,
+    "on_expiry": "DENY"
+  },
+  "judges": {
+    "J1": {
+      "devanagari": [
+        "आम",
+        "केला",
+        "लाल"
+      ],
+      "bengali": []
+    },
+    "J2": {
+      "devanagari": [
+        "आम",
+        "केला",
+        "लाल"
+      ],
+      "bengali": [
+        "আম",
+        "কেলা",
+        "লাল"
+      ]
+    }
+  },
+  "cases": {}
+}
