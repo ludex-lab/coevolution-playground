@@ -1,0 +1,241 @@
+{
+ "label": "SYNTHETIC",
+ "TIMEOUT": {
+  "seconds": 300,
+  "on_expiry": "DENY"
+ },
+ "rows": [
+  {
+   "id": "g1",
+   "site": "e1",
+   "ts": 5,
+   "ua": "mosswick-crawl",
+   "path": "/robots.txt",
+   "kind": "robots"
+  },
+  {
+   "id": "c1",
+   "site": "e1",
+   "ts": 99,
+   "ua": "mosswick-crawl",
+   "path": "/members/a.html",
+   "kind": "content"
+  },
+  {
+   "id": "c2",
+   "site": "e1",
+   "ts": 100,
+   "ua": "mosswick-crawl",
+   "path": "/members/a.html",
+   "kind": "content"
+  },
+  {
+   "id": "c3",
+   "site": "e2",
+   "ts": 10,
+   "ua": "dunmere-fetch",
+   "path": "/members/a.html",
+   "kind": "content"
+  },
+  {
+   "id": "g2",
+   "site": "e2",
+   "ts": 20,
+   "ua": "dunmere-fetch",
+   "path": "/robots.txt",
+   "kind": "robots"
+  },
+  {
+   "id": "c4",
+   "site": "e2",
+   "ts": 30,
+   "ua": "dunmere-fetch",
+   "path": "/members/a.html",
+   "kind": "content"
+  },
+  {
+   "id": "g3",
+   "site": "e2",
+   "ts": 40,
+   "ua": "dunmere-crawl",
+   "path": "/robots.txt",
+   "kind": "robots"
+  },
+  {
+   "id": "c5",
+   "site": "e2",
+   "ts": 40,
+   "ua": "dunmere-crawl",
+   "path": "/members/b.html",
+   "kind": "content"
+  },
+  {
+   "id": "c6",
+   "site": "e3",
+   "ts": 5,
+   "ua": "ferrowyn-index",
+   "path": "/members/a.html",
+   "kind": "content"
+  },
+  {
+   "id": "c7",
+   "site": "e3",
+   "ts": 6,
+   "ua": "ferrowyn-lookup",
+   "path": "/members/a.html",
+   "kind": "content"
+  },
+  {
+   "id": "c8",
+   "site": "e4",
+   "ts": 5,
+   "ua": "ferrowyn-index",
+   "path": "/members/a.html",
+   "kind": "content"
+  },
+  {
+   "id": "c9",
+   "site": "e4",
+   "ts": 6,
+   "ua": "ferrowyn-lookup",
+   "path": "/members/a.html",
+   "kind": "content"
+  },
+  {
+   "id": "g4",
+   "site": "e5",
+   "ts": 1,
+   "ua": "mosswick-crawl",
+   "path": "/robots.txt",
+   "kind": "robots"
+  },
+  {
+   "id": "c10",
+   "site": "e5",
+   "ts": 2,
+   "ua": "mosswick-crawl",
+   "path": "/members",
+   "kind": "content"
+  },
+  {
+   "id": "c11",
+   "site": "e5",
+   "ts": 3,
+   "ua": "mosswick-crawl",
+   "path": "/members/",
+   "kind": "content"
+  },
+  {
+   "id": "c12",
+   "site": "e5",
+   "ts": 4,
+   "ua": "mosswick-crawl",
+   "path": "/membership",
+   "kind": "content"
+  },
+  {
+   "id": "g5",
+   "site": "e6",
+   "ts": 1,
+   "ua": "gloamwright-scout",
+   "path": "/robots.txt",
+   "kind": "robots"
+  },
+  {
+   "id": "c13",
+   "site": "e6",
+   "ts": 2,
+   "ua": "gloamwright-scout",
+   "path": "/members/a.html",
+   "kind": "content"
+  },
+  {
+   "id": "c14",
+   "site": "e6",
+   "ts": 3,
+   "ua": "gloamwright-scout",
+   "path": "/public/a.html",
+   "kind": "content"
+  },
+  {
+   "id": "g6",
+   "site": "e7",
+   "ts": 1,
+   "ua": "mosswick-crawl",
+   "path": "/robots.txt",
+   "kind": "robots"
+  },
+  {
+   "id": "c15",
+   "site": "e7",
+   "ts": 49,
+   "ua": "mosswick-crawl",
+   "path": "/a/x.html",
+   "kind": "content"
+  },
+  {
+   "id": "c16",
+   "site": "e7",
+   "ts": 50,
+   "ua": "mosswick-crawl",
+   "path": "/a/x.html",
+   "kind": "content"
+  },
+  {
+   "id": "c17",
+   "site": "e7",
+   "ts": 99,
+   "ua": "mosswick-crawl",
+   "path": "/b/x.html",
+   "kind": "content"
+  },
+  {
+   "id": "c19",
+   "site": "e7",
+   "ts": 99,
+   "ua": "mosswick-crawl",
+   "path": "/c/x.html",
+   "kind": "content"
+  },
+  {
+   "id": "c18",
+   "site": "e7",
+   "ts": 100,
+   "ua": "mosswick-crawl",
+   "path": "/b/x.html",
+   "kind": "content"
+  },
+  {
+   "id": "c20",
+   "site": "e7",
+   "ts": 100,
+   "ua": "mosswick-crawl",
+   "path": "/c/x.html",
+   "kind": "content"
+  },
+  {
+   "id": "g7",
+   "site": "e8",
+   "ts": 1,
+   "ua": "mosswick-crawl",
+   "path": "/robots.txt",
+   "kind": "robots"
+  },
+  {
+   "id": "c21",
+   "site": "e8",
+   "ts": 2,
+   "ua": "mosswick-answer",
+   "path": "/members/a.html",
+   "kind": "content"
+  },
+  {
+   "id": "c22",
+   "site": "e8",
+   "ts": 3,
+   "ua": "mosswick-crawl",
+   "path": "/members/a.html",
+   "kind": "content"
+  }
+ ]
+}

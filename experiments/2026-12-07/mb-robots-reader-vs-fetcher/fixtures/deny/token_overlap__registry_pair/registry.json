@@ -1,0 +1,31 @@
+{
+ "label": "SYNTHETIC",
+ "TIMEOUT": {
+  "seconds": 300,
+  "on_expiry": "DENY"
+ },
+ "providers": [
+  {
+   "provider": "mosswick",
+   "channels": {
+    "training": "mosswick-crawl",
+    "search": "mosswick-index",
+    "retrieval": "mosswick-answer"
+   }
+  },
+  {
+   "provider": "dunmere",
+   "channels": {
+    "training": "dunmere-crawl",
+    "retrieval": "dunmere-fetch"
+   }
+  },
+  {
+   "provider": "ferrowyn",
+   "channels": {
+    "search": "ferrowyn-index",
+    "retrieval": "ferrowyn-index-two"
+   }
+  }
+ ]
+}

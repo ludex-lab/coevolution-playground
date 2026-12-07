@@ -1,0 +1,78 @@
+TIMEOUT={"seconds":60,"on_expiry":"DENY"}
+== unittest (python3 -B -m unittest discover)
+..................................................
+----------------------------------------------------------------------
+Ran 50 tests
+
+OK
+unittest exit=0
+== demo twice, byte compare, and equal to transcript.md
+demo exit=0
+cmp demo run1 run2: identical
+cmp demo transcript.md: identical
+== valid issues x declared files: the authored runs (arm B exit, arm A exit)
+r01: B exit=0 A exit=0 as authored
+r02: B exit=0 A exit=1 as authored
+r03: B exit=0 A exit=1 as authored
+r04: B exit=0 A exit=1 as authored
+r05: B exit=0 A exit=1 as authored
+r06: B exit=1 A exit=0 as authored
+r07: B exit=0 A exit=0 as authored
+r08: B exit=1 A exit=0 as authored
+r09: B exit=0 A exit=1 as authored
+r10: B exit=1 A exit=1 as authored
+r11: B exit=1 A exit=1 as authored
+r12: B exit=0 A exit=0 as authored
+r13: B exit=0 A exit=1 as authored
+r14: B exit=0 A exit=1 as authored
+r15: B exit=1 A exit=1 as authored
+r16: B exit=1 A exit=1 as authored
+r17: B exit=1 A exit=1 as authored
+r18: B exit=1 A exit=1 as authored
+r19: B exit=1 A exit=1 as authored
+== DENY fixtures: exit 2, empty stdout, one stderr line
+bad_bytes__bom: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_bytes
+bad_bytes__cr: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_bytes
+bad_count__float: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_count
+bad_count__negative: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_count
+bad_count__string_three: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_count
+bad_count__true: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_count
+bad_json__duplicate_key: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__nan: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__not_json: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__not_utf8: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__truncated: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_notes_counted__null: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_notes_counted
+bad_notes_counted__other_string: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_notes_counted
+bad_notes_counted__string_true: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_notes_counted
+bad_on_unmeasured__null: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_on_unmeasured
+bad_on_unmeasured__pass: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_on_unmeasured
+bad_timeout__expiry: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_timeout
+bad_timeout__extra_field: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_timeout
+bad_timeout__seconds: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_timeout
+bad_type__declared_not_object: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__issue_string: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__rows_not_list: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_value__empty_heading: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__prefix_not_ascii: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+duplicate_area__rows: exit=2 stdout_bytes=0 stderr_lines=1 DENY duplicate_area
+missing_input__declared: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_input
+missing_input__issue: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_input
+missing_key__declared_notes_counted: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+missing_key__declared_timeout: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+missing_key__issue_blocks: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+missing_key__row_count: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+oversized__issue: exit=2 stdout_bytes=0 stderr_lines=1 DENY oversized
+unknown_key__block: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__declared: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__issue_top: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__row: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+== mutants (control first), output twice, equal to mutants_output.txt
+mutants exit=0
+cmp mutants run1 run2: identical
+cmp mutants mutants_output.txt: identical
+killed 25 / crash 0 / timeout 0 / runner_error 0 / survived 0 (of 25; required 9; control survived)
+== SHA256SUMS
+sha256sum -c: OK (101 files)
+pyc/__pycache__: 0
+run_tests exit=0

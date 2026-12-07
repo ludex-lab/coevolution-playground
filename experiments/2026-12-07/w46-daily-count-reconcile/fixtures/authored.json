@@ -1,0 +1,156 @@
+{
+ "runs": [
+  {
+   "run": "r01",
+   "issue": "v01_clean",
+   "declared": "d_undeclared",
+   "arm_a": "OK",
+   "arm_b": "RECONCILED",
+   "exit": 0
+  },
+  {
+   "run": "r02",
+   "issue": "v02_crosslisted",
+   "declared": "d_undeclared",
+   "arm_a": "ALARM",
+   "arm_b": "RECONCILED",
+   "exit": 0
+  },
+  {
+   "run": "r03",
+   "issue": "v03_crosslisted_two",
+   "declared": "d_undeclared",
+   "arm_a": "ALARM",
+   "arm_b": "RECONCILED",
+   "exit": 0
+  },
+  {
+   "run": "r04",
+   "issue": "v04_uncounted_note",
+   "declared": "d_false",
+   "arm_a": "ALARM",
+   "arm_b": "RECONCILED",
+   "exit": 0
+  },
+  {
+   "run": "r05",
+   "issue": "v04_uncounted_note",
+   "declared": "d_undeclared",
+   "arm_a": "ALARM",
+   "arm_b": "RECONCILED",
+   "exit": 0
+  },
+  {
+   "run": "r06",
+   "issue": "v05_counted_correction",
+   "declared": "d_undeclared",
+   "arm_a": "OK",
+   "arm_b": "HOLD note_convention_undeclared",
+   "exit": 1
+  },
+  {
+   "run": "r07",
+   "issue": "v05_counted_correction",
+   "declared": "d_true",
+   "arm_a": "OK",
+   "arm_b": "RECONCILED",
+   "exit": 0
+  },
+  {
+   "run": "r08",
+   "issue": "v05_counted_correction",
+   "declared": "d_false",
+   "arm_a": "OK",
+   "arm_b": "ESCALATE unexplained_difference",
+   "exit": 1
+  },
+  {
+   "run": "r09",
+   "issue": "v06_text_only",
+   "declared": "d_undeclared",
+   "arm_a": "ALARM",
+   "arm_b": "SAFE_FALLBACK not_measured",
+   "exit": 0
+  },
+  {
+   "run": "r10",
+   "issue": "v07_missing_story",
+   "declared": "d_undeclared",
+   "arm_a": "ALARM",
+   "arm_b": "ESCALATE unexplained_difference",
+   "exit": 1
+  },
+  {
+   "run": "r11",
+   "issue": "v08_extra_story",
+   "declared": "d_undeclared",
+   "arm_a": "ALARM",
+   "arm_b": "ESCALATE unexplained_difference",
+   "exit": 1
+  },
+  {
+   "run": "r12",
+   "issue": "v09_empty_zeros",
+   "declared": "d_undeclared",
+   "arm_a": "OK",
+   "arm_b": "RECONCILED",
+   "exit": 0
+  },
+  {
+   "run": "r13",
+   "issue": "v10_no_table",
+   "declared": "d_undeclared",
+   "arm_a": "ALARM",
+   "arm_b": "SAFE_FALLBACK not_measured",
+   "exit": 0
+  },
+  {
+   "run": "r14",
+   "issue": "v11_entity_apostrophe",
+   "declared": "d_false",
+   "arm_a": "ALARM",
+   "arm_b": "RECONCILED",
+   "exit": 0
+  },
+  {
+   "run": "r15",
+   "issue": "v12_typographic_apostrophe",
+   "declared": "d_undeclared",
+   "arm_a": "ALARM",
+   "arm_b": "ESCALATE unexplained_difference",
+   "exit": 1
+  },
+  {
+   "run": "r16",
+   "issue": "v13_note_plus",
+   "declared": "d_undeclared",
+   "arm_a": "ALARM",
+   "arm_b": "HOLD note_convention_undeclared",
+   "exit": 1
+  },
+  {
+   "run": "r17",
+   "issue": "v14_zero_table_one_story",
+   "declared": "d_undeclared",
+   "arm_a": "ALARM",
+   "arm_b": "ESCALATE unexplained_difference",
+   "exit": 1
+  },
+  {
+   "run": "r18",
+   "issue": "v02_crosslisted",
+   "declared": "d_no_crosslist",
+   "arm_a": "ALARM",
+   "arm_b": "ESCALATE unexplained_difference",
+   "exit": 1
+  },
+  {
+   "run": "r19",
+   "issue": "v13_note_plus",
+   "declared": "d_true",
+   "arm_a": "ALARM",
+   "arm_b": "ESCALATE unexplained_difference",
+   "exit": 1
+  }
+ ]
+}

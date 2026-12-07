@@ -1,0 +1,31 @@
+{
+ "issue": 9001,
+ "rows": [
+  {
+   "area": "Area A",
+   "count": 2,
+   "record": "Sample record 1"
+  },
+  {
+   "area": "Area B",
+   "count": 1,
+   "record": "Sample record 2"
+  },
+  {
+   "area": "Area C",
+   "count": 0,
+   "record": "Sample record 3"
+  }
+ ],
+ "blocks": [
+  {
+   "heading": "Sample story one"
+  },
+  {
+   "heading": "Sample story two"
+  },
+  {
+   "heading": "Notebook tool cuts drafting time"
+  }
+ ]
+}

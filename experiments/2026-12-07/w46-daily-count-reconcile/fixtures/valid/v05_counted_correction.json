@@ -1,0 +1,37 @@
+{
+ "issue": 9005,
+ "rows": [
+  {
+   "area": "Area A",
+   "count": 1,
+   "record": "A correction concerning an earlier sample item."
+  },
+  {
+   "area": "Area B",
+   "count": 3,
+   "record": "Sample record 2"
+  },
+  {
+   "area": "Area C",
+   "count": 1,
+   "record": "Sample record 3"
+  }
+ ],
+ "blocks": [
+  {
+   "heading": "Correction: sample withdrawn item"
+  },
+  {
+   "heading": "Sample story one"
+  },
+  {
+   "heading": "Sample story two"
+  },
+  {
+   "heading": "Sample story three"
+  },
+  {
+   "heading": "Sample story four"
+  }
+ ]
+}

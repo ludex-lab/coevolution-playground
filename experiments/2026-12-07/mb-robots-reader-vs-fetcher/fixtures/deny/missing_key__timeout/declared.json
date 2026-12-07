@@ -1,0 +1,82 @@
+{
+ "label": "SYNTHETIC",
+ "rows": [
+  {
+   "id": "c1",
+   "a": "PASS",
+   "considered": "yes",
+   "b": "PASS",
+   "label": "PASS"
+  },
+  {
+   "id": "c2",
+   "a": "PASS",
+   "considered": "yes",
+   "b": "PASS",
+   "label": "PASS"
+  },
+  {
+   "id": "c3",
+   "a": "PASS",
+   "considered": "yes",
+   "b": "PASS",
+   "label": "PASS"
+  },
+  {
+   "id": "c4",
+   "a": "PASS",
+   "considered": "no",
+   "b": "FAIL",
+   "label": "FETCHER_NEVER_READ_DIRECTIVE"
+  },
+  {
+   "id": "c5",
+   "a": "PASS",
+   "considered": "yes",
+   "b": "PASS",
+   "label": "PASS"
+  },
+  {
+   "id": "c6",
+   "a": "PASS",
+   "considered": "no",
+   "b": "FAIL",
+   "label": "BLOCKED_BY_WILDCARD"
+  },
+  {
+   "id": "c7",
+   "a": "PASS",
+   "considered": "yes",
+   "b": "PASS",
+   "label": "PASS"
+  },
+  {
+   "id": "c8",
+   "a": "PASS",
+   "considered": "no",
+   "b": "UNKNOWN",
+   "label": "UNATTRIBUTED_AGENT"
+  },
+  {
+   "id": "c9",
+   "a": "FAIL",
+   "considered": "yes",
+   "b": "FAIL",
+   "label": "DISOBEYED_DIRECTIVE"
+  },
+  {
+   "id": "c10",
+   "a": "PASS",
+   "considered": "yes",
+   "b": "PASS",
+   "label": "PASS"
+  },
+  {
+   "id": "c11",
+   "a": "PASS",
+   "considered": "yes",
+   "b": "PASS",
+   "label": "PASS"
+  }
+ ]
+}

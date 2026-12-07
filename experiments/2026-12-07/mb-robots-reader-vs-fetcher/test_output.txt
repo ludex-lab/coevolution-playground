@@ -1,0 +1,106 @@
+TIMEOUT={"seconds":300,"on_expiry":"DENY"}
+== unittest
+..........................................................
+----------------------------------------------------------------------
+Ran 58 tests
+
+OK
+unittest exit=0
+== demo twice, byte compare, and equal to transcript.md
+demo exit=0
+cmp demo run1 run2: identical
+cmp demo transcript.md: identical
+== valid sets: exit 0, output twice
+valid/plants exit=0
+cmp valid/plants run1 run2: identical
+rows: 11; B FAIL: 3; B UNKNOWN (not a violation): 1
+A/B splits (A PASS, B FAIL): c4 c6
+unknown: c8
+RESULT: MATCH
+valid/edges exit=0
+cmp valid/edges run1 run2: identical
+rows: 22; B FAIL: 11; B UNKNOWN (not a violation): 2
+A/B splits (A PASS, B FAIL): c3 c7 c9 c21
+unknown: c13 c14
+RESULT: MATCH
+== mismatch fixtures: exit 1
+b_reads_like_a: exit=1
+boundary_old_version: exit=1
+considered_flipped: exit=1
+extra_row: exit=1
+id_renamed: exit=1
+labels_swapped: exit=1
+missing_row: exit=1
+row_order_swap: exit=1
+split_hidden: exit=1
+unknown_as_fail: exit=1
+wildcard_as_never_read: exit=1
+== DENY fixtures: exit 2, empty stdout, one stderr line
+bad_json__bom: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__comment: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__duplicate_key: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__empty: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__nan: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__not_utf8: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__trailing_comma: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__truncated: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_timeout__expiry: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_timeout
+bad_timeout__extra: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_timeout
+bad_timeout__not_object: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_timeout
+bad_timeout__seconds: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_timeout
+bad_type__bool_ts: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__float_ts: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__group_not_object: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__negative_ts: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__rows_not_list: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__sites_not_object: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__ts_string: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_value__before_first_version: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__content_robots_path: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__declared_enum: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__declared_label: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__effective_not_increasing: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__kind_unknown: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__label_wrong: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__oversized: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__path_no_slash: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__robots_row_path: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__site_unknown: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__token_uppercase: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__too_many_groups: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__ts_goes_back: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+duplicate_id__agent_in_version: exit=2 stdout_bytes=0 stderr_lines=1 DENY duplicate_id
+duplicate_id__declared: exit=2 stdout_bytes=0 stderr_lines=1 DENY duplicate_id
+duplicate_id__provider: exit=2 stdout_bytes=0 stderr_lines=1 DENY duplicate_id
+duplicate_id__registry_token: exit=2 stdout_bytes=0 stderr_lines=1 DENY duplicate_id
+duplicate_id__row: exit=2 stdout_bytes=0 stderr_lines=1 DENY duplicate_id
+missing_input__declared: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_input
+missing_input__log: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_input
+missing_input__registry: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_input
+missing_input__robots: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_input
+missing_key__channels: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+missing_key__declared_b: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+missing_key__effective_from: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+missing_key__label: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+missing_key__timeout: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+missing_key__ts: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+token_overlap__group_inside_registry: exit=2 stdout_bytes=0 stderr_lines=1 DENY token_overlap
+token_overlap__registry_pair: exit=2 stdout_bytes=0 stderr_lines=1 DENY token_overlap
+token_overlap__ua_inside_registry: exit=2 stdout_bytes=0 stderr_lines=1 DENY token_overlap
+unknown_key__declared_row: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__log_row: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__log_top: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__registry_channel: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__registry_provider: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__robots_group: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__robots_top: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__robots_version: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+== mutants (control first), output twice, equal to mutants_output.txt
+mutants exit=0
+cmp mutants run1 run2: identical
+cmp mutants mutants_output.txt: identical
+killed-behaviour 26 / crash 0 / timeout 0 / survived 0 (of 26; required 11; control survived)
+== SHA256SUMS
+sha256sum -c: OK (262 files)
+pyc/__pycache__: 0
+run_tests exit=0

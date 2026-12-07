@@ -1,0 +1,176 @@
+{
+ "label": "SYNTHETIC",
+ "TIMEOUT": {
+  "seconds": 300,
+  "on_expiry": "DENY"
+ },
+ "sites": {
+  "p1": [
+   {
+    "effective_from": 0,
+    "groups": [
+     {
+      "agents": [
+       "mosswick-crawl"
+      ],
+      "blocked": [
+       "/members/"
+      ]
+     },
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": []
+     },
+     {
+      "agents": [
+       "extra-0"
+      ],
+      "blocked": []
+     },
+     {
+      "agents": [
+       "extra-1"
+      ],
+      "blocked": []
+     },
+     {
+      "agents": [
+       "extra-2"
+      ],
+      "blocked": []
+     },
+     {
+      "agents": [
+       "extra-3"
+      ],
+      "blocked": []
+     },
+     {
+      "agents": [
+       "extra-4"
+      ],
+      "blocked": []
+     },
+     {
+      "agents": [
+       "extra-5"
+      ],
+      "blocked": []
+     },
+     {
+      "agents": [
+       "extra-6"
+      ],
+      "blocked": []
+     },
+     {
+      "agents": [
+       "extra-7"
+      ],
+      "blocked": []
+     }
+    ]
+   }
+  ],
+  "p2": [
+   {
+    "effective_from": 0,
+    "groups": [
+     {
+      "agents": [
+       "dunmere-crawl",
+       "dunmere-fetch"
+      ],
+      "blocked": [
+       "/members/"
+      ]
+     },
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": []
+     }
+    ]
+   }
+  ],
+  "p3": [
+   {
+    "effective_from": 0,
+    "groups": [
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": [
+       "/members/"
+      ]
+     }
+    ]
+   }
+  ],
+  "p4": [
+   {
+    "effective_from": 0,
+    "groups": [
+     {
+      "agents": [
+       "mosswick-crawl"
+      ],
+      "blocked": [
+       "/members/"
+      ]
+     },
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": [
+       "/members/"
+      ]
+     }
+    ]
+   }
+  ],
+  "p5": [
+   {
+    "effective_from": 0,
+    "groups": [
+     {
+      "agents": [
+       "mosswick-crawl"
+      ],
+      "blocked": [
+       "/news/"
+      ]
+     },
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": []
+     }
+    ]
+   },
+   {
+    "effective_from": 500,
+    "groups": [
+     {
+      "agents": [
+       "mosswick-crawl"
+      ],
+      "blocked": []
+     },
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": []
+     }
+    ]
+   }
+  ]
+ }
+}

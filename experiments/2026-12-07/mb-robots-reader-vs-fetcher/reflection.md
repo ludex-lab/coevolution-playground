@@ -1,0 +1,9 @@
+# Builder reflection
+
+The hard part was deciding what arm B may call a violation. A robots.txt rule names an agent identity, so the fair question is which identity fetched, not which company did. Arm B therefore judges every content fetch by its own UA and never borrows a sibling's clean record; arm A, which only looks at UAs that read the file themselves, passes exactly the two cases where reader and fetcher differ. I kept those two as the only splits on purpose, so the table says what the idea changes and nothing more. The other choice was the unknown UA: a user-agent string is self-declared, so a fetch by an unregistered UA gets UNKNOWN and is never added to the violation count.
+
+Two small decisions. First, the standard library matches a rule's token as a substring of the UA, so a short token silently covers longer ones; the loader refuses any set where one token sits inside another (DENY token_overlap), which makes "named" an exact test. Second, the version in force is the last one whose effective-from is at or before the fetch time, so a fetch at the exact boundary uses the new version; a test and a mutant pin both sides.
+
+Assumptions: integer timestamps are enough to show the lookup; "read" means a robots fetch by the same UA on the same site at or before the fetch time (a stale read still counts as a read, and then DISOBEYED_DIRECTIVE applies). Open risks: UA strings can be spoofed, so a real log could blame the wrong party in either direction; the sample is a handful of invented rows, not a measurement; and the withdrawn-consent case is left out on purpose.
+
+Practical Ludex line: when a rule or a stop request is written to one agent name, check which identity actually performs the action before calling the whole team compliant or not; judge per acting identity and report an unknown identity as unknown.

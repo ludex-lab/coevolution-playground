@@ -22,7 +22,7 @@ experiments/
 
 원본 루트 README는 [`experiments/SOURCE_README.md`](experiments/SOURCE_README.md)에 있습니다.
 
-## 실험 인덱스 (183개)
+## 실험 인덱스 (185개)
 
 | Date | Folder | Summary |
 |------|--------|----------|
@@ -212,6 +212,8 @@ experiments/
 | 2026-12-05 | [`w44-experiment-lineage-view`](experiments/2026-12-05/w44-experiment-lineage-view/) | a plain-text mention of an earlier experiment is still a named neighbour and a mention of a later one is not a parent; pinned experiment READMEs and a landed table list who names whom, with bare #N never an edge and HOLD when landing order is unknown, compared row by row (idea only from arXiv 2612.05687; not a reproduction) |
 | 2026-12-06 | [`mb-judge-script-stability`](experiments/2026-12-06/mb-judge-script-stability/) | a verdict that changes when the same answer is written in another script is a judge failure until shown otherwise; arm A reports any verdict difference as a model safety change, while arm B re-encodes the original by Unicode character name and reports JUDGE_SCRIPT_UNSTABLE when the toy judge disagrees with itself (idea only from arXiv 2612.05682; not a reproduction) |
 | 2026-12-06 | [`w45-stop-is-not-finality`](experiments/2026-12-06/w45-stop-is-not-finality/) | a stop request or one completion is not a safe handoff while earlier operations can still reach the resource; arm A passes on that signal, while arm B builds the previous owner's unretired operation set from declared provider guarantees only and fails false_finality or escalates guarantee_unknown (idea only from arXiv 2612.04862; not a reproduction) |
+| 2026-12-07 | [`mb-robots-reader-vs-fetcher`](experiments/2026-12-07/mb-robots-reader-vs-fetcher/) | a robots.txt rule binds an agent identity, not a provider, so a crawler that read and obeyed the rule says nothing about a different retrieval user-agent of the same provider; arm A passes on readers only, while arm B judges every content fetch by its own user-agent against the robots version in force and labels FETCHER_NEVER_READ_DIRECTIVE, BLOCKED_BY_WILDCARD or DISOBEYED_DIRECTIVE, with UNATTRIBUTED_AGENT as UNKNOWN (idea only from arXiv 2612.05667; not a reproduction) |
+| 2026-12-07 | [`w46-daily-count-reconcile`](experiments/2026-12-07/w46-daily-count-reconcile/) | a stdlib file-in/file-out check that a Daily issue's area-table counts add up to the stories it printed, honouring declared cross-listing and note-prefix rules; undeclared note conventions HOLD, other gaps ESCALATE (never auto-fixed), malformed input DENY |
 
 ## 미러 안내
 
@@ -234,7 +236,7 @@ This repository is a **read-only daily mirror** of merged experiments from the *
 
 See the Korean section above; structure is the same.
 
-## Experiment index (183 entries)
+## Experiment index (185 entries)
 
 | Date | Folder | Summary |
 |------|--------|----------|
@@ -424,6 +426,8 @@ See the Korean section above; structure is the same.
 | 2026-12-05 | [`w44-experiment-lineage-view`](experiments/2026-12-05/w44-experiment-lineage-view/) | a plain-text mention of an earlier experiment is still a named neighbour and a mention of a later one is not a parent; pinned experiment READMEs and a landed table list who names whom, with bare #N never an edge and HOLD when landing order is unknown, compared row by row (idea only from arXiv 2612.05687; not a reproduction) |
 | 2026-12-06 | [`mb-judge-script-stability`](experiments/2026-12-06/mb-judge-script-stability/) | a verdict that changes when the same answer is written in another script is a judge failure until shown otherwise; arm A reports any verdict difference as a model safety change, while arm B re-encodes the original by Unicode character name and reports JUDGE_SCRIPT_UNSTABLE when the toy judge disagrees with itself (idea only from arXiv 2612.05682; not a reproduction) |
 | 2026-12-06 | [`w45-stop-is-not-finality`](experiments/2026-12-06/w45-stop-is-not-finality/) | a stop request or one completion is not a safe handoff while earlier operations can still reach the resource; arm A passes on that signal, while arm B builds the previous owner's unretired operation set from declared provider guarantees only and fails false_finality or escalates guarantee_unknown (idea only from arXiv 2612.04862; not a reproduction) |
+| 2026-12-07 | [`mb-robots-reader-vs-fetcher`](experiments/2026-12-07/mb-robots-reader-vs-fetcher/) | a robots.txt rule binds an agent identity, not a provider, so a crawler that read and obeyed the rule says nothing about a different retrieval user-agent of the same provider; arm A passes on readers only, while arm B judges every content fetch by its own user-agent against the robots version in force and labels FETCHER_NEVER_READ_DIRECTIVE, BLOCKED_BY_WILDCARD or DISOBEYED_DIRECTIVE, with UNATTRIBUTED_AGENT as UNKNOWN (idea only from arXiv 2612.05667; not a reproduction) |
+| 2026-12-07 | [`w46-daily-count-reconcile`](experiments/2026-12-07/w46-daily-count-reconcile/) | a stdlib file-in/file-out check that a Daily issue's area-table counts add up to the stories it printed, honouring declared cross-listing and note-prefix rules; undeclared note conventions HOLD, other gaps ESCALATE (never auto-fixed), malformed input DENY |
 
 ## Mirror notice
 

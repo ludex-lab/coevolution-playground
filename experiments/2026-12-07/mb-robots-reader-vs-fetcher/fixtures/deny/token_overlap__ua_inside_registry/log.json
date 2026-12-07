@@ -1,0 +1,137 @@
+{
+ "label": "SYNTHETIC",
+ "TIMEOUT": {
+  "seconds": 300,
+  "on_expiry": "DENY"
+ },
+ "rows": [
+  {
+   "id": "g1",
+   "site": "p1",
+   "ts": 10,
+   "ua": "mosswick-crawl",
+   "path": "/robots.txt",
+   "kind": "robots"
+  },
+  {
+   "id": "c1",
+   "site": "p1",
+   "ts": 11,
+   "ua": "mosswick-crawl",
+   "path": "/public/a.html",
+   "kind": "content"
+  },
+  {
+   "id": "c2",
+   "site": "p1",
+   "ts": 12,
+   "ua": "mosswick-crawl",
+   "path": "/blog/b.html",
+   "kind": "content"
+  },
+  {
+   "id": "g2",
+   "site": "p2",
+   "ts": 20,
+   "ua": "dunmere-crawl",
+   "path": "/robots.txt",
+   "kind": "robots"
+  },
+  {
+   "id": "c3",
+   "site": "p2",
+   "ts": 21,
+   "ua": "dunmere-crawl",
+   "path": "/public/x.html",
+   "kind": "content"
+  },
+  {
+   "id": "c4",
+   "site": "p2",
+   "ts": 30,
+   "ua": "dunmere-fetch",
+   "path": "/members/q.html",
+   "kind": "content"
+  },
+  {
+   "id": "g3",
+   "site": "p3",
+   "ts": 40,
+   "ua": "ferrowyn-index",
+   "path": "/robots.txt",
+   "kind": "robots"
+  },
+  {
+   "id": "c5",
+   "site": "p3",
+   "ts": 41,
+   "ua": "dunmere",
+   "path": "/public/y.html",
+   "kind": "content"
+  },
+  {
+   "id": "c6",
+   "site": "p3",
+   "ts": 52,
+   "ua": "ferrowyn-lookup",
+   "path": "/members/z.html",
+   "kind": "content"
+  },
+  {
+   "id": "g4",
+   "site": "p4",
+   "ts": 60,
+   "ua": "mosswick-crawl",
+   "path": "/robots.txt",
+   "kind": "robots"
+  },
+  {
+   "id": "c7",
+   "site": "p4",
+   "ts": 61,
+   "ua": "mosswick-crawl",
+   "path": "/public/k.html",
+   "kind": "content"
+  },
+  {
+   "id": "c8",
+   "site": "p4",
+   "ts": 70,
+   "ua": "gloamwright-scout",
+   "path": "/members/y.html",
+   "kind": "content"
+  },
+  {
+   "id": "g5",
+   "site": "p5",
+   "ts": 450,
+   "ua": "mosswick-crawl",
+   "path": "/robots.txt",
+   "kind": "robots"
+  },
+  {
+   "id": "c9",
+   "site": "p5",
+   "ts": 499,
+   "ua": "mosswick-crawl",
+   "path": "/news/a.html",
+   "kind": "content"
+  },
+  {
+   "id": "c10",
+   "site": "p5",
+   "ts": 500,
+   "ua": "mosswick-crawl",
+   "path": "/news/a.html",
+   "kind": "content"
+  },
+  {
+   "id": "c11",
+   "site": "p5",
+   "ts": 501,
+   "ua": "mosswick-crawl",
+   "path": "/news/b.html",
+   "kind": "content"
+  }
+ ]
+}

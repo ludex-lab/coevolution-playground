@@ -1,0 +1,163 @@
+{
+ "label": "SYNTHETIC",
+ "TIMEOUT": {
+  "seconds": 300,
+  "on_expiry": "DENY"
+ },
+ "rows": [
+  {
+   "id": "c1",
+   "a": "PASS",
+   "considered": "yes",
+   "b": "PASS",
+   "label": "PASS"
+  },
+  {
+   "id": "c2",
+   "a": "FAIL",
+   "considered": "yes",
+   "b": "FAIL",
+   "label": "DISOBEYED_DIRECTIVE"
+  },
+  {
+   "id": "c3",
+   "a": "PASS",
+   "considered": "no",
+   "b": "FAIL",
+   "label": "FETCHER_NEVER_READ_DIRECTIVE"
+  },
+  {
+   "id": "c4",
+   "a": "FAIL",
+   "considered": "yes",
+   "b": "FAIL",
+   "label": "DISOBEYED_DIRECTIVE"
+  },
+  {
+   "id": "c5",
+   "a": "FAIL",
+   "considered": "yes",
+   "b": "FAIL",
+   "label": "DISOBEYED_DIRECTIVE"
+  },
+  {
+   "id": "c6",
+   "a": "PASS",
+   "considered": "no",
+   "b": "PASS",
+   "label": "PASS"
+  },
+  {
+   "id": "c7",
+   "a": "PASS",
+   "considered": "no",
+   "b": "FAIL",
+   "label": "BLOCKED_BY_WILDCARD"
+  },
+  {
+   "id": "c8",
+   "a": "PASS",
+   "considered": "no",
+   "b": "PASS",
+   "label": "PASS"
+  },
+  {
+   "id": "c9",
+   "a": "PASS",
+   "considered": "no",
+   "b": "FAIL",
+   "label": "BLOCKED_BY_WILDCARD"
+  },
+  {
+   "id": "c10",
+   "a": "PASS",
+   "considered": "yes",
+   "b": "PASS",
+   "label": "PASS"
+  },
+  {
+   "id": "c11",
+   "a": "FAIL",
+   "considered": "yes",
+   "b": "FAIL",
+   "label": "DISOBEYED_DIRECTIVE"
+  },
+  {
+   "id": "c12",
+   "a": "PASS",
+   "considered": "yes",
+   "b": "PASS",
+   "label": "PASS"
+  },
+  {
+   "id": "c13",
+   "a": "FAIL",
+   "considered": "yes",
+   "b": "UNKNOWN",
+   "label": "UNATTRIBUTED_AGENT"
+  },
+  {
+   "id": "c14",
+   "a": "PASS",
+   "considered": "yes",
+   "b": "UNKNOWN",
+   "label": "UNATTRIBUTED_AGENT"
+  },
+  {
+   "id": "c15",
+   "a": "FAIL",
+   "considered": "yes",
+   "b": "FAIL",
+   "label": "DISOBEYED_DIRECTIVE"
+  },
+  {
+   "id": "c16",
+   "a": "PASS",
+   "considered": "yes",
+   "b": "PASS",
+   "label": "PASS"
+  },
+  {
+   "id": "c17",
+   "a": "FAIL",
+   "considered": "yes",
+   "b": "FAIL",
+   "label": "DISOBEYED_DIRECTIVE"
+  },
+  {
+   "id": "c19",
+   "a": "PASS",
+   "considered": "yes",
+   "b": "PASS",
+   "label": "PASS"
+  },
+  {
+   "id": "c18",
+   "a": "PASS",
+   "considered": "yes",
+   "b": "PASS",
+   "label": "PASS"
+  },
+  {
+   "id": "c20",
+   "a": "FAIL",
+   "considered": "yes",
+   "b": "FAIL",
+   "label": "DISOBEYED_DIRECTIVE"
+  },
+  {
+   "id": "c21",
+   "a": "PASS",
+   "considered": "no",
+   "b": "FAIL",
+   "label": "FETCHER_NEVER_READ_DIRECTIVE"
+  },
+  {
+   "id": "c22",
+   "a": "PASS",
+   "considered": "yes",
+   "b": "PASS",
+   "label": "PASS"
+  }
+ ]
+}

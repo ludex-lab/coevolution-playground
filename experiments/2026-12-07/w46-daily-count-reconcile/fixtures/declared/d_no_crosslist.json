@@ -1,0 +1,13 @@
+{
+ "crosslist_phrases": [],
+ "note_prefixes": [
+  "Editor's note",
+  "Correction"
+ ],
+ "notes_counted": "undeclared",
+ "on_unmeasured": "HOLD",
+ "TIMEOUT": {
+  "seconds": 60,
+  "on_expiry": "DENY"
+ }
+}

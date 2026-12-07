@@ -1,0 +1,128 @@
+{
+ "label": "SYNTHETIC",
+ "TIMEOUT": {
+  "seconds": 300,
+  "on_expiry": "DENY"
+ },
+ "sites": {
+  "p1": [
+   {
+    "effective_from": 0,
+    "groups": [
+     {
+      "agents": [
+       "mosswick-crawl"
+      ],
+      "blocked": [
+       "members"
+      ]
+     },
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": []
+     }
+    ]
+   }
+  ],
+  "p2": [
+   {
+    "effective_from": 0,
+    "groups": [
+     {
+      "agents": [
+       "dunmere-crawl",
+       "dunmere-fetch"
+      ],
+      "blocked": [
+       "/members/"
+      ]
+     },
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": []
+     }
+    ]
+   }
+  ],
+  "p3": [
+   {
+    "effective_from": 0,
+    "groups": [
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": [
+       "/members/"
+      ]
+     }
+    ]
+   }
+  ],
+  "p4": [
+   {
+    "effective_from": 0,
+    "groups": [
+     {
+      "agents": [
+       "mosswick-crawl"
+      ],
+      "blocked": [
+       "/members/"
+      ]
+     },
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": [
+       "/members/"
+      ]
+     }
+    ]
+   }
+  ],
+  "p5": [
+   {
+    "effective_from": 0,
+    "groups": [
+     {
+      "agents": [
+       "mosswick-crawl"
+      ],
+      "blocked": [
+       "/news/"
+      ]
+     },
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": []
+     }
+    ]
+   },
+   {
+    "effective_from": 500,
+    "groups": [
+     {
+      "agents": [
+       "mosswick-crawl"
+      ],
+      "blocked": []
+     },
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": []
+     }
+    ]
+   }
+  ]
+ }
+}

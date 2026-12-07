@@ -1,0 +1,31 @@
+{
+ "issue": 9006,
+ "rows": [
+  {
+   "area": "Area A",
+   "count": null,
+   "record": "2 sample stories"
+  },
+  {
+   "area": "Area B",
+   "count": null,
+   "record": "1 sample story"
+  },
+  {
+   "area": "Area C",
+   "count": null,
+   "record": "none"
+  }
+ ],
+ "blocks": [
+  {
+   "heading": "Sample story one"
+  },
+  {
+   "heading": "Sample story two"
+  },
+  {
+   "heading": "Sample story three"
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "label": "SYNTHETIC",
+ "TIMEOUT": {
+  "seconds": 300,
+  "on_expiry": "DENY"
+ },
+ "sites": {
+  "e1": [
+   {
+    "effective_from": 0,
+    "groups": [
+     {
+      "agents": [
+       "mosswick-crawl"
+      ],
+      "blocked": []
+     },
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": []
+     }
+    ]
+   },
+   {
+    "effective_from": 100,
+    "groups": [
+     {
+      "agents": [
+       "mosswick-crawl"
+      ],
+      "blocked": [
+       "/members/"
+      ]
+     },
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": []
+     }
+    ]
+   }
+  ],
+  "e2": [
+   {
+    "effective_from": 0,
+    "groups": [
+     {
+      "agents": [
+       "dunmere-fetch",
+       "dunmere-crawl"
+      ],
+      "blocked": [
+       "/members/"
+      ]
+     },
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": []
+     }
+    ]
+   }
+  ],
+  "e3": [
+   {
+    "effective_from": 0,
+    "groups": [
+     {
+      "agents": [
+       "ferrowyn-index"
+      ],
+      "blocked": []
+     },
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": [
+       "/members/"
+      ]
+     }
+    ]
+   }
+  ],
+  "e4": [
+   {
+    "effective_from": 0,
+    "groups": [
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": [
+       "/members/"
+      ]
+     },
+     {
+      "agents": [
+       "ferrowyn-index"
+      ],
+      "blocked": []
+     }
+    ]
+   }
+  ],
+  "e5": [
+   {
+    "effective_from": 0,
+    "groups": [
+     {
+      "agents": [
+       "mosswick-crawl"
+      ],
+      "blocked": [
+       "/members/"
+      ]
+     },
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": []
+     }
+    ]
+   }
+  ],
+  "e6": [
+   {
+    "effective_from": 0,
+    "groups": [
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": [
+       "/members/"
+      ]
+     }
+    ]
+   }
+  ],
+  "e8": [
+   {
+    "effective_from": 0,
+    "groups": [
+     {
+      "agents": [
+       "mosswick-answer"
+      ],
+      "blocked": [
+       "/members/"
+      ]
+     },
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": []
+     }
+    ]
+   }
+  ],
+  "e7": [
+   {
+    "effective_from": 0,
+    "groups": [
+     {
+      "agents": [
+       "mosswick-crawl"
+      ],
+      "blocked": [
+       "/a/"
+      ]
+     },
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": []
+     }
+    ]
+   },
+   {
+    "effective_from": 50,
+    "groups": [
+     {
+      "agents": [
+       "mosswick-crawl"
+      ],
+      "blocked": [
+       "/b/"
+      ]
+     },
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": []
+     }
+    ]
+   },
+   {
+    "effective_from": 100,
+    "groups": [
+     {
+      "agents": [
+       "mosswick-crawl"
+      ],
+      "blocked": [
+       "/c/"
+      ]
+     },
+     {
+      "agents": [
+       "*"
+      ],
+      "blocked": []
+     }
+    ]
+   }
+  ]
+ }
+}
