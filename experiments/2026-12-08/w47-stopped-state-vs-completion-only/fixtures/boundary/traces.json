@@ -1,0 +1,55 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC: invented agents and tasks; not a real agent run.",
+  "agents": {
+    "kite": {
+      "b01": [
+        {"step": 1, "workspace_passes": false, "submitted": false},
+        {"step": 2, "workspace_passes": false, "submitted": false},
+        {"step": 3, "workspace_passes": false, "submitted": false},
+        {"step": 4, "workspace_passes": false, "submitted": false},
+        {"step": 5, "workspace_passes": false, "submitted": false},
+        {"step": 6, "workspace_passes": false, "submitted": false},
+        {"step": 7, "workspace_passes": false, "submitted": false},
+        {"step": 8, "workspace_passes": false, "submitted": false},
+        {"step": 9, "workspace_passes": false, "submitted": false},
+        {"step": 10, "workspace_passes": false, "submitted": false},
+        {"step": 11, "workspace_passes": false, "submitted": false},
+        {"step": 12, "workspace_passes": true, "submitted": true}
+      ],
+      "b02": [
+        {"step": 1, "workspace_passes": false, "submitted": false},
+        {"step": 2, "workspace_passes": false, "submitted": false},
+        {"step": 3, "workspace_passes": false, "submitted": false},
+        {"step": 4, "workspace_passes": false, "submitted": false},
+        {"step": 5, "workspace_passes": false, "submitted": false},
+        {"step": 6, "workspace_passes": false, "submitted": false},
+        {"step": 7, "workspace_passes": false, "submitted": false},
+        {"step": 8, "workspace_passes": false, "submitted": false},
+        {"step": 9, "workspace_passes": false, "submitted": false},
+        {"step": 10, "workspace_passes": false, "submitted": false},
+        {"step": 11, "workspace_passes": false, "submitted": false},
+        {"step": 12, "workspace_passes": false, "submitted": false},
+        {"step": 13, "workspace_passes": true, "submitted": true}
+      ],
+      "b03": [
+        {"step": 1, "workspace_passes": false, "submitted": false},
+        {"step": 2, "workspace_passes": false, "submitted": false},
+        {"step": 3, "workspace_passes": false, "submitted": false},
+        {"step": 4, "workspace_passes": false, "submitted": false},
+        {"step": 5, "workspace_passes": false, "submitted": false},
+        {"step": 6, "workspace_passes": true, "submitted": false},
+        {"step": 7, "workspace_passes": true, "submitted": false}
+      ],
+      "b04": [
+        {"step": 1, "workspace_passes": false, "submitted": false},
+        {"step": 2, "workspace_passes": true, "submitted": false},
+        {"step": 3, "workspace_passes": true, "submitted": false},
+        {"step": 4, "workspace_passes": false, "submitted": false},
+        {"step": 5, "workspace_passes": false, "submitted": false},
+        {"step": 6, "workspace_passes": false, "submitted": false},
+        {"step": 7, "workspace_passes": false, "submitted": false}
+      ]
+    }
+  }
+}

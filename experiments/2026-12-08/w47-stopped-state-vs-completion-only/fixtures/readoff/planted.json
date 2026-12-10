@@ -1,0 +1,6 @@
+{
+  "synthetic": true,
+  "note": "Read by the tests only, never by the tool.",
+  "k": 30,
+  "planted": ["lark/t08", "moss/t05", "moss/t07"]
+}

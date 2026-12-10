@@ -1,0 +1,26 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC: invented roles and patches; a toy commons, not a real agent team.",
+  "monitor": {
+    "collapse_below": 120,
+    "collapse_steps": 5,
+    "arm_a_window": 10,
+    "arm_a_floor": 14,
+    "arm_b_window": 20,
+    "arm_b_floors": {
+      "mender": 3
+    },
+    "lead_min": 20
+  },
+  "rows": [
+    {
+      "seed": 1,
+      "collapse_step": null,
+      "arm_a_step": null,
+      "arm_b_step": null,
+      "arm_b_role": null,
+      "label": "QUIET"
+    }
+  ],
+  "extra": 1
+}

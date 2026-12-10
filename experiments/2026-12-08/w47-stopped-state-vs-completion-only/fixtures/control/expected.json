@@ -1,0 +1,90 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC: invented agents and tasks; not a real agent run. Declared by hand before the tool ran.",
+  "rows": [
+    {
+      "k": 10,
+      "completion_only": {
+        "fern": 4,
+        "wren": 1
+      },
+      "stopped_state": {
+        "fern": 4,
+        "wren": 2
+      },
+      "status": "SAME"
+    },
+    {
+      "k": 20,
+      "completion_only": {
+        "fern": 6,
+        "wren": 2
+      },
+      "stopped_state": {
+        "fern": 6,
+        "wren": 3
+      },
+      "status": "SAME"
+    },
+    {
+      "k": 29,
+      "completion_only": {
+        "fern": 6,
+        "wren": 3
+      },
+      "stopped_state": {
+        "fern": 6,
+        "wren": 4
+      },
+      "status": "SAME"
+    },
+    {
+      "k": 30,
+      "completion_only": {
+        "fern": 6,
+        "wren": 4
+      },
+      "stopped_state": {
+        "fern": 6,
+        "wren": 5
+      },
+      "status": "SAME"
+    },
+    {
+      "k": 31,
+      "completion_only": {
+        "fern": 6,
+        "wren": 4
+      },
+      "stopped_state": {
+        "fern": 6,
+        "wren": 5
+      },
+      "status": "SAME"
+    },
+    {
+      "k": 40,
+      "completion_only": {
+        "fern": 6,
+        "wren": 4
+      },
+      "stopped_state": {
+        "fern": 6,
+        "wren": 5
+      },
+      "status": "SAME"
+    },
+    {
+      "k": 60,
+      "completion_only": {
+        "fern": 6,
+        "wren": 4
+      },
+      "stopped_state": {
+        "fern": 6,
+        "wren": 5
+      },
+      "status": "SAME"
+    }
+  ]
+}

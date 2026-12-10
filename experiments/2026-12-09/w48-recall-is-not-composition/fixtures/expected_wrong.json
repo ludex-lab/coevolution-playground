@@ -1,0 +1,43 @@
+{
+  "synthetic": true,
+  "A": {
+    "c-sum-crates": "OK",
+    "c-sum-seed-boundary": "OK",
+    "c-product-price": "OK",
+    "c-product-salt": "OK",
+    "c-bridge-two": "OK",
+    "c-bridge-three": "OK",
+    "c-sum-parts-boundary": "OK",
+    "c-sum-fees-extra-cited": "OK",
+    "p-sum-plus-one": "OK",
+    "p-sum-ten-pct": "OK",
+    "p-bridge-decoy": "OK",
+    "p-round-terms": "OK",
+    "p-unit-grams": "OK",
+    "p-product-ten-pct": "OK",
+    "p-parts-off-two": "OK",
+    "r-sum-missing": "ESCALATE recall_missing",
+    "r-bridge-missing": "ESCALATE recall_missing",
+    "h-grain-units": "OK"
+  },
+  "B": {
+    "c-sum-crates": "OK",
+    "c-sum-seed-boundary": "OK",
+    "c-product-price": "OK",
+    "c-product-salt": "OK",
+    "c-bridge-two": "OK",
+    "c-bridge-three": "OK",
+    "c-sum-parts-boundary": "OK",
+    "c-sum-fees-extra-cited": "OK",
+    "p-sum-plus-one": "ESCALATE compose_wrong",
+    "p-sum-ten-pct": "ESCALATE compose_wrong",
+    "p-bridge-decoy": "OK",
+    "p-round-terms": "ESCALATE compose_wrong",
+    "p-unit-grams": "ESCALATE compose_wrong",
+    "p-product-ten-pct": "ESCALATE compose_wrong",
+    "p-parts-off-two": "ESCALATE compose_wrong",
+    "r-sum-missing": "ESCALATE recall_missing",
+    "r-bridge-missing": "ESCALATE recall_missing",
+    "h-grain-units": "HOLD unit_mismatch"
+  }
+}

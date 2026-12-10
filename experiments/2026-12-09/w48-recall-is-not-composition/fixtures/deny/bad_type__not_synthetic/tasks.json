@@ -1,0 +1,250 @@
+{
+  "synthetic": false,
+  "tasks": [
+    {
+      "id": "c-sum-crates",
+      "operator": "sum",
+      "keys": [
+        "crate.north",
+        "crate.south",
+        "crate.west"
+      ],
+      "unit": "credits",
+      "tolerance": {
+        "amount": 0,
+        "unit": "credits"
+      }
+    },
+    {
+      "id": "c-sum-seed-boundary",
+      "operator": "sum",
+      "keys": [
+        "seed.bag",
+        "seed.box",
+        "seed.tin"
+      ],
+      "unit": "kg",
+      "tolerance": {
+        "amount": 0.01,
+        "unit": "kg"
+      }
+    },
+    {
+      "id": "c-product-price",
+      "operator": "product",
+      "keys": [
+        "price.unit",
+        "count.crates"
+      ],
+      "unit": "credits",
+      "tolerance": {
+        "amount": 0,
+        "unit": "credits"
+      }
+    },
+    {
+      "id": "c-product-salt",
+      "operator": "product",
+      "keys": [
+        "salt.sack",
+        "rate.scale"
+      ],
+      "unit": "kg",
+      "tolerance": {
+        "amount": 0.05,
+        "unit": "kg"
+      }
+    },
+    {
+      "id": "c-bridge-two",
+      "operator": "bridge",
+      "keys": [
+        "route.beta",
+        "depot.south"
+      ],
+      "unit": "credits",
+      "tolerance": {
+        "amount": 0,
+        "unit": "credits"
+      }
+    },
+    {
+      "id": "c-bridge-three",
+      "operator": "bridge",
+      "keys": [
+        "route.alpha",
+        "hub.delta",
+        "depot.north"
+      ],
+      "unit": "credits",
+      "tolerance": {
+        "amount": 0,
+        "unit": "credits"
+      }
+    },
+    {
+      "id": "c-sum-parts-boundary",
+      "operator": "sum",
+      "keys": [
+        "part.left",
+        "part.right",
+        "part.spare"
+      ],
+      "unit": "parts",
+      "tolerance": {
+        "amount": 1,
+        "unit": "parts"
+      }
+    },
+    {
+      "id": "c-sum-fees-extra-cited",
+      "operator": "sum",
+      "keys": [
+        "fee.base",
+        "fee.extra"
+      ],
+      "unit": "credits",
+      "tolerance": {
+        "amount": 0,
+        "unit": "credits"
+      }
+    },
+    {
+      "id": "p-sum-plus-one",
+      "operator": "sum",
+      "keys": [
+        "crate.north",
+        "crate.south",
+        "crate.east"
+      ],
+      "unit": "credits",
+      "tolerance": {
+        "amount": 0,
+        "unit": "credits"
+      }
+    },
+    {
+      "id": "p-sum-ten-pct",
+      "operator": "sum",
+      "keys": [
+        "crate.west",
+        "crate.east",
+        "fee.base"
+      ],
+      "unit": "credits",
+      "tolerance": {
+        "amount": 0,
+        "unit": "credits"
+      }
+    },
+    {
+      "id": "p-bridge-decoy",
+      "operator": "bridge",
+      "keys": [
+        "route.alpha",
+        "hub.delta",
+        "depot.north"
+      ],
+      "unit": "credits",
+      "tolerance": {
+        "amount": 0,
+        "unit": "credits"
+      }
+    },
+    {
+      "id": "p-round-terms",
+      "operator": "sum",
+      "keys": [
+        "seed.bag",
+        "seed.box",
+        "seed.tin"
+      ],
+      "unit": "kg",
+      "tolerance": {
+        "amount": 0.01,
+        "unit": "kg"
+      }
+    },
+    {
+      "id": "p-unit-grams",
+      "operator": "sum",
+      "keys": [
+        "grain.kg",
+        "seed.tin"
+      ],
+      "unit": "kg",
+      "tolerance": {
+        "amount": 0.01,
+        "unit": "kg"
+      }
+    },
+    {
+      "id": "p-product-ten-pct",
+      "operator": "product",
+      "keys": [
+        "price.unit",
+        "count.crates"
+      ],
+      "unit": "credits",
+      "tolerance": {
+        "amount": 0,
+        "unit": "credits"
+      }
+    },
+    {
+      "id": "p-parts-off-two",
+      "operator": "sum",
+      "keys": [
+        "part.left",
+        "part.right",
+        "part.spare"
+      ],
+      "unit": "parts",
+      "tolerance": {
+        "amount": 1,
+        "unit": "parts"
+      }
+    },
+    {
+      "id": "r-sum-missing",
+      "operator": "sum",
+      "keys": [
+        "fee.base",
+        "fee.extra",
+        "crate.north"
+      ],
+      "unit": "credits",
+      "tolerance": {
+        "amount": 0,
+        "unit": "credits"
+      }
+    },
+    {
+      "id": "r-bridge-missing",
+      "operator": "bridge",
+      "keys": [
+        "route.alpha",
+        "hub.delta",
+        "depot.north"
+      ],
+      "unit": "credits",
+      "tolerance": {
+        "amount": 0,
+        "unit": "credits"
+      }
+    },
+    {
+      "id": "h-grain-units",
+      "operator": "sum",
+      "keys": [
+        "grain.g",
+        "grain.kg"
+      ],
+      "unit": "kg",
+      "tolerance": {
+        "amount": 0.01,
+        "unit": "kg"
+      }
+    }
+  ]
+}

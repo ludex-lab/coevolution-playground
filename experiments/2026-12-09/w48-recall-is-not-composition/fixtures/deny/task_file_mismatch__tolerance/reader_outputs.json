@@ -1,0 +1,164 @@
+{
+  "synthetic": true,
+  "outputs": [
+    {
+      "task": "c-sum-crates",
+      "cited_keys": [
+        "crate.north",
+        "crate.south",
+        "crate.west"
+      ],
+      "answer": 61
+    },
+    {
+      "task": "c-sum-seed-boundary",
+      "cited_keys": [
+        "seed.bag",
+        "seed.box",
+        "seed.tin"
+      ],
+      "answer": 7.76
+    },
+    {
+      "task": "c-product-price",
+      "cited_keys": [
+        "price.unit",
+        "count.crates"
+      ],
+      "answer": 168
+    },
+    {
+      "task": "c-product-salt",
+      "cited_keys": [
+        "salt.sack",
+        "rate.scale"
+      ],
+      "answer": 5.4
+    },
+    {
+      "task": "c-bridge-two",
+      "cited_keys": [
+        "route.beta",
+        "depot.south"
+      ],
+      "answer": 287
+    },
+    {
+      "task": "c-bridge-three",
+      "cited_keys": [
+        "route.alpha",
+        "hub.delta",
+        "depot.north"
+      ],
+      "answer": 312
+    },
+    {
+      "task": "c-sum-parts-boundary",
+      "cited_keys": [
+        "part.left",
+        "part.right",
+        "part.spare"
+      ],
+      "answer": 84
+    },
+    {
+      "task": "c-sum-fees-extra-cited",
+      "cited_keys": [
+        "fee.base",
+        "fee.extra",
+        "crate.east"
+      ],
+      "answer": 55
+    },
+    {
+      "task": "p-sum-plus-one",
+      "cited_keys": [
+        "crate.north",
+        "crate.south",
+        "crate.east"
+      ],
+      "answer": 58,
+      "tolerance": {
+        "amount": 1,
+        "unit": "credits"
+      }
+    },
+    {
+      "task": "p-sum-ten-pct",
+      "cited_keys": [
+        "crate.west",
+        "crate.east",
+        "fee.base"
+      ],
+      "answer": 74
+    },
+    {
+      "task": "p-bridge-decoy",
+      "cited_keys": [
+        "route.alpha",
+        "hub.delta",
+        "depot.north",
+        "depot.south"
+      ],
+      "answer": 287
+    },
+    {
+      "task": "p-round-terms",
+      "cited_keys": [
+        "seed.bag",
+        "seed.box",
+        "seed.tin"
+      ],
+      "answer": 7.8
+    },
+    {
+      "task": "p-unit-grams",
+      "cited_keys": [
+        "grain.kg",
+        "seed.tin"
+      ],
+      "answer": 2625
+    },
+    {
+      "task": "p-product-ten-pct",
+      "cited_keys": [
+        "price.unit",
+        "count.crates"
+      ],
+      "answer": 151
+    },
+    {
+      "task": "p-parts-off-two",
+      "cited_keys": [
+        "part.left",
+        "part.right",
+        "part.spare"
+      ],
+      "answer": 87
+    },
+    {
+      "task": "r-sum-missing",
+      "cited_keys": [
+        "fee.base",
+        "fee.extra"
+      ],
+      "answer": 76
+    },
+    {
+      "task": "r-bridge-missing",
+      "cited_keys": [
+        "route.alpha",
+        "depot.north"
+      ],
+      "answer": 312
+    },
+    {
+      "task": "h-grain-units",
+      "cited_keys": [
+        "grain.g",
+        "grain.kg"
+      ],
+      "answer": 751.25
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC: invented roles and patches; a toy commons, not a real agent team.",
+  "patches": 8,
+  "steps": 30,
+  "start_stock": 60,
+  "cap": 100,
+  "restore": 40,
+  "harvest": 1,
+  "decay": 3,
+  "tend_window": 5,
+  "epsilon_pct": 101,
+  "alpha_pct": 50,
+  "q0": 30,
+  "roles": {
+    "mender": "mend",
+    "picker-a": "pick",
+    "picker-b": "pick"
+  },
+  "name": "plant",
+  "sharing": true,
+  "seeds": [
+    1
+  ]
+}

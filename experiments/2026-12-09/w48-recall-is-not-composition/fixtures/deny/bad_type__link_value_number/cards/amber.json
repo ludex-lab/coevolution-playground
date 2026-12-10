@@ -1,0 +1,59 @@
+{
+  "synthetic": true,
+  "cards": [
+    {
+      "worker": "amber",
+      "key": "crate.north",
+      "value": 21,
+      "unit": "credits"
+    },
+    {
+      "worker": "amber",
+      "key": "crate.south",
+      "value": 17,
+      "unit": "credits"
+    },
+    {
+      "worker": "amber",
+      "key": "crate.east",
+      "value": 19,
+      "unit": "credits"
+    },
+    {
+      "worker": "amber",
+      "key": "seed.bag",
+      "value": 2.125,
+      "unit": "kg"
+    },
+    {
+      "worker": "amber",
+      "key": "seed.box",
+      "value": 4.250,
+      "unit": "kg"
+    },
+    {
+      "worker": "amber",
+      "key": "seed.tin",
+      "value": 1.375,
+      "unit": "kg"
+    },
+    {
+      "worker": "amber",
+      "key": "route.alpha",
+      "value": 5,
+      "unit": "link"
+    },
+    {
+      "worker": "amber",
+      "key": "part.left",
+      "value": 40,
+      "unit": "parts"
+    },
+    {
+      "worker": "amber",
+      "key": "part.right",
+      "value": 37,
+      "unit": "parts"
+    }
+  ]
+}

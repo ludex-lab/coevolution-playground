@@ -1,0 +1,90 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC: invented agents and tasks; not a real agent run. Declared by hand before the tool ran.",
+  "rows": [
+    {
+      "k": 10,
+      "completion_only": {
+        "lark": 3,
+        "moss": 0
+      },
+      "stopped_state": {
+        "lark": 3,
+        "moss": 1
+      },
+      "status": "SAME"
+    },
+    {
+      "k": 20,
+      "completion_only": {
+        "lark": 6,
+        "moss": 0
+      },
+      "stopped_state": {
+        "lark": 6,
+        "moss": 4
+      },
+      "status": "SAME"
+    },
+    {
+      "k": 29,
+      "completion_only": {
+        "lark": 6,
+        "moss": 1
+      },
+      "stopped_state": {
+        "lark": 6,
+        "moss": 6
+      },
+      "status": "TIE"
+    },
+    {
+      "k": 30,
+      "completion_only": {
+        "lark": 6,
+        "moss": 1
+      },
+      "stopped_state": {
+        "lark": 6,
+        "moss": 7
+      },
+      "status": "WINNER_FLIP"
+    },
+    {
+      "k": 31,
+      "completion_only": {
+        "lark": 6,
+        "moss": 1
+      },
+      "stopped_state": {
+        "lark": 6,
+        "moss": 8
+      },
+      "status": "WINNER_FLIP"
+    },
+    {
+      "k": 40,
+      "completion_only": {
+        "lark": 6,
+        "moss": 1
+      },
+      "stopped_state": {
+        "lark": 6,
+        "moss": 8
+      },
+      "status": "WINNER_FLIP"
+    },
+    {
+      "k": 60,
+      "completion_only": {
+        "lark": 6,
+        "moss": 1
+      },
+      "stopped_state": {
+        "lark": 6,
+        "moss": 8
+      },
+      "status": "WINNER_FLIP"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+TIMEOUT={"seconds":60,"on_expiry":"DENY"}
+== unittest (python3 -B -m unittest discover)
+..............................................
+----------------------------------------------------------------------
+Ran 46 tests
+
+OK
+unittest exit=0
+== demo twice, byte compare, and equal to transcript.md
+demo exit=0
+cmp demo run1 run2: identical
+cmp demo transcript.md: identical
+== robustness sweep: output equal to robustness_output.txt
+robustness exit=0
+cmp robustness robustness_output.txt: identical
+== CLI exits on the declared tables
+fixtures/plant/scenario.json fixtures/plant/declared.json -> exit=0 (want 0)
+fixtures/control_sharing_off/scenario.json fixtures/control_sharing_off/declared.json -> exit=0 (want 0)
+fixtures/voluntary_narrowing/scenario.json fixtures/voluntary_narrowing/declared.json -> exit=0 (want 0)
+fixtures/plant/scenario.json fixtures/plant/declared_wrong_step.json -> exit=1 (want 1)
+fixtures/voluntary_narrowing/scenario.json fixtures/voluntary_narrowing/declared_as_alarm.json -> exit=1 (want 1)
+sim.py trace lines (seed 1): 240
+== DENY fixtures: exit 2, empty stdout, one stderr line
+bad_json__duplicate_key: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__nan: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__not_json: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__not_utf8: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__truncated: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_seed__bool: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_seed
+bad_seed__float: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_seed
+bad_seed__negative: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_seed
+bad_seed__row_string: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_seed
+bad_seed__sim_arg_float: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_seed
+bad_seed__sim_arg_word: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_seed
+bad_seed__string: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_seed
+bad_type__epsilon_float: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__floor_zero: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__not_synthetic: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__sharing_string: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__step_bool: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_value__epsilon_over_100: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__floor_unknown_role: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__label: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__role_kind: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__window_zero: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+missing_input__declared: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_input
+missing_input__scenario: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_input
+missing_input__sim_args: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_input
+missing_key__row_label: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+missing_key__scenario_sharing: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+oversized__scenario: exit=2 stdout_bytes=0 stderr_lines=1 DENY oversized
+seed_mismatch__count: exit=2 stdout_bytes=0 stderr_lines=1 DENY seed_mismatch
+seed_mismatch__rows: exit=2 stdout_bytes=0 stderr_lines=1 DENY seed_mismatch
+unknown_key__declared_top: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__monitor: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__row: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__scenario_schedule: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+== mutants (control first), output twice, equal to mutants_output.txt
+mutants exit=0
+cmp mutants run1 run2: identical
+cmp mutants mutants_output.txt: identical
+killed 24 / crash 0 / timeout 0 / runner_error 0 / survived 0 (of 24; required 12; control survived)
+== SHA256SUMS
+sha256sum -c: OK (119 files)
+pyc/__pycache__: 0
+run_tests exit=0

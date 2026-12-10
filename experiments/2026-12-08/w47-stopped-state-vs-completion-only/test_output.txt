@@ -1,0 +1,68 @@
+TIMEOUT={"seconds":60,"on_expiry":"DENY"}
+== unittest (python3 -B -m unittest discover)
+..................................
+----------------------------------------------------------------------
+Ran 34 tests
+
+OK
+unittest exit=0
+== demo twice, byte compare, and equal to transcript.md
+demo exit=0
+cmp demo run1 run2: identical
+cmp demo transcript.md: identical
+== CLI exits on the declared tables and read-off sets
+score fixtures/plant/traces.json fixtures/plant/expected.json -> exit=0 (want 0)
+score fixtures/control/traces.json fixtures/control/expected.json -> exit=0 (want 0)
+score fixtures/plant/traces.json fixtures/plant/expected_wrong_count.json -> exit=1 (want 1)
+score fixtures/plant/traces.json fixtures/plant/expected_tie_as_flip.json -> exit=1 (want 1)
+readoff fixtures/plant/traces.json fixtures/readoff/real_k30.json -> exit=1 (want 1)
+readoff fixtures/plant/traces.json fixtures/readoff/real_k30_tolerance3.json -> exit=0 (want 0)
+readoff fixtures/plant/traces.json fixtures/readoff/real_k30_same.json -> exit=0 (want 0)
+score fixtures/violation/traces_changed_after_submit.json fixtures/plant/expected.json -> exit=2 (want 2)
+score fixtures/violation/traces_second_submit_passes.json fixtures/plant/expected.json -> exit=2 (want 2)
+== DENY fixtures: exit 2, empty stdout, one stderr line
+agent_mismatch__expected: exit=2 stdout_bytes=0 stderr_lines=1 DENY agent_mismatch
+agent_mismatch__real: exit=2 stdout_bytes=0 stderr_lines=1 DENY agent_mismatch
+bad_json__duplicate_key: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__nan: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__not_json: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__not_utf8: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__truncated: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_k__repeated: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_k
+bad_k__string: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_k
+bad_k__zero: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_k
+bad_step__gap: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_step
+bad_step__real_past_k: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_step
+bad_type__count_negative: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__empty_records: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__not_synthetic: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__passes_string: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__step_bool: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_value__agent_name: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__status: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__tolerance: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+frozen_violated__changed_after_submit: exit=2 stdout_bytes=0 stderr_lines=1 DENY frozen_violated
+frozen_violated__real_trace: exit=2 stdout_bytes=0 stderr_lines=1 DENY frozen_violated
+frozen_violated__second_submit_passes: exit=2 stdout_bytes=0 stderr_lines=1 DENY frozen_violated
+missing_input__bad_subcommand: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_input
+missing_input__expected: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_input
+missing_input__real: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_input
+missing_input__traces: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_input
+missing_key__record_submitted: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+missing_key__row_status: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+oversized__traces: exit=2 stdout_bytes=0 stderr_lines=1 DENY oversized
+task_mismatch__real: exit=2 stdout_bytes=0 stderr_lines=1 DENY task_mismatch
+task_mismatch__traces: exit=2 stdout_bytes=0 stderr_lines=1 DENY task_mismatch
+unknown_key__real: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__record: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__row: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__traces_top: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+== mutants (control first), output twice, equal to mutants_output.txt
+mutants exit=0
+cmp mutants run1 run2: identical
+cmp mutants mutants_output.txt: identical
+killed 22 / crash 0 / timeout 0 / runner_error 0 / survived 0 (of 22; required 8; control survived)
+== SHA256SUMS
+sha256sum -c: OK (129 files)
+pyc/__pycache__: 0
+run_tests exit=0

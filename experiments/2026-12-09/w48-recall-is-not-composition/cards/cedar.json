@@ -1,0 +1,41 @@
+{
+  "synthetic": true,
+  "cards": [
+    {
+      "worker": "cedar",
+      "key": "route.beta",
+      "value": "depot.south",
+      "unit": "link"
+    },
+    {
+      "worker": "cedar",
+      "key": "grain.g",
+      "value": 750,
+      "unit": "g"
+    },
+    {
+      "worker": "cedar",
+      "key": "grain.kg",
+      "value": 1.25,
+      "unit": "kg"
+    },
+    {
+      "worker": "cedar",
+      "key": "part.spare",
+      "value": 8,
+      "unit": "parts"
+    },
+    {
+      "worker": "cedar",
+      "key": "fee.base",
+      "value": 40,
+      "unit": "credits"
+    },
+    {
+      "worker": "cedar",
+      "key": "fee.extra",
+      "value": 15,
+      "unit": "credits"
+    }
+  ]
+}

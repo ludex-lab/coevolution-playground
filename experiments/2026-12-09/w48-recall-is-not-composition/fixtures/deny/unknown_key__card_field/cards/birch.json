@@ -1,0 +1,53 @@
+{
+  "synthetic": true,
+  "cards": [
+    {
+      "worker": "birch",
+      "key": "crate.west",
+      "value": 23,
+      "unit": "credits"
+    },
+    {
+      "worker": "birch",
+      "key": "hub.delta",
+      "value": "depot.north",
+      "unit": "link"
+    },
+    {
+      "worker": "birch",
+      "key": "depot.north",
+      "value": 312,
+      "unit": "credits"
+    },
+    {
+      "worker": "birch",
+      "key": "depot.south",
+      "value": 287,
+      "unit": "credits"
+    },
+    {
+      "worker": "birch",
+      "key": "price.unit",
+      "value": 14,
+      "unit": "credits"
+    },
+    {
+      "worker": "birch",
+      "key": "count.crates",
+      "value": 12,
+      "unit": "factor"
+    },
+    {
+      "worker": "birch",
+      "key": "salt.sack",
+      "value": 3.6,
+      "unit": "kg"
+    },
+    {
+      "worker": "birch",
+      "key": "rate.scale",
+      "value": 1.5,
+      "unit": "factor"
+    }
+  ]
+}

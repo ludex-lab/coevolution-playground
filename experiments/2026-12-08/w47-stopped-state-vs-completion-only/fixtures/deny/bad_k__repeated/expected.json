@@ -1,0 +1,30 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC: invented agents and tasks; not a real agent run.",
+  "rows": [
+    {
+      "k": 5,
+      "completion_only": {
+        "lark": 1,
+        "moss": 0
+      },
+      "stopped_state": {
+        "lark": 1,
+        "moss": 1
+      },
+      "status": "TIE"
+    },
+    {
+      "k": 5,
+      "completion_only": {
+        "lark": 1,
+        "moss": 0
+      },
+      "stopped_state": {
+        "lark": 1,
+        "moss": 1
+      },
+      "status": "TIE"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+TIMEOUT={"seconds":60,"on_expiry":"DENY"}
+tasks.json sha256 5a6b3afa23da777a58cf8ebac83361c24f4a79d711836566b0fa1330c56463e3
+== unittest (python3 -B -m unittest discover)
+...................................
+----------------------------------------------------------------------
+Ran 35 tests
+
+OK
+unittest exit=0
+== demo twice, byte compare, and equal to transcript.md
+demo exit=0
+cmp demo run1 run2: identical
+cmp demo transcript.md: identical
+== seeded generator: output equal to robustness_output.txt
+robustness exit=0
+cmp robustness robustness_output.txt: identical
+== CLI exits
+check.py tasks.json cards reader_outputs.json -> exit=1 (want 1)
+check.py tasks.json cards reader_outputs.json --arm B --expect expected.json -> exit=0 (want 0)
+check.py tasks.json cards reader_outputs.json --arm A --expect expected.json -> exit=0 (want 0)
+check.py tasks.json cards reader_outputs.json --arm B --expect fixtures/expected_wrong.json -> exit=1 (want 1)
+summary arm=B tasks=18 OK=8 recall_missing=2 compose_wrong=7 unit_mismatch=1
+summary arm=A tasks=18 OK=16 recall_missing=2 compose_wrong=0 unit_mismatch=0
+== DENY fixtures: exit 2, empty stdout, one stderr line
+bad_bridge__ends_on_link: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_bridge
+bad_bridge__link_skips: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_bridge
+bad_json__duplicate_key: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__nan: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__not_json: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__not_utf8: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_type__answer_bool: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__answer_string: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__link_value_number: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__not_synthetic: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_value__arm_flag: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__expected_verdict: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__operator_mean: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__tolerance_negative: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+bad_value__tolerance_unit: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_value
+duplicate_id__card_key: exit=2 stdout_bytes=0 stderr_lines=1 DENY duplicate_id
+duplicate_id__task_id: exit=2 stdout_bytes=0 stderr_lines=1 DENY duplicate_id
+missing_input__no_args: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_input
+missing_input__no_card_files: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_input
+missing_input__reader_file: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_input
+missing_key__answer: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+missing_key__tolerance: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+oversized__reader: exit=2 stdout_bytes=0 stderr_lines=1 DENY oversized
+task_coverage__missing_output: exit=2 stdout_bytes=0 stderr_lines=1 DENY task_coverage
+task_coverage__two_outputs: exit=2 stdout_bytes=0 stderr_lines=1 DENY task_coverage
+task_coverage__unknown_task: exit=2 stdout_bytes=0 stderr_lines=1 DENY task_coverage
+task_file_mismatch__operator: exit=2 stdout_bytes=0 stderr_lines=1 DENY task_file_mismatch
+task_file_mismatch__required_keys: exit=2 stdout_bytes=0 stderr_lines=1 DENY task_file_mismatch
+task_file_mismatch__tolerance: exit=2 stdout_bytes=0 stderr_lines=1 DENY task_file_mismatch
+unknown_card__cited: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_card
+unknown_card__task_key: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_card
+unknown_key__card_field: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__reader_field: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__task_field: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+== mutants (control first), output twice, equal to mutants_output.txt
+mutants exit=0
+cmp mutants run1 run2: identical
+cmp mutants mutants_output.txt: identical
+killed 24 / crash 0 / timeout 0 / runner_error 0 / survived 0 (of 24; required 12; control survived)
+== SHA256SUMS
+sha256sum -c: OK (91 files)
+pyc/__pycache__: 0
+run_tests exit=0

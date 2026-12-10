@@ -1,0 +1,7 @@
+{
+  "argv": [
+    "tasks.json",
+    "../../../cards",
+    "../../../reader_outputs.json"
+  ]
+}

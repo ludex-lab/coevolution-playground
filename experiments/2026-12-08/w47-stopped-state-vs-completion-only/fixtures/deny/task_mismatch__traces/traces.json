@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "note": "SYNTHETIC: invented agents and tasks; not a real agent run.",
+  "agents": {
+    "lark": {
+      "t01": [
+        {"step": 1, "workspace_passes": false, "submitted": false},
+        {"step": 2, "workspace_passes": false, "submitted": false},
+        {"step": 3, "workspace_passes": true, "submitted": true}
+      ]
+    },
+    "moss": {
+      "t01": [
+        {"step": 1, "workspace_passes": false, "submitted": false},
+        {"step": 2, "workspace_passes": true, "submitted": false},
+        {"step": 3, "workspace_passes": true, "submitted": false},
+        {"step": 4, "workspace_passes": true, "submitted": false}
+      ],
+      "t02": [
+        {"step": 1, "workspace_passes": false, "submitted": false},
+        {"step": 2, "workspace_passes": false, "submitted": false}
+      ]
+    }
+  }
+}

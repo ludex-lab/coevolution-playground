@@ -1,0 +1,53 @@
+# robustness of the pinned plant result (SYNTHETIC toy)
+
+tuned point: {"early": 19, "lenient": true, "off_alarms": 0, "quiet": true, "strict": true, "strict_a": true, "strict_b": true}
+points: 360 run, 0 skipped as invalid
+
+BEGIN_TABLE
+| claim | one-at-a-time -10/+10 | one-at-a-time -20/+20 | one-at-a-time all | joint coherent | joint random | all perturbed |
+|---|---|---|---|---|---|---|
+| points | 26 | 30 | 56 | 4 | 300 | 360 |
+| STRICT B (seeds 1-5, lead >= L) | 12/26 (46%) | 13/30 (43%) | 25/56 (45%) | 1/4 (25%) | 68/300 (23%) | 94/360 (26%) |
+| STRICT A (arm A on seed 1 only) | 18/26 (69%) | 17/30 (57%) | 35/56 (62%) | 0/4 (0%) | 4/300 (1%) | 39/360 (11%) |
+| STRICT (both; the pinned claim) | 8/26 (31%) | 5/30 (17%) | 13/56 (23%) | 0/4 (0%) | 2/300 (1%) | 15/360 (4%) |
+| LENIENT (>= 15 of 20 seeds EARLY_ALARM) | 24/26 (92%) | 24/30 (80%) | 48/56 (86%) | 2/4 (50%) | 115/300 (38%) | 165/360 (46%) |
+| sharing-off control quiet (0 of 20 arm B alarms) | 21/26 (81%) | 21/30 (70%) | 42/56 (75%) | 2/4 (50%) | 175/300 (58%) | 219/360 (61%) |
+| LENIENT and control quiet | 19/26 (73%) | 17/30 (57%) | 36/56 (64%) | 1/4 (25%) | 47/300 (16%) | 84/360 (23%) |
+END_TABLE
+
+one at a time, by parameter (perturbed values tried: strict B / lenient / strict A / control quiet)
+  patches              tried 4: strict B 3, lenient 4, strict A 0, quiet 2
+  start_stock          tried 4: strict B 4, lenient 4, strict A 4, quiet 2
+  cap                  tried 4: strict B 0, lenient 3, strict A 4, quiet 2
+  restore              tried 4: strict B 1, lenient 4, strict A 4, quiet 3
+  decay                tried 2: strict B 0, lenient 0, strict A 1, quiet 2
+  tend_window          tried 4: strict B 0, lenient 4, strict A 4, quiet 4
+  epsilon_pct          tried 4: strict B 0, lenient 1, strict A 0, quiet 3
+  alpha_pct            tried 4: strict B 1, lenient 4, strict A 0, quiet 2
+  q0                   tried 4: strict B 3, lenient 4, strict A 2, quiet 2
+  collapse_below       tried 4: strict B 0, lenient 3, strict A 4, quiet 4
+  collapse_steps       tried 4: strict B 2, lenient 4, strict A 4, quiet 4
+  arm_a_window         tried 4: strict B 4, lenient 4, strict A 1, quiet 4
+  arm_a_floor          tried 4: strict B 4, lenient 4, strict A 1, quiet 4
+  arm_b_window         tried 4: strict B 2, lenient 4, strict A 4, quiet 3
+  arm_b_floor_mender   tried 2: strict B 1, lenient 1, strict A 2, quiet 1
+
+arm A floor sweep at window 10 (seeds 1-5 on which arm A fires; plant, sharing on)
+  arm_a_floor=12  fires on none
+  arm_a_floor=13  fires on none
+  arm_a_floor=14  fires on 1
+  arm_a_floor=15  fires on 1
+  arm_a_floor=16  fires on 1,4
+  arm_a_floor=17  fires on 1,4,5
+  arm_a_floor=18  fires on 1,2,3,4,5
+  arm_a_floor=19  fires on 1,2,3,4,5
+  arm_a_floor=20  fires on 1,2,3,4,5
+
+epsilon_pct sweep, sharing on (EARLY_ALARM of 20 / control arm B alarms of 20)
+  epsilon_pct=0   EARLY  0 / control alarms  0
+  epsilon_pct=2   EARLY 15 / control alarms  2
+  epsilon_pct=5   EARLY 16 / control alarms  1
+  epsilon_pct=8   EARLY 17 / control alarms  0
+  epsilon_pct=10  EARLY 19 / control alarms  0
+  epsilon_pct=12  EARLY 12 / control alarms  1
+  epsilon_pct=15  EARLY 11 / control alarms  0
