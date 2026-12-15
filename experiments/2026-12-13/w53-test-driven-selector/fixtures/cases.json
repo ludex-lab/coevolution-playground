@@ -1,0 +1,1409 @@
+[
+ {
+  "argv": [
+   "select",
+   "@select/healthy_consensus.json"
+  ],
+  "exit": 0,
+  "name": "select/healthy_consensus",
+  "stderr": "",
+  "stdout": "HEALTHY\ncandidates=5\nclasses=4\nhard_score=2/5\nhard_scores=c0:2/5,c1:2/5,c2:1/5,c3:1/5,c4:1/5\nhard_winner=c0\nreasons=none\nsoft_score=29/45\nsoft_scores=c0:29/45,c1:29/45,c2:26/45,c3:16/45,c4:19/45\nsoft_winner=c0\nsuites=3\ntie_at_top=none\ntop_class_size=2\n"
+ },
+ {
+  "argv": [
+   "select",
+   "@select/benign_tie_inside_class.json"
+  ],
+  "exit": 0,
+  "name": "select/benign_tie_inside_class",
+  "stderr": "",
+  "stdout": "HEALTHY\ncandidates=5\nclasses=4\nhard_score=2/5\nhard_scores=v9:2/5,v1:2/5,v5:1/5,v3:1/5,v2:1/5\nhard_winner=v9\nreasons=none\nsoft_score=29/45\nsoft_scores=v9:29/45,v1:29/45,v5:26/45,v3:16/45,v2:19/45\nsoft_winner=v9\nsuites=3\ntie_at_top=none\ntop_class_size=2\n"
+ },
+ {
+  "argv": [
+   "select",
+   "@select/tie_between_classes.json"
+  ],
+  "exit": 1,
+  "name": "select/tie_between_classes",
+  "stderr": "",
+  "stdout": "HOLD\ncandidates=5\nclasses=4\nhard_score=2/5\nhard_scores=t9:1/5,t7:2/5,t5:2/5,t3:1/5,t1:1/5\nhard_winner=t7\nreasons=tie_at_top\nsoft_score=11/15\nsoft_scores=t9:53/90,t7:11/15,t5:11/15,t3:1/2,t1:11/15\nsoft_winner=t7\nsuites=3\ntie_at_top=t7,t1\ntop_class_size=2\n"
+ },
+ {
+  "argv": [
+   "select",
+   "@select/soft_hard_disagree.json"
+  ],
+  "exit": 1,
+  "name": "select/soft_hard_disagree",
+  "stderr": "",
+  "stdout": "HOLD\ncandidates=6\nclasses=5\nhard_score=1/3\nhard_scores=d6:1/6,d5:1/6,d4:1/6,d3:1/6,d2:1/3,d1:1/3\nhard_winner=d2\nreasons=estimators_disagree\nsoft_score=11/18\nsoft_scores=d6:1/2,d5:11/18,d4:4/9,d3:5/9,d2:5/9,d1:5/9\nsoft_winner=d5\nsuites=3\ntie_at_top=none\ntop_class_size=1\n"
+ },
+ {
+  "argv": [
+   "select",
+   "@select/unequal_suites_2_3_1.json"
+  ],
+  "exit": 0,
+  "name": "select/unequal_suites_2_3_1",
+  "stderr": "",
+  "stdout": "HEALTHY\ncandidates=6\nclasses=5\nhard_score=1/3\nhard_scores=u6:1/6,u5:1/6,u4:1/6,u3:1/3,u2:1/6,u1:1/3\nhard_winner=u3\nreasons=none\nsoft_score=25/54\nsoft_scores=u6:7/27,u5:47/108,u4:5/12,u3:25/54,u2:10/27,u1:25/54\nsoft_winner=u3\nsuites=3\ntie_at_top=none\ntop_class_size=2\n"
+ },
+ {
+  "argv": [
+   "select",
+   "@select/single_suite.json"
+  ],
+  "exit": 1,
+  "name": "select/single_suite",
+  "stderr": "",
+  "stdout": "HOLD\ncandidates=3\nclasses=2\nhard_score=2/3\nhard_scores=a:2/3,b:2/3,c:1/3\nhard_winner=a\nreasons=single_suite\nsoft_score=5/6\nsoft_scores=a:5/6,b:5/6,c:2/3\nsoft_winner=a\nsuites=1\ntie_at_top=none\ntop_class_size=2\n"
+ },
+ {
+  "argv": [
+   "select",
+   "@select/hard_uninformative.json"
+  ],
+  "exit": 1,
+  "name": "select/hard_uninformative",
+  "stderr": "",
+  "stdout": "HOLD\ncandidates=3\nclasses=3\nhard_score=1/3\nhard_scores=a:1/3,b:1/3,c:1/3\nhard_winner=a\nreasons=hard_uninformative\nsoft_score=2/3\nsoft_scores=a:7/12,b:2/3,c:5/12\nsoft_winner=b\nsuites=2\ntie_at_top=none\ntop_class_size=1\n"
+ },
+ {
+  "argv": [
+   "select",
+   "@select/all_equivalent.json"
+  ],
+  "exit": 1,
+  "name": "select/all_equivalent",
+  "stderr": "",
+  "stdout": "HOLD\ncandidates=2\nclasses=1\nhard_score=1\nhard_scores=a:1,b:1\nhard_winner=a\nreasons=all_equivalent\nsoft_score=1\nsoft_scores=a:1,b:1\nsoft_winner=a\nsuites=2\ntie_at_top=none\ntop_class_size=2\n"
+ },
+ {
+  "argv": [
+   "select",
+   "@select/hard_tie_at_top.json"
+  ],
+  "exit": 1,
+  "name": "select/hard_tie_at_top",
+  "stderr": "",
+  "stdout": "HOLD\ncandidates=5\nclasses=3\nhard_score=2/5\nhard_scores=a:2/5,b:2/5,c:2/5,d:2/5,e:1/5\nhard_winner=a\nreasons=hard_tie_at_top\nsoft_score=3/5\nsoft_scores=a:1/2,b:1/2,c:1/2,d:1/2,e:3/5\nsoft_winner=e\nsuites=2\ntie_at_top=none\ntop_class_size=1\n"
+ },
+ {
+  "argv": [
+   "select",
+   "@select/mixed_types.json"
+  ],
+  "exit": 0,
+  "name": "select/mixed_types",
+  "stderr": "",
+  "stdout": "HEALTHY\ncandidates=3\nclasses=2\nhard_score=2/3\nhard_scores=a:2/3,b:2/3,c:1/3\nhard_winner=a\nreasons=none\nsoft_score=5/6\nsoft_scores=a:5/6,b:5/6,c:2/3\nsoft_winner=a\nsuites=2\ntie_at_top=none\ntop_class_size=2\n"
+ },
+ {
+  "argv": [
+   "snr",
+   "@snr/binary_m3_mu_half.json"
+  ],
+  "exit": 0,
+  "name": "snr/binary_m3_mu_half",
+  "stderr": "",
+  "stdout": "HEALTHY\nbound=21\nhard_snr=1/7\nm=3\nm_squared=9\nmu=1/2\np1=1/2\nratio=21\nratio_minus_m_squared=12\nreasons=none\nsoft_snr=3\nvar_z=1/4\n"
+ },
+ {
+  "argv": [
+   "snr",
+   "@snr/m1_binary.json"
+  ],
+  "exit": 1,
+  "name": "snr/m1_binary",
+  "stderr": "",
+  "stdout": "HOLD\nbound=1\nhard_snr=1/2\nm=1\nm_squared=1\nmu=1/3\np1=1/3\nratio=1\nratio_minus_m_squared=0\nreasons=no_strict_gain\nsoft_snr=1/2\nvar_z=2/9\n"
+ },
+ {
+  "argv": [
+   "snr",
+   "@snr/m1_nonbinary_healthy.json"
+  ],
+  "exit": 0,
+  "name": "snr/m1_nonbinary_healthy",
+  "stderr": "",
+  "stdout": "HEALTHY\nbound=1\nhard_snr=1/2\nm=1\nm_squared=1\nmu=1/2\np1=1/3\nratio=3\nratio_minus_m_squared=2\nreasons=none\nsoft_snr=3/2\nvar_z=1/6\n"
+ },
+ {
+  "argv": [
+   "snr",
+   "@snr/nonbinary_m2.json"
+  ],
+  "exit": 0,
+  "name": "snr/nonbinary_m2",
+  "stderr": "",
+  "stdout": "HEALTHY\nbound=26/5\nhard_snr=1/3\nm=2\nm_squared=4\nmu=5/8\np1=1/2\nratio=150/11\nratio_minus_m_squared=106/11\nreasons=none\nsoft_snr=50/11\nvar_z=11/64\n"
+ },
+ {
+  "argv": [
+   "snr",
+   "@snr/p1_zero.json"
+  ],
+  "exit": 1,
+  "name": "snr/p1_zero",
+  "stderr": "",
+  "stdout": "HOLD\nbound=10\nhard_snr=undefined\nm=2\nm_squared=4\nmu=1/4\np1=0\nratio=undefined\nratio_minus_m_squared=undefined\nreasons=hard_snr_zero\nsoft_snr=2\nvar_z=1/16\n"
+ },
+ {
+  "argv": [
+   "snr",
+   "@snr/mu_one.json"
+  ],
+  "exit": 1,
+  "name": "snr/mu_one",
+  "stderr": "",
+  "stdout": "HOLD\nbound=undefined\nhard_snr=undefined\nm=2\nm_squared=4\nmu=1\np1=1\nratio=undefined\nratio_minus_m_squared=undefined\nreasons=mu_out_of_range\nsoft_snr=undefined\nvar_z=0\n"
+ },
+ {
+  "argv": [
+   "snr",
+   "@snr/mu_zero.json"
+  ],
+  "exit": 1,
+  "name": "snr/mu_zero",
+  "stderr": "",
+  "stdout": "HOLD\nbound=undefined\nhard_snr=undefined\nm=2\nm_squared=4\nmu=0\np1=0\nratio=undefined\nratio_minus_m_squared=undefined\nreasons=hard_snr_zero,mu_out_of_range\nsoft_snr=undefined\nvar_z=0\n"
+ },
+ {
+  "argv": [
+   "snr",
+   "@snr/claim_wrong.json"
+  ],
+  "exit": 1,
+  "name": "snr/claim_wrong",
+  "stderr": "",
+  "stdout": "ESCALATE\nbound=21\nclaimed_ratio=20\nhard_snr=1/7\nm=3\nm_squared=9\nmu=1/2\np1=1/2\nratio=21\nratio_minus_m_squared=12\nreasons=claim_mismatch\nsoft_snr=3\nvar_z=1/4\n"
+ },
+ {
+  "argv": [
+   "snr",
+   "@snr/claim_right.json"
+  ],
+  "exit": 0,
+  "name": "snr/claim_right",
+  "stderr": "",
+  "stdout": "HEALTHY\nbound=21\nclaimed_ratio=21\nhard_snr=1/7\nm=3\nm_squared=9\nmu=1/2\np1=1/2\nratio=21\nratio_minus_m_squared=12\nreasons=none\nsoft_snr=3\nvar_z=1/4\n"
+ },
+ {
+  "argv": [
+   "snr",
+   "@snr/claim_undefined.json"
+  ],
+  "exit": 1,
+  "name": "snr/claim_undefined",
+  "stderr": "",
+  "stdout": "ESCALATE\nbound=10\nclaimed_ratio=4\nhard_snr=undefined\nm=2\nm_squared=4\nmu=1/4\np1=0\nratio=undefined\nratio_minus_m_squared=undefined\nreasons=claim_mismatch,hard_snr_zero\nsoft_snr=2\nvar_z=1/16\n"
+ },
+ {
+  "argv": [
+   "snr",
+   "@snr/negative_claim.json"
+  ],
+  "exit": 1,
+  "name": "snr/negative_claim",
+  "stderr": "",
+  "stdout": "ESCALATE\nbound=21\nclaimed_ratio=-21\nhard_snr=1/7\nm=3\nm_squared=9\nmu=1/2\np1=1/2\nratio=21\nratio_minus_m_squared=12\nreasons=claim_mismatch\nsoft_snr=3\nvar_z=1/4\n"
+ },
+ {
+  "argv": [
+   "ambiguity",
+   "@ambiguity/clear_spec.json"
+  ],
+  "exit": 0,
+  "name": "ambiguity/clear_spec",
+  "stderr": "",
+  "stdout": "HEALTHY\ncaveat=equivalence_on_observed_tests_only\nclasses=1\nconverged=true\ndelta_hat=0\nequivalent_pairs=3\npairs=3\nreasons=none\nthreshold=1/2\nwindow=3\n"
+ },
+ {
+  "argv": [
+   "ambiguity",
+   "@ambiguity/ambiguous.json"
+  ],
+  "exit": 1,
+  "name": "ambiguity/ambiguous",
+  "stderr": "",
+  "stdout": "ESCALATE\ncaveat=equivalence_on_observed_tests_only\nclasses=3\nconverged=true\ndelta_hat=1\nequivalent_pairs=0\npairs=3\nreasons=clarify_spec\nthreshold=1/2\nwindow=3\n"
+ },
+ {
+  "argv": [
+   "ambiguity",
+   "@ambiguity/not_converged.json"
+  ],
+  "exit": 1,
+  "name": "ambiguity/not_converged",
+  "stderr": "",
+  "stdout": "HOLD\ncaveat=equivalence_on_observed_tests_only\nclasses=3\nconverged=false\ndelta_hat=1\nequivalent_pairs=0\npairs=3\nreasons=not_converged\nthreshold=1/2\nwindow=3\n"
+ },
+ {
+  "argv": [
+   "ambiguity",
+   "@ambiguity/boundary_equal.json"
+  ],
+  "exit": 0,
+  "name": "ambiguity/boundary_equal",
+  "stderr": "",
+  "stdout": "HEALTHY\ncaveat=equivalence_on_observed_tests_only\nclasses=2\nconverged=true\ndelta_hat=2/3\nequivalent_pairs=1\npairs=3\nreasons=none\nthreshold=2/3\nwindow=3\n"
+ },
+ {
+  "argv": [
+   "ambiguity",
+   "@ambiguity/above_boundary.json"
+  ],
+  "exit": 1,
+  "name": "ambiguity/above_boundary",
+  "stderr": "",
+  "stdout": "ESCALATE\ncaveat=equivalence_on_observed_tests_only\nclasses=2\nconverged=true\ndelta_hat=2/3\nequivalent_pairs=1\npairs=3\nreasons=clarify_spec\nthreshold=1/2\nwindow=3\n"
+ },
+ {
+  "argv": [
+   "ambiguity",
+   "@ambiguity/with_self_pairs_flip.json"
+  ],
+  "exit": 1,
+  "name": "ambiguity/with_self_pairs_flip",
+  "stderr": "",
+  "stdout": "ESCALATE\ncaveat=equivalence_on_observed_tests_only\nclasses=3\nconverged=true\ndelta_hat=1\nequivalent_pairs=0\npairs=3\nreasons=clarify_spec\nthreshold=3/4\nwindow=3\n"
+ },
+ {
+  "argv": [
+   "ambiguity",
+   "@ambiguity/w2_single_pair.json"
+  ],
+  "exit": 1,
+  "name": "ambiguity/w2_single_pair",
+  "stderr": "",
+  "stdout": "ESCALATE\ncaveat=equivalence_on_observed_tests_only\nclasses=2\nconverged=true\ndelta_hat=1\nequivalent_pairs=0\npairs=1\nreasons=clarify_spec\nthreshold=1/2\nwindow=2\n"
+ },
+ {
+  "argv": [
+   "select",
+   "@deny/input_too_large.json"
+  ],
+  "exit": 2,
+  "name": "deny/input_too_large",
+  "stderr": "DENY input_too_large: input exceeds 65536 bytes\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@caps/input_65536_bytes.json"
+  ],
+  "exit": 0,
+  "name": "caps/input_65536_bytes",
+  "stderr": "",
+  "stdout": "HEALTHY\ncandidates=3\nclasses=2\nhard_score=2/3\nhard_scores=a:2/3,b:2/3,c:1/3\nhard_winner=a\nreasons=none\nsoft_score=5/6\nsoft_scores=a:5/6,b:5/6,c:2/3\nsoft_winner=a\nsuites=2\ntie_at_top=none\ntop_class_size=2\n"
+ },
+ {
+  "argv": [
+   "select",
+   "@deny/bom_rejected.json"
+  ],
+  "exit": 2,
+  "name": "deny/bom_rejected",
+  "stderr": "DENY bom_rejected: leading UTF-8 byte order mark is rejected\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@deny/bad_utf8.json"
+  ],
+  "exit": 2,
+  "name": "deny/bad_utf8",
+  "stderr": "DENY bad_utf8: input is not valid UTF-8\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@deny/too_deep.json"
+  ],
+  "exit": 2,
+  "name": "deny/too_deep",
+  "stderr": "DENY too_deep: nesting depth exceeds 6\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@deny/bad_json.json"
+  ],
+  "exit": 2,
+  "name": "deny/bad_json",
+  "stderr": "DENY bad_json: input is not valid JSON\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@deny/non_finite.json"
+  ],
+  "exit": 2,
+  "name": "deny/non_finite",
+  "stderr": "DENY non_finite: non-finite number (NaN or Infinity)\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@deny/duplicate_key.json"
+  ],
+  "exit": 2,
+  "name": "deny/duplicate_key",
+  "stderr": "DENY duplicate_key: duplicate object key\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@deny/bad_schema.json"
+  ],
+  "exit": 2,
+  "name": "deny/bad_schema",
+  "stderr": "DENY bad_schema: top level must be an object with the expected schema tag\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@deny/unknown_key.json"
+  ],
+  "exit": 2,
+  "name": "deny/unknown_key",
+  "stderr": "DENY unknown_key: unknown key\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@deny/missing_field.json"
+  ],
+  "exit": 2,
+  "name": "deny/missing_field",
+  "stderr": "DENY missing_field: required field missing\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@deny/bad_type.json"
+  ],
+  "exit": 2,
+  "name": "deny/bad_type",
+  "stderr": "DENY bad_type: field has the wrong JSON type\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@deny/bad_number.json"
+  ],
+  "exit": 2,
+  "name": "deny/bad_number",
+  "stderr": "DENY bad_number: rational string does not match the strict a/b grammar\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@deny/bad_id.json"
+  ],
+  "exit": 2,
+  "name": "deny/bad_id",
+  "stderr": "DENY bad_id: id does not match [A-Za-z0-9._-]{1,32}\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@deny/bad_on_unmeasured.json"
+  ],
+  "exit": 2,
+  "name": "deny/bad_on_unmeasured",
+  "stderr": "DENY bad_on_unmeasured: on_unmeasured must be HOLD\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@deny/over_cap.json"
+  ],
+  "exit": 2,
+  "name": "deny/over_cap",
+  "stderr": "DENY over_cap: a deterministic size cap is exceeded\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@deny/empty_input.json"
+  ],
+  "exit": 2,
+  "name": "deny/empty_input",
+  "stderr": "DENY empty_input: empty candidates, window, z_dist or outputs\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@deny/insufficient_candidates.json"
+  ],
+  "exit": 2,
+  "name": "deny/insufficient_candidates",
+  "stderr": "DENY insufficient_candidates: need at least 2 candidates or window entries\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@deny/empty_suite.json"
+  ],
+  "exit": 2,
+  "name": "deny/empty_suite",
+  "stderr": "DENY empty_suite: a test suite has 0 tests\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@deny/dim_mismatch.json"
+  ],
+  "exit": 2,
+  "name": "deny/dim_mismatch",
+  "stderr": "DENY dim_mismatch: unequal suite count or suite sizes\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@deny/duplicate_id.json"
+  ],
+  "exit": 2,
+  "name": "deny/duplicate_id",
+  "stderr": "DENY duplicate_id: duplicate id\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@deny/bad_probability.json"
+  ],
+  "exit": 2,
+  "name": "deny/bad_probability",
+  "stderr": "DENY bad_probability: probability, z, m or threshold out of range\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "rank",
+   "@deny/bad_usage.json"
+  ],
+  "exit": 2,
+  "name": "deny/bad_usage",
+  "stderr": "DENY bad_usage: usage: tds.py select|snr|ambiguity <input.json>\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@deny/unreadable_file.json"
+  ],
+  "exit": 2,
+  "name": "deny/unreadable_file",
+  "stderr": "DENY unreadable_file: input file cannot be read\n",
+  "stdout": ""
+ },
+ {
+  "argv": [],
+  "exit": 2,
+  "name": "usage/no_args",
+  "stderr": "DENY bad_usage: usage: tds.py select|snr|ambiguity <input.json>\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select"
+  ],
+  "exit": 2,
+  "name": "usage/one_arg",
+  "stderr": "DENY bad_usage: usage: tds.py select|snr|ambiguity <input.json>\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@deny/bad_usage.json",
+   "x"
+  ],
+  "exit": 2,
+  "name": "usage/three_args",
+  "stderr": "DENY bad_usage: usage: tds.py select|snr|ambiguity <input.json>\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@usage/absent.json"
+  ],
+  "exit": 2,
+  "name": "usage/missing_path",
+  "stderr": "DENY unreadable_file: input file cannot be read\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@caps/candidates_64.json"
+  ],
+  "exit": 1,
+  "name": "caps/candidates_64",
+  "stderr": "",
+  "stdout": "HOLD\ncandidates=64\nclasses=6\nhard_score=11/64\nhard_scores=c0:11/64,c1:11/64,c2:11/64,c3:11/64,c4:5/32,c5:5/32,c6:11/64,c7:11/64,c8:11/64,c9:11/64,c10:5/32,c11:5/32,c12:11/64,c13:11/64,c14:11/64,c15:11/64,c16:5/32,c17:5/32,c18:11/64,c19:11/64,c20:11/64,c21:11/64,c22:5/32,c23:5/32,c24:11/64,c25:11/64,c26:11/64,c27:11/64,c28:5/32,c29:5/32,c30:11/64,c31:11/64,c32:11/64,c33:11/64,c34:5/32,c35:5/32,c36:11/64,c37:11/64,c38:11/64,c39:11/64,c40:5/32,c41:5/32,c42:11/64,c43:11/64,c44:11/64,c45:11/64,c46:5/32,c47:5/32,c48:11/64,c49:11/64,c50:11/64,c51:11/64,c52:5/32,c53:5/32,c54:11/64,c55:11/64,c56:11/64,c57:11/64,c58:5/32,c59:5/32,c60:11/64,c61:11/64,c62:11/64,c63:11/64\nhard_winner=c0\nreasons=hard_tie_at_top,tie_at_top\nsoft_score=27/64\nsoft_scores=c0:27/64,c1:53/128,c2:53/128,c3:27/64,c4:53/128,c5:53/128,c6:27/64,c7:53/128,c8:53/128,c9:27/64,c10:53/128,c11:53/128,c12:27/64,c13:53/128,c14:53/128,c15:27/64,c16:53/128,c17:53/128,c18:27/64,c19:53/128,c20:53/128,c21:27/64,c22:53/128,c23:53/128,c24:27/64,c25:53/128,c26:53/128,c27:27/64,c28:53/128,c29:53/128,c30:27/64,c31:53/128,c32:53/128,c33:27/64,c34:53/128,c35:53/128,c36:27/64,c37:53/128,c38:53/128,c39:27/64,c40:53/128,c41:53/128,c42:27/64,c43:53/128,c44:53/128,c45:27/64,c46:53/128,c47:53/128,c48:27/64,c49:53/128,c50:53/128,c51:27/64,c52:53/128,c53:53/128,c54:27/64,c55:53/128,c56:53/128,c57:27/64,c58:53/128,c59:53/128,c60:27/64,c61:53/128,c62:53/128,c63:27/64\nsoft_winner=c0\nsuites=2\ntie_at_top=c0,c3\ntop_class_size=11\n"
+ },
+ {
+  "argv": [
+   "select",
+   "@caps/candidates_65.json"
+  ],
+  "exit": 2,
+  "name": "caps/candidates_65",
+  "stderr": "DENY over_cap: a deterministic size cap is exceeded\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "ambiguity",
+   "@caps/window_64.json"
+  ],
+  "exit": 0,
+  "name": "caps/window_64",
+  "stderr": "",
+  "stdout": "HEALTHY\ncaveat=equivalence_on_observed_tests_only\nclasses=2\nconverged=true\ndelta_hat=32/63\nequivalent_pairs=992\npairs=2016\nreasons=none\nthreshold=3/4\nwindow=64\n"
+ },
+ {
+  "argv": [
+   "ambiguity",
+   "@caps/window_65.json"
+  ],
+  "exit": 2,
+  "name": "caps/window_65",
+  "stderr": "DENY over_cap: a deterministic size cap is exceeded\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@caps/snr_m_1000.json"
+  ],
+  "exit": 0,
+  "name": "caps/snr_m_1000",
+  "stderr": "",
+  "stdout": "HEALTHY\nbound=10715086071862673209484250490600018105614048117055336074437503883703510511249361224931983788156958581275946729175531468251871452856923140435984577574698574803934567774824230985421074605062371141877954182153046474983581941267398767559165543946077062914571196477686542167660429831652624386837205668069375000\nhard_snr=1/10715086071862673209484250490600018105614048117055336074437503883703510511249361224931983788156958581275946729175531468251871452856923140435984577574698574803934567774824230985421074605062371141877954182153046474983581941267398767559165543946077062914571196477686542167660429831652624386837205668069375\nm=1000\nm_squared=1000000\nmu=1/2\np1=1/2\nratio=10715086071862673209484250490600018105614048117055336074437503883703510511249361224931983788156958581275946729175531468251871452856923140435984577574698574803934567774824230985421074605062371141877954182153046474983581941267398767559165543946077062914571196477686542167660429831652624386837205668069375000\nratio_minus_m_squared=10715086071862673209484250490600018105614048117055336074437503883703510511249361224931983788156958581275946729175531468251871452856923140435984577574698574803934567774824230985421074605062371141877954182153046474983581941267398767559165543946077062914571196477686542167660429831652624386837205668068375000\nreasons=none\nsoft_snr=1000\nvar_z=1/4\n"
+ },
+ {
+  "argv": [
+   "snr",
+   "@caps/snr_m_1001.json"
+  ],
+  "exit": 2,
+  "name": "caps/snr_m_1001",
+  "stderr": "DENY over_cap: a deterministic size cap is exceeded\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@caps/select_suites_64.json"
+  ],
+  "exit": 0,
+  "name": "caps/select_suites_64",
+  "stderr": "",
+  "stdout": "HEALTHY\ncandidates=3\nclasses=2\nhard_score=2/3\nhard_scores=a:2/3,b:2/3,c:1/3\nhard_winner=a\nreasons=none\nsoft_score=191/192\nsoft_scores=a:191/192,b:191/192,c:95/96\nsoft_winner=a\nsuites=64\ntie_at_top=none\ntop_class_size=2\n"
+ },
+ {
+  "argv": [
+   "select",
+   "@caps/select_suites_65.json"
+  ],
+  "exit": 2,
+  "name": "caps/select_suites_65",
+  "stderr": "DENY over_cap: a deterministic size cap is exceeded\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "ambiguity",
+   "@caps/ambiguity_suites_64.json"
+  ],
+  "exit": 0,
+  "name": "caps/ambiguity_suites_64",
+  "stderr": "",
+  "stdout": "HEALTHY\ncaveat=equivalence_on_observed_tests_only\nclasses=1\nconverged=true\ndelta_hat=0\nequivalent_pairs=1\npairs=1\nreasons=none\nthreshold=1/2\nwindow=2\n"
+ },
+ {
+  "argv": [
+   "ambiguity",
+   "@caps/ambiguity_suites_65.json"
+  ],
+  "exit": 2,
+  "name": "caps/ambiguity_suites_65",
+  "stderr": "DENY over_cap: a deterministic size cap is exceeded\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@caps/tests_16.json"
+  ],
+  "exit": 0,
+  "name": "caps/tests_16",
+  "stderr": "",
+  "stdout": "HEALTHY\ncandidates=3\nclasses=2\nhard_score=2/3\nhard_scores=a:2/3,b:2/3,c:1/3\nhard_winner=a\nreasons=none\nsoft_score=79/96\nsoft_scores=a:79/96,b:79/96,c:31/48\nsoft_winner=a\nsuites=2\ntie_at_top=none\ntop_class_size=2\n"
+ },
+ {
+  "argv": [
+   "select",
+   "@caps/tests_17.json"
+  ],
+  "exit": 2,
+  "name": "caps/tests_17",
+  "stderr": "DENY over_cap: a deterministic size cap is exceeded\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@caps/z_dist_64.json"
+  ],
+  "exit": 0,
+  "name": "caps/z_dist_64",
+  "stderr": "",
+  "stdout": "HEALTHY\nbound=6\nhard_snr=1/4095\nm=2\nm_squared=4\nmu=1/2\np1=1/64\nratio=23814\nratio_minus_m_squared=23810\nreasons=none\nsoft_snr=378/65\nvar_z=65/756\n"
+ },
+ {
+  "argv": [
+   "snr",
+   "@caps/z_dist_65.json"
+  ],
+  "exit": 2,
+  "name": "caps/z_dist_65",
+  "stderr": "DENY over_cap: a deterministic size cap is exceeded\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@caps/string_64.json"
+  ],
+  "exit": 0,
+  "name": "caps/string_64",
+  "stderr": "",
+  "stdout": "HEALTHY\ncandidates=3\nclasses=2\nhard_score=2/3\nhard_scores=a:2/3,b:2/3,c:1/3\nhard_winner=a\nreasons=none\nsoft_score=5/6\nsoft_scores=a:5/6,b:5/6,c:2/3\nsoft_winner=a\nsuites=2\ntie_at_top=none\ntop_class_size=2\n"
+ },
+ {
+  "argv": [
+   "select",
+   "@caps/string_65.json"
+  ],
+  "exit": 2,
+  "name": "caps/string_65",
+  "stderr": "DENY over_cap: a deterministic size cap is exceeded\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@caps/numerator_30_digits.json"
+  ],
+  "exit": 1,
+  "name": "caps/numerator_30_digits",
+  "stderr": "",
+  "stdout": "ESCALATE\nbound=21\nclaimed_ratio=100000000000000000000000000000\nhard_snr=1/7\nm=3\nm_squared=9\nmu=1/2\np1=1/2\nratio=21\nratio_minus_m_squared=12\nreasons=claim_mismatch\nsoft_snr=3\nvar_z=1/4\n"
+ },
+ {
+  "argv": [
+   "snr",
+   "@caps/numerator_31_digits.json"
+  ],
+  "exit": 2,
+  "name": "caps/numerator_31_digits",
+  "stderr": "DENY over_cap: a deterministic size cap is exceeded\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@caps/denominator_30_digits.json"
+  ],
+  "exit": 1,
+  "name": "caps/denominator_30_digits",
+  "stderr": "",
+  "stdout": "ESCALATE\nbound=21\nclaimed_ratio=1/100000000000000000000000000000\nhard_snr=1/7\nm=3\nm_squared=9\nmu=1/2\np1=1/2\nratio=21\nratio_minus_m_squared=12\nreasons=claim_mismatch\nsoft_snr=3\nvar_z=1/4\n"
+ },
+ {
+  "argv": [
+   "snr",
+   "@caps/denominator_31_digits.json"
+  ],
+  "exit": 2,
+  "name": "caps/denominator_31_digits",
+  "stderr": "DENY over_cap: a deterministic size cap is exceeded\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@caps/depth_6.json"
+  ],
+  "exit": 2,
+  "name": "caps/depth_6",
+  "stderr": "DENY bad_type: field has the wrong JSON type\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@caps/depth_7.json"
+  ],
+  "exit": 2,
+  "name": "caps/depth_7",
+  "stderr": "DENY too_deep: nesting depth exceeds 6\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@caps/brackets_inside_string.json"
+  ],
+  "exit": 0,
+  "name": "caps/brackets_inside_string",
+  "stderr": "",
+  "stdout": "HEALTHY\ncandidates=3\nclasses=2\nhard_score=2/3\nhard_scores=a:2/3,b:2/3,c:1/3\nhard_winner=a\nreasons=none\nsoft_score=5/6\nsoft_scores=a:5/6,b:5/6,c:2/3\nsoft_winner=a\nsuites=2\ntie_at_top=none\ntop_class_size=2\n"
+ },
+ {
+  "argv": [
+   "snr",
+   "@grammar/decimal.json"
+  ],
+  "exit": 2,
+  "name": "grammar/decimal",
+  "stderr": "DENY bad_number: rational string does not match the strict a/b grammar\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@grammar/exponent.json"
+  ],
+  "exit": 2,
+  "name": "grammar/exponent",
+  "stderr": "DENY bad_number: rational string does not match the strict a/b grammar\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@grammar/leading_space.json"
+  ],
+  "exit": 2,
+  "name": "grammar/leading_space",
+  "stderr": "DENY bad_number: rational string does not match the strict a/b grammar\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@grammar/trailing_space.json"
+  ],
+  "exit": 2,
+  "name": "grammar/trailing_space",
+  "stderr": "DENY bad_number: rational string does not match the strict a/b grammar\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@grammar/trailing_newline.json"
+  ],
+  "exit": 2,
+  "name": "grammar/trailing_newline",
+  "stderr": "DENY bad_number: rational string does not match the strict a/b grammar\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@grammar/underscore.json"
+  ],
+  "exit": 2,
+  "name": "grammar/underscore",
+  "stderr": "DENY bad_number: rational string does not match the strict a/b grammar\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@grammar/plus_sign.json"
+  ],
+  "exit": 2,
+  "name": "grammar/plus_sign",
+  "stderr": "DENY bad_number: rational string does not match the strict a/b grammar\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@grammar/unicode_digits.json"
+  ],
+  "exit": 2,
+  "name": "grammar/unicode_digits",
+  "stderr": "DENY bad_number: rational string does not match the strict a/b grammar\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@grammar/minus_zero.json"
+  ],
+  "exit": 2,
+  "name": "grammar/minus_zero",
+  "stderr": "DENY bad_number: rational string does not match the strict a/b grammar\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@grammar/zero_denominator.json"
+  ],
+  "exit": 2,
+  "name": "grammar/zero_denominator",
+  "stderr": "DENY bad_number: rational string does not match the strict a/b grammar\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@grammar/leading_zero.json"
+  ],
+  "exit": 2,
+  "name": "grammar/leading_zero",
+  "stderr": "DENY bad_number: rational string does not match the strict a/b grammar\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@grammar/empty.json"
+  ],
+  "exit": 2,
+  "name": "grammar/empty",
+  "stderr": "DENY bad_number: rational string does not match the strict a/b grammar\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@grammar/nan_string.json"
+  ],
+  "exit": 2,
+  "name": "grammar/nan_string",
+  "stderr": "DENY non_finite: non-finite number (NaN or Infinity)\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@grammar/inf_string.json"
+  ],
+  "exit": 2,
+  "name": "grammar/inf_string",
+  "stderr": "DENY non_finite: non-finite number (NaN or Infinity)\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@grammar/minus_infinity_string.json"
+  ],
+  "exit": 2,
+  "name": "grammar/minus_infinity_string",
+  "stderr": "DENY non_finite: non-finite number (NaN or Infinity)\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@grammar/fullwidth_digits.json"
+  ],
+  "exit": 2,
+  "name": "grammar/fullwidth_digits",
+  "stderr": "DENY bad_number: rational string does not match the strict a/b grammar\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@grammar/huge_json_int.json"
+  ],
+  "exit": 2,
+  "name": "grammar/huge_json_int",
+  "stderr": "DENY bad_json: input is not valid JSON\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@grammar/json_float_output.json"
+  ],
+  "exit": 2,
+  "name": "grammar/json_float_output",
+  "stderr": "DENY bad_type: field has the wrong JSON type\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "ambiguity",
+   "@grammar/converged_as_int.json"
+  ],
+  "exit": 2,
+  "name": "grammar/converged_as_int",
+  "stderr": "DENY bad_type: field has the wrong JSON type\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@grammar/bool_output.json"
+  ],
+  "exit": 2,
+  "name": "grammar/bool_output",
+  "stderr": "DENY bad_type: field has the wrong JSON type\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@ids/newline.json"
+  ],
+  "exit": 2,
+  "name": "ids/newline",
+  "stderr": "DENY bad_id: id does not match [A-Za-z0-9._-]{1,32}\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@ids/u2028.json"
+  ],
+  "exit": 2,
+  "name": "ids/u2028",
+  "stderr": "DENY bad_id: id does not match [A-Za-z0-9._-]{1,32}\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@ids/nul.json"
+  ],
+  "exit": 2,
+  "name": "ids/nul",
+  "stderr": "DENY bad_id: id does not match [A-Za-z0-9._-]{1,32}\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@ids/comma.json"
+  ],
+  "exit": 2,
+  "name": "ids/comma",
+  "stderr": "DENY bad_id: id does not match [A-Za-z0-9._-]{1,32}\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@ids/chars_33.json"
+  ],
+  "exit": 2,
+  "name": "ids/chars_33",
+  "stderr": "DENY bad_id: id does not match [A-Za-z0-9._-]{1,32}\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@ids/empty.json"
+  ],
+  "exit": 2,
+  "name": "ids/empty",
+  "stderr": "DENY bad_id: id does not match [A-Za-z0-9._-]{1,32}\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@ids/colon.json"
+  ],
+  "exit": 2,
+  "name": "ids/colon",
+  "stderr": "DENY bad_id: id does not match [A-Za-z0-9._-]{1,32}\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@ids/lone_surrogate.json"
+  ],
+  "exit": 2,
+  "name": "ids/lone_surrogate",
+  "stderr": "DENY bad_id: id does not match [A-Za-z0-9._-]{1,32}\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@ids/chars_32.json"
+  ],
+  "exit": 0,
+  "name": "ids/chars_32",
+  "stderr": "",
+  "stdout": "HEALTHY\ncandidates=3\nclasses=2\nhard_score=2/3\nhard_scores=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx:2/3,b:2/3,c:1/3\nhard_winner=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nreasons=none\nsoft_score=5/6\nsoft_scores=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx:5/6,b:5/6,c:2/3\nsoft_winner=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\nsuites=2\ntie_at_top=none\ntop_class_size=2\n"
+ },
+ {
+  "argv": [
+   "select",
+   "@precedence/bom_over_bad_utf8.json"
+  ],
+  "exit": 2,
+  "name": "precedence/bom_over_bad_utf8",
+  "stderr": "DENY bom_rejected: leading UTF-8 byte order mark is rejected\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@precedence/bad_utf8_over_too_deep.json"
+  ],
+  "exit": 2,
+  "name": "precedence/bad_utf8_over_too_deep",
+  "stderr": "DENY bad_utf8: input is not valid UTF-8\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@precedence/too_deep_over_bad_json.json"
+  ],
+  "exit": 2,
+  "name": "precedence/too_deep_over_bad_json",
+  "stderr": "DENY too_deep: nesting depth exceeds 6\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@precedence/non_finite_over_bad_type.json"
+  ],
+  "exit": 2,
+  "name": "precedence/non_finite_over_bad_type",
+  "stderr": "DENY non_finite: non-finite number (NaN or Infinity)\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@precedence/duplicate_key_over_unknown_key.json"
+  ],
+  "exit": 2,
+  "name": "precedence/duplicate_key_over_unknown_key",
+  "stderr": "DENY duplicate_key: duplicate object key\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@precedence/bad_schema_over_unknown_key.json"
+  ],
+  "exit": 2,
+  "name": "precedence/bad_schema_over_unknown_key",
+  "stderr": "DENY bad_schema: top level must be an object with the expected schema tag\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@precedence/top_level_list.json"
+  ],
+  "exit": 2,
+  "name": "precedence/top_level_list",
+  "stderr": "DENY bad_schema: top level must be an object with the expected schema tag\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@precedence/unknown_key_over_missing_field.json"
+  ],
+  "exit": 2,
+  "name": "precedence/unknown_key_over_missing_field",
+  "stderr": "DENY unknown_key: unknown key\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@precedence/missing_field_over_bad_type.json"
+  ],
+  "exit": 2,
+  "name": "precedence/missing_field_over_bad_type",
+  "stderr": "DENY missing_field: required field missing\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@precedence/bad_type_over_bad_number.json"
+  ],
+  "exit": 2,
+  "name": "precedence/bad_type_over_bad_number",
+  "stderr": "DENY bad_type: field has the wrong JSON type\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "ambiguity",
+   "@precedence/bad_number_over_bad_id_order.json"
+  ],
+  "exit": 2,
+  "name": "precedence/bad_number_over_bad_id_order",
+  "stderr": "DENY bad_number: rational string does not match the strict a/b grammar\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@precedence/bad_id_over_bad_on_unmeasured.json"
+  ],
+  "exit": 2,
+  "name": "precedence/bad_id_over_bad_on_unmeasured",
+  "stderr": "DENY bad_id: id does not match [A-Za-z0-9._-]{1,32}\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@precedence/bad_on_unmeasured_over_over_cap.json"
+  ],
+  "exit": 2,
+  "name": "precedence/bad_on_unmeasured_over_over_cap",
+  "stderr": "DENY bad_on_unmeasured: on_unmeasured must be HOLD\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@precedence/bad_number_over_over_cap.json"
+  ],
+  "exit": 2,
+  "name": "precedence/bad_number_over_over_cap",
+  "stderr": "DENY bad_number: rational string does not match the strict a/b grammar\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@precedence/over_cap_over_empty_input.json"
+  ],
+  "exit": 2,
+  "name": "precedence/over_cap_over_empty_input",
+  "stderr": "DENY over_cap: a deterministic size cap is exceeded\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@precedence/empty_input_over_insufficient.json"
+  ],
+  "exit": 2,
+  "name": "precedence/empty_input_over_insufficient",
+  "stderr": "DENY empty_input: empty candidates, window, z_dist or outputs\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@precedence/insufficient_over_empty_suite.json"
+  ],
+  "exit": 2,
+  "name": "precedence/insufficient_over_empty_suite",
+  "stderr": "DENY insufficient_candidates: need at least 2 candidates or window entries\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@precedence/empty_suite_over_dim_mismatch.json"
+  ],
+  "exit": 2,
+  "name": "precedence/empty_suite_over_dim_mismatch",
+  "stderr": "DENY empty_suite: a test suite has 0 tests\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@precedence/dim_mismatch_over_duplicate_id.json"
+  ],
+  "exit": 2,
+  "name": "precedence/dim_mismatch_over_duplicate_id",
+  "stderr": "DENY dim_mismatch: unequal suite count or suite sizes\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "ambiguity",
+   "@precedence/duplicate_id_over_bad_probability.json"
+  ],
+  "exit": 2,
+  "name": "precedence/duplicate_id_over_bad_probability",
+  "stderr": "DENY duplicate_id: duplicate id\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@precedence/m_below_one_over_z_range.json"
+  ],
+  "exit": 2,
+  "name": "precedence/m_below_one_over_z_range",
+  "stderr": "DENY bad_probability: probability, z, m or threshold out of range\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@precedence/empty_z_dist.json"
+  ],
+  "exit": 2,
+  "name": "precedence/empty_z_dist",
+  "stderr": "DENY empty_input: empty candidates, window, z_dist or outputs\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "ambiguity",
+   "@precedence/threshold_one.json"
+  ],
+  "exit": 2,
+  "name": "precedence/threshold_one",
+  "stderr": "DENY bad_probability: probability, z, m or threshold out of range\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@precedence/duplicate_z.json"
+  ],
+  "exit": 2,
+  "name": "precedence/duplicate_z",
+  "stderr": "DENY bad_probability: probability, z, m or threshold out of range\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@precedence/z_out_of_range.json"
+  ],
+  "exit": 2,
+  "name": "precedence/z_out_of_range",
+  "stderr": "DENY bad_probability: probability, z, m or threshold out of range\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@precedence/z_repeated.json"
+  ],
+  "exit": 2,
+  "name": "precedence/z_repeated",
+  "stderr": "DENY bad_probability: probability, z, m or threshold out of range\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@precedence/p_zero.json"
+  ],
+  "exit": 2,
+  "name": "precedence/p_zero",
+  "stderr": "DENY bad_probability: probability, z, m or threshold out of range\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@caps/snr_bits_262144.json"
+  ],
+  "exit": 0,
+  "name": "caps/snr_bits_262144",
+  "stderr": "",
+  "stdout": "HEALTHY\nbound=huge:261478b/258403b\nhard_snr=1/5809605995369958062859502533304574370686975176362895236661486152287203730997110225737336044533118407251326157754980517443990529594540047121662885672187032401032111639706440498844049850989051627200244765807041812394729680540024104827976584369381522292361208779044769892743225751738076979568811309579125511333093243519553784816306381580161860200247492568448150242515304449577187604136428738580990172551573934146255830366405915000869643732053218566832545291107903722831634138599586406690325959725187447169059540805012310209639011750748760017095360734234945757416272994856013308616958529958304677637019181594088528345061285863898271763457294883546638879554311615446446330199254382340016292057090751175533888161918987295591531536698701292267685465517437915790823154844634780260102891718032495396075041899485513811126977307478969074857043710716150121315922024556759241239013152919710956468406379442914941614357107914462567329693695\nm=512\nm_squared=262144\nmu=167772600000000000000000003724551719500000000000000032745621177500000000000000142490956914068220000000000306808283389969525600000000261435016427923696367/10737445760000000000000000237834423584000000000000002086206254069376000000000009056834515050264320000000019454592287075953836800000016537294142819340441408\np1=1/64\nratio=83725685223904451757785670174138167320420550591707982578283825063254594073579437717797278293227790758308662985068315338271474024154202244074224056745435578004250913909007821658167976578760634916615023973715751812628138208806009252127557198420428400117915793913728826026893142660911941713149943843501073978005951816560571208119241041582174714588749831278436363311056406743761115513958339085219393140359044459570234804696165534915013117825872664915387312460730149705657326031805575137150317905588447142879104266498111093068607132734533746092117324254318981078085930858102277703114873885901551462945142488428621507431066027759002148443125430257674304838687491768206172591571961861769457042578701140261226868826088084474590734474206121990182284912578621139613959573241665697214150494608557863843687834237578664846899042901120756803918738893837900910505481167558551252684360290736347176043775001105913797155130165655800941982327157808612940273921655960249800377159020615838367676838554454590572843017029149883671316389992021227951799873072248609593229455685983443736631379943194779892536412003506270045461640300763261752293486863557694441930070234478308664525105343800576978441252688121956202308923733077686695195467563541592077601717760/1773301439828964800000000078554439020059837240000001558988886018985310219910018252635848109363553724455339609087190183588569690439620891919543403479009130196357211847296702829685633512021321324521159887288648087105139056946693319751021574467747336454408388988219356308346172344647299675001429498443243500191\nratio_minus_m_squared=83725685223904451757785670174138167320420550591707982578283825063254594073579437717797278293227790758308662985068315338271474024154202244074224056745435578004250913909007821658167976578760634916615023973715751812628138208806009252127557198420428400117915793913728826026893142660911941713149943843501073978005951816560571208119241041582174714588749831278436363311056406743761115513958339085219393140359044459570234804696165534915013117825872664915387312460730149705657326031805575137150317905588447142879104266498111093068607132734533746092117324254318981078085930858102277703114873885901551462945142488428621507431066027759002148443125430257674304838687491768206172591571961861769457042578701140261226868826088084474590734474206121990182284912578621139613959573241665697214150494608557863843687834237578664846899042901120756803918738893837900910505481167558551252684360290736347176043775001105913797155130165655800941981862297475970416125390455939657225514684454642395807268158971918029687680728937325064699549608992593684331253388519865122951216525082004352379845418341825353698671469505759403460350928925446004457018549370162330295840497290244335051713305726527419210936819965194181262213824729962464969191892829101686453487648256/1773301439828964800000000078554439020059837240000001558988886018985310219910018252635848109363553724455339609087190183588569690439620891919543403479009130196357211847296702829685633512021321324521159887288648087105139056946693319751021574467747336454408388988219356308346172344647299675001429498443243500191\nreasons=none\nsoft_snr=14411594399109120000000000639874791234545356800000012728279817399746396288000149369690092251588155414529145166658706978249753710444393000804578981999901604336201925082239554021851309676870612889478818393338673987478240296970155878429889141308531740958465913854175601061445020195191293998214992074961407328768/1773301439828964800000000078554439020059837240000001558988886018985310219910018252635848109363553724455339609087190183588569690439620891919543403479009130196357211847296702829685633512021321324521159887288648087105139056946693319751021574467747336454408388988219356308346172344647299675001429498443243500191\nvar_z=1773301439828964800000000078554439020059837240000001558988886018985310219910018252635848109363553724455339609087190183588569690439620891919543403479009130196357211847296702829685633512021321324521159887288648087105139056946693319751021574467747336454408388988219356308346172344647299675001429498443243500191/115292741448941977600000005107468446188129607680000101366266036018943559147521186837862553148024232453743478095826214274187473712306469929697806751190248197136236311272534151018270473575155738735909455054673519654138762580804747752176656406489017119358975852561096865214783954555663928671744022798656281022464\n"
+ },
+ {
+  "argv": [
+   "snr",
+   "@caps/snr_bits_262145.json"
+  ],
+  "exit": 2,
+  "name": "caps/snr_bits_262145",
+  "stderr": "DENY over_cap: a deterministic size cap is exceeded\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "snr",
+   "@caps/huge_13000_bits.json"
+  ],
+  "exit": 0,
+  "name": "caps/huge_13000_bits",
+  "stderr": "",
+  "stdout": "HEALTHY\nbound=2996447726911201281705831054370786789295824443513485413803553223652654265982417321675498172227171491569271629547532613393097667495211147749777250080257880945097496889218606963939246603049630731951203582524162693929438000980573494974005698109750672463866570594597797307861307890745465988689739265883959610671443568170860949597258302731937526010586219572705835894132906672311671713521897636908321300666845990043955118890179736997479115669960983807661545242005117494919503613292820929560566104891377125095551911968104784289568427807862830770531446555450904141221136080377459871112695039744149730933578872528365060563874429793295289761269316110617894210580129750113153501586668257783499298215859472746583836418857510200526029773052318312817868277097680546607244484052352831954366136272636827256491795079121770671791413566756970244115064814941218522576770565557130257567773611663457639002828869049473508835263115882344727021392661362268295030721601930778206758450597095521746671029824767241435691622027371849341414255761977475973666082432296514018190534307075435550990910679079397357825698900110610177391532569515892525093783557452454686359694791990982685852314889484460146514401734358764183081032386115152244143256402365741824048899792578139780175169773175068655079013158030188054946535345917996974933508999552297938984246647224248712408651816423488088446782353321916522207654231096925189198232520189889020503869609745179237705871684713053228538743690196298742417745488082546912064094925889415025792920407550180513032419669445420212736242473026115083119941667714205651166953443901963448235524631719489326647577976721852462231488229559243433082694928011077640145400279554204887663317607664957300153171796414496945421342305099653286035599831525862285397975559781474975673719450772766743868619856597224683568856461706329448329707435958256317162132802268331015321734659893449234542600240121237889614244689720425390018364988848562379854364699048426551107291212190206668862077959620976014466767569211240244392118029706059957467308399577070112748478565463046209147888842121988540173995353024010382146742381426713191262502563467905676076832445145981393238490607837391405769798552819686444082054984233009505471089999074077874385162506260590199824875961730077394830172813230199947646206832057080557021962856518994689655290403117269248413932971857334307358325938081326106780368619695249448437461716531365520361873605285935402014790889103557548863315533264504625434275963420371444909293257831599741533599725779115929478286841985906634892465250767119160635330722078472990495539894555555691128577173112547288023904128022907350530281731828386237166609108220365211970351054106539374576948027801500070941815826911045257126325747603859680590844451087989769798601120959358959424651543592193454578442260000155588247278564364860254497528301471966737010643661124477704346648082116434549304685832337217014388409222115235042584247254476329656624627877992900911229338725995292023860321717771027912501695688000569873914783905126018785350377593437349541333282871660434448497117861295935946949346497860664123813060147367006014659326697445845066579088664352631564214657030260850460957298102067899028113441218913075553456666216185446004369814024355666982002596851227742834027642987866094170430037407149626788782557571017033972130357061801392116475110501879859489351732897236001064453621808885920119611284202779469678265997820473667449331525856290005917007605524035361627700231841480266637730187352988302950051618296998693181937908153961327358748143705137294807282287648691003842415621628623866744475329197580761183576397570971086921763334942116569988128145019650807634411559755979243587826734401599506550110571300164307225432947325078066818264476036186520564142678169532731273642522781789686573303663171297211385541134541467444488253087494910033200997463135837056730269703076768987552904159190304117092444198179197869955597273230608965862170625000\nhard_snr=1/24543903331129649698452462166351114591122098016818959024464904454938891092661980281844005528712761687443903917623839636302862994453274511218425455407392302821293597019589609641626368925579525325412308544455416625976026666031877497332080673216967758151531079740350557748691972933096111913357654326855513171009794266887522038151142757677300275552711724520033501808842638552904903005457863543916059773762135504450036378829462225746351436452650418368555717077263917400885654096481496234030596965165270031657665710930746288115854992174204446841423078735698355820742325634371773804284085070544330446076944544879838211078695454436881718434556968262071171478861842783176840331496399699504642751686104941267268204106861866052508709871071539300291159057707101357259939568872822046538213022209168252057924293493086423572643468525306343269546495899183520918426327702478453939737633653135381521072171266384237510869640182192285659032227289218339604596640641415004291558468840809418626982405294668474599750076026202817955524168946357505700298881202940746322998666509254892598166549372339343757950299690806007963014043276904675673043181119093056335972260041198139179816311259767213060099464606132637423616736274669212031777413191777791280784538201007542939414815612076987353752196777425270358067071018414313221680372215332872418219964287413821203339267028324790932467594256059818233402895806914914224722722572875380966947195973422763136048794969484618994960849566397882999143753292884141756717001537960198476269811058243528582248549512427436962522562096556908645835442200247058488708515659000982604497182258414337074570311207328693518138120088319762960380354155338736950430973689828492234850234524383665245554630184431144479946214821071260065917598220028337979694817810170061525743436021279732399027865245387867383112503277836544511268633607934077493875029783379899346500328599187242680138438566833059553830278253500004369640427623658574453387101249905661880119822319049982824649280567255414534497293159409268841815838781322337111614723100935781293522787929707811499130357505821208132565195936619669040163966846266207749631158497365615392745334558190733592016476568796073004660419946146051663476112375852580859313698182415771869088866088780494326765559002531063941053945513168567771170080161379546842566897757747085502966483691933552413758524972483425311572047758824142140637999363923788232151248920108414977284106700897096877903152172647239882739417532969557386932154416376262505252021074898633482901715353856738578356647522706561246404182869033473044763993944544772265148967276304556666034175624964874836203798712635634108193537665406311668631695205433011451249145484186664017159781295722087081084413438228371701121734198623214643719606898861724204420341781778109236647320793563656586452020551661274423333458720712570344589254317356879542854182228270596876303394440615715393354681652674144564855459938345890233807569261415616217412326948639851363879513504627436967439895190262489631301389380412667837235994966887219870804942867845330093060920001770618567639892401875011341462097163976699838152775667083146266074544978778916940349315249712405142482255734866626125701228754038160939277197024117001858363552976774988221793146673497268249583270808406441553520423713611177349992436401962593026917929064200525265719754693215202826047630120897929077280044161260084718939616236584571699736028904966636134676788147499810077474528288871438466209296847373647092492599013564864029647964608327189463872805470716295853253405689097232395506045088779581766449218130428012473226356760058092503997421457384014854674272503824172976163476510876824772757635855959765333465085961225984227888781483501558151955689519645840483521271539714445308404323212403789940892676886642601862405904105639322721930305036095458458967433029159837803281039670808081949370220545641331677639137901814777045837967927781023104210427285809752806297265031918039377039589375\nm=1000\nm_squared=1000000\nmu=1/8192\np1=1/8192\nratio=2996447726911201281705831054370786789295824443513485413803553223652654265982417321675498172227171491569271629547532613393097667495211147749777250080257880945097496889218606963939246603049630731951203582524162693929438000980573494974005698109750672463866570594597797307861307890745465988689739265883959610671443568170860949597258302731937526010586219572705835894132906672311671713521897636908321300666845990043955118890179736997479115669960983807661545242005117494919503613292820929560566104891377125095551911968104784289568427807862830770531446555450904141221136080377459871112695039744149730933578872528365060563874429793295289761269316110617894210580129750113153501586668257783499298215859472746583836418857510200526029773052318312817868277097680546607244484052352831954366136272636827256491795079121770671791413566756970244115064814941218522576770565557130257567773611663457639002828869049473508835263115882344727021392661362268295030721601930778206758450597095521746671029824767241435691622027371849341414255761977475973666082432296514018190534307075435550990910679079397357825698900110610177391532569515892525093783557452454686359694791990982685852314889484460146514401734358764183081032386115152244143256402365741824048899792578139780175169773175068655079013158030188054946535345917996974933508999552297938984246647224248712408651816423488088446782353321916522207654231096925189198232520189889020503869609745179237705871684713053228538743690196298742417745488082546912064094925889415025792920407550180513032419669445420212736242473026115083119941667714205651166953443901963448235524631719489326647577976721852462231488229559243433082694928011077640145400279554204887663317607664957300153171796414496945421342305099653286035599831525862285397975559781474975673719450772766743868619856597224683568856461706329448329707435958256317162132802268331015321734659893449234542600240121237889614244689720425390018364988848562379854364699048426551107291212190206668862077959620976014466767569211240244392118029706059957467308399577070112748478565463046209147888842121988540173995353024010382146742381426713191262502563467905676076832445145981393238490607837391405769798552819686444082054984233009505471089999074077874385162506260590199824875961730077394830172813230199947646206832057080557021962856518994689655290403117269248413932971857334307358325938081326106780368619695249448437461716531365520361873605285935402014790889103557548863315533264504625434275963420371444909293257831599741533599725779115929478286841985906634892465250767119160635330722078472990495539894555555691128577173112547288023904128022907350530281731828386237166609108220365211970351054106539374576948027801500070941815826911045257126325747603859680590844451087989769798601120959358959424651543592193454578442260000155588247278564364860254497528301471966737010643661124477704346648082116434549304685832337217014388409222115235042584247254476329656624627877992900911229338725995292023860321717771027912501695688000569873914783905126018785350377593437349541333282871660434448497117861295935946949346497860664123813060147367006014659326697445845066579088664352631564214657030260850460957298102067899028113441218913075553456666216185446004369814024355666982002596851227742834027642987866094170430037407149626788782557571017033972130357061801392116475110501879859489351732897236001064453621808885920119611284202779469678265997820473667449331525856290005917007605524035361627700231841480266637730187352988302950051618296998693181937908153961327358748143705137294807282287648691003842415621628623866744475329197580761183576397570971086921763334942116569988128145019650807634411559755979243587826734401599506550110571300164307225432947325078066818264476036186520564142678169532731273642522781789686573303663171297211385541134541467444488253087494910033200997463135837056730269703076768987552904159190304117092444198179197869955597273230608965862170625000\nratio_minus_m_squared=2996447726911201281705831054370786789295824443513485413803553223652654265982417321675498172227171491569271629547532613393097667495211147749777250080257880945097496889218606963939246603049630731951203582524162693929438000980573494974005698109750672463866570594597797307861307890745465988689739265883959610671443568170860949597258302731937526010586219572705835894132906672311671713521897636908321300666845990043955118890179736997479115669960983807661545242005117494919503613292820929560566104891377125095551911968104784289568427807862830770531446555450904141221136080377459871112695039744149730933578872528365060563874429793295289761269316110617894210580129750113153501586668257783499298215859472746583836418857510200526029773052318312817868277097680546607244484052352831954366136272636827256491795079121770671791413566756970244115064814941218522576770565557130257567773611663457639002828869049473508835263115882344727021392661362268295030721601930778206758450597095521746671029824767241435691622027371849341414255761977475973666082432296514018190534307075435550990910679079397357825698900110610177391532569515892525093783557452454686359694791990982685852314889484460146514401734358764183081032386115152244143256402365741824048899792578139780175169773175068655079013158030188054946535345917996974933508999552297938984246647224248712408651816423488088446782353321916522207654231096925189198232520189889020503869609745179237705871684713053228538743690196298742417745488082546912064094925889415025792920407550180513032419669445420212736242473026115083119941667714205651166953443901963448235524631719489326647577976721852462231488229559243433082694928011077640145400279554204887663317607664957300153171796414496945421342305099653286035599831525862285397975559781474975673719450772766743868619856597224683568856461706329448329707435958256317162132802268331015321734659893449234542600240121237889614244689720425390018364988848562379854364699048426551107291212190206668862077959620976014466767569211240244392118029706059957467308399577070112748478565463046209147888842121988540173995353024010382146742381426713191262502563467905676076832445145981393238490607837391405769798552819686444082054984233009505471089999074077874385162506260590199824875961730077394830172813230199947646206832057080557021962856518994689655290403117269248413932971857334307358325938081326106780368619695249448437461716531365520361873605285935402014790889103557548863315533264504625434275963420371444909293257831599741533599725779115929478286841985906634892465250767119160635330722078472990495539894555555691128577173112547288023904128022907350530281731828386237166609108220365211970351054106539374576948027801500070941815826911045257126325747603859680590844451087989769798601120959358959424651543592193454578442260000155588247278564364860254497528301471966737010643661124477704346648082116434549304685832337217014388409222115235042584247254476329656624627877992900911229338725995292023860321717771027912501695688000569873914783905126018785350377593437349541333282871660434448497117861295935946949346497860664123813060147367006014659326697445845066579088664352631564214657030260850460957298102067899028113441218913075553456666216185446004369814024355666982002596851227742834027642987866094170430037407149626788782557571017033972130357061801392116475110501879859489351732897236001064453621808885920119611284202779469678265997820473667449331525856290005917007605524035361627700231841480266637730187352988302950051618296998693181937908153961327358748143705137294807282287648691003842415621628623866744475329197580761183576397570971086921763334942116569988128145019650807634411559755979243587826734401599506550110571300164307225432947325078066818264476036186520564142678169532731273642522781789686573303663171297211385541134541467444488253087494910033200997463135837056730269703076768987552904159190304117092444198179197869955597273230608965862169625000\nreasons=none\nsoft_snr=1000/8191\nvar_z=8191/67108864\n"
+ },
+ {
+  "argv": [
+   "snr",
+   "@caps/huge_13001_bits.json"
+  ],
+  "exit": 0,
+  "name": "caps/huge_13001_bits",
+  "stderr": "",
+  "stdout": "HEALTHY\nbound=3385048657851433446844575526239328536066049506493561527766939625436988900495802026171862457145124392750864223736435786218465069769627868210880458600096421111101505637139063386006560001794139504687960516664915655093498397711559329315564255987617177512212395902957118611349487742031058377720451797869618572427227022947280397960243309458721825255229616757799949781832284052441855912535631624073625505704590478200369811804280819147281803770651292572750863519155835541895709516498755189725235416740599753983954329540567763450976718295779124388744180197217641269138036538671571485102596006683071187944917089663064524432893948285788014474711875581154111940266396900172609399057126227979520665717336855012441593414653349600897883791617347077459663593046265199499584641937920816056436091401339173110567624447998035792572360582985342996223460671187915829829683386030000681586152130997660867364284221663548122267744297136626251912732424686351328193087588482051428345765617939683283648819993253060675546961776550388905155330386921337959590616028028049262544858841200429536595513503947303727821191525030615674125437648549856269423413985510698633648765539159158249824778726964730166182667022266859248553671277952883529329267066077060929553893656022693960249529845737660254343098819948276041578720844526663415565960772284713769944067214918756093543250069911866900945267355302870166215162804440653266757028160792762840107720181741596457979249110520404598233432376699084737250603776938607940134681726036845283250246193960738024658415664453046232945348588154185752754654910977932216606019326568964133621767524684814482728717093345200802016795303247463100225614118988286786847487086121291681210556481697801338307042872295253578105094375049810595926250847218572064428354001213486228627344760293200693322599388845964925388592127108201516429677854287732572178382475519267568287051108556234168425784267200837250985761660933444175791956590529520383118905001163378360872470001877666184703563174245655681869458214607012715875371916966291570931483161674337439040541542749421316602203562817327350268896927909831615677754459743892258371713336523366257627063314687618083402851405777330504673716869211697723469201469679703960139030994899492446981432170244662078700191919552200941952942885090125955318734700863736504172998604146724395940528247109105619813158879374076990351111813673566146313390294501172239339955171072425064998981906788781674722696507749648000401278890499920193125219962759224758574420389804014642472896825467600588086523227301139475882631097143168303998119237075486509290648396921178112266242360213475895340687433652651818949417764588052412342372226878685524061469132121641352852916785132457512584768509896951826658623782928557986323209634901283371260599005037051155734544512292549323680251152714305917524210046394873581684110074651718292042671268119819663797017840824700269866068545513225470412241630494076147653590394878761898225641257434811449643376716142819767828464665932248117567058190900155748160681686895188397593441340765567501105830298429921871440866624933954882856321695495473680615458452116965230805635567701335646254873270575067297679172562827003202019429511904959105959810915769119370001545805352294810369438979772938334204148087057952480950605731075092323578967836204534203283423004974145859230528472956173516081143069405563780721694536549569470470993949905408887663877080448122433033375132051001580000911698246131892626097688498156466619238859087201142351431562436404568267087237927618096085804577963094719541735204166626987365554409238529649621868655111622045373402941397699622878329914874605218124703270434558268714894528792613632224687777501286251309396669379321877886017746557841804258928810160684871534070523700183476616297520903273029156336507453916520894106656754265610846681921968873572363765977425968473194158244122735947368965263744375929386106419934065868508330704622110872693658241632802074625000000\nhard_snr=huge:1b/13001b\nm=1000\nm_squared=1000000\nmu=1/8193\np1=1/8193\nratio=3385048657851433446844575526239328536066049506493561527766939625436988900495802026171862457145124392750864223736435786218465069769627868210880458600096421111101505637139063386006560001794139504687960516664915655093498397711559329315564255987617177512212395902957118611349487742031058377720451797869618572427227022947280397960243309458721825255229616757799949781832284052441855912535631624073625505704590478200369811804280819147281803770651292572750863519155835541895709516498755189725235416740599753983954329540567763450976718295779124388744180197217641269138036538671571485102596006683071187944917089663064524432893948285788014474711875581154111940266396900172609399057126227979520665717336855012441593414653349600897883791617347077459663593046265199499584641937920816056436091401339173110567624447998035792572360582985342996223460671187915829829683386030000681586152130997660867364284221663548122267744297136626251912732424686351328193087588482051428345765617939683283648819993253060675546961776550388905155330386921337959590616028028049262544858841200429536595513503947303727821191525030615674125437648549856269423413985510698633648765539159158249824778726964730166182667022266859248553671277952883529329267066077060929553893656022693960249529845737660254343098819948276041578720844526663415565960772284713769944067214918756093543250069911866900945267355302870166215162804440653266757028160792762840107720181741596457979249110520404598233432376699084737250603776938607940134681726036845283250246193960738024658415664453046232945348588154185752754654910977932216606019326568964133621767524684814482728717093345200802016795303247463100225614118988286786847487086121291681210556481697801338307042872295253578105094375049810595926250847218572064428354001213486228627344760293200693322599388845964925388592127108201516429677854287732572178382475519267568287051108556234168425784267200837250985761660933444175791956590529520383118905001163378360872470001877666184703563174245655681869458214607012715875371916966291570931483161674337439040541542749421316602203562817327350268896927909831615677754459743892258371713336523366257627063314687618083402851405777330504673716869211697723469201469679703960139030994899492446981432170244662078700191919552200941952942885090125955318734700863736504172998604146724395940528247109105619813158879374076990351111813673566146313390294501172239339955171072425064998981906788781674722696507749648000401278890499920193125219962759224758574420389804014642472896825467600588086523227301139475882631097143168303998119237075486509290648396921178112266242360213475895340687433652651818949417764588052412342372226878685524061469132121641352852916785132457512584768509896951826658623782928557986323209634901283371260599005037051155734544512292549323680251152714305917524210046394873581684110074651718292042671268119819663797017840824700269866068545513225470412241630494076147653590394878761898225641257434811449643376716142819767828464665932248117567058190900155748160681686895188397593441340765567501105830298429921871440866624933954882856321695495473680615458452116965230805635567701335646254873270575067297679172562827003202019429511904959105959810915769119370001545805352294810369438979772938334204148087057952480950605731075092323578967836204534203283423004974145859230528472956173516081143069405563780721694536549569470470993949905408887663877080448122433033375132051001580000911698246131892626097688498156466619238859087201142351431562436404568267087237927618096085804577963094719541735204166626987365554409238529649621868655111622045373402941397699622878329914874605218124703270434558268714894528792613632224687777501286251309396669379321877886017746557841804258928810160684871534070523700183476616297520903273029156336507453916520894106656754265610846681921968873572363765977425968473194158244122735947368965263744375929386106419934065868508330704622110872693658241632802074625000000\nratio_minus_m_squared=3385048657851433446844575526239328536066049506493561527766939625436988900495802026171862457145124392750864223736435786218465069769627868210880458600096421111101505637139063386006560001794139504687960516664915655093498397711559329315564255987617177512212395902957118611349487742031058377720451797869618572427227022947280397960243309458721825255229616757799949781832284052441855912535631624073625505704590478200369811804280819147281803770651292572750863519155835541895709516498755189725235416740599753983954329540567763450976718295779124388744180197217641269138036538671571485102596006683071187944917089663064524432893948285788014474711875581154111940266396900172609399057126227979520665717336855012441593414653349600897883791617347077459663593046265199499584641937920816056436091401339173110567624447998035792572360582985342996223460671187915829829683386030000681586152130997660867364284221663548122267744297136626251912732424686351328193087588482051428345765617939683283648819993253060675546961776550388905155330386921337959590616028028049262544858841200429536595513503947303727821191525030615674125437648549856269423413985510698633648765539159158249824778726964730166182667022266859248553671277952883529329267066077060929553893656022693960249529845737660254343098819948276041578720844526663415565960772284713769944067214918756093543250069911866900945267355302870166215162804440653266757028160792762840107720181741596457979249110520404598233432376699084737250603776938607940134681726036845283250246193960738024658415664453046232945348588154185752754654910977932216606019326568964133621767524684814482728717093345200802016795303247463100225614118988286786847487086121291681210556481697801338307042872295253578105094375049810595926250847218572064428354001213486228627344760293200693322599388845964925388592127108201516429677854287732572178382475519267568287051108556234168425784267200837250985761660933444175791956590529520383118905001163378360872470001877666184703563174245655681869458214607012715875371916966291570931483161674337439040541542749421316602203562817327350268896927909831615677754459743892258371713336523366257627063314687618083402851405777330504673716869211697723469201469679703960139030994899492446981432170244662078700191919552200941952942885090125955318734700863736504172998604146724395940528247109105619813158879374076990351111813673566146313390294501172239339955171072425064998981906788781674722696507749648000401278890499920193125219962759224758574420389804014642472896825467600588086523227301139475882631097143168303998119237075486509290648396921178112266242360213475895340687433652651818949417764588052412342372226878685524061469132121641352852916785132457512584768509896951826658623782928557986323209634901283371260599005037051155734544512292549323680251152714305917524210046394873581684110074651718292042671268119819663797017840824700269866068545513225470412241630494076147653590394878761898225641257434811449643376716142819767828464665932248117567058190900155748160681686895188397593441340765567501105830298429921871440866624933954882856321695495473680615458452116965230805635567701335646254873270575067297679172562827003202019429511904959105959810915769119370001545805352294810369438979772938334204148087057952480950605731075092323578967836204534203283423004974145859230528472956173516081143069405563780721694536549569470470993949905408887663877080448122433033375132051001580000911698246131892626097688498156466619238859087201142351431562436404568267087237927618096085804577963094719541735204166626987365554409238529649621868655111622045373402941397699622878329914874605218124703270434558268714894528792613632224687777501286251309396669379321877886017746557841804258928810160684871534070523700183476616297520903273029156336507453916520894106656754265610846681921968873572363765977425968473194158244122735947368965263744375929386106419934065868508330704622110872693658241632802074624000000\nreasons=none\nsoft_snr=125/1024\nvar_z=8192/67125249\n"
+ },
+ {
+  "argv": [
+   "snr",
+   "@latency/snr_m1000_63_primes.json"
+  ],
+  "exit": 2,
+  "name": "latency/snr_m1000_63_primes",
+  "stderr": "DENY over_cap: a deterministic size cap is exceeded\n",
+  "stdout": ""
+ },
+ {
+  "argv": [
+   "select",
+   "@latency/escape_chain_65402_bytes.json"
+  ],
+  "exit": 2,
+  "name": "latency/escape_chain_65402_bytes",
+  "stderr": "DENY bad_json: input is not valid JSON\n",
+  "stdout": ""
+ }
+]

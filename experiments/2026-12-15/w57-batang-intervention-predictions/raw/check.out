@@ -1,0 +1,238 @@
+== pinned scenarios (python3 -B proto.py fixtures/<name>.json; stdout saved to pinned/<name>.out)
+-- s1_healthy exit=0 stderr_lines=0
+   HEALTHY all_decided
+   chain_head=8aa7e0a6d9d778cedd98c1b6445276a681babcf893e3e0e9ad8148592a3f12da
+   predictions=4 now=100
+   prediction p1 C1 HELD within_band
+   prediction p2 C2 HELD within_band
+   prediction p3 C3 HELD sign_held
+   prediction p4 C1 FAILED outside_band
+   caretaker C1 predictions=2 held=1 failed=1 undecidable=0 failed_rate=1/2
+     bucket C1 zero: n=0 held=0 failed=0 held_rate=n/a
+     bucket C1 small: n=1 held=1 failed=0 held_rate=1
+     bucket C1 large: n=1 held=0 failed=1 held_rate=0
+   caretaker C2 predictions=1 held=1 failed=0 undecidable=0 failed_rate=0
+     bucket C2 zero: n=1 held=1 failed=0 held_rate=1
+     bucket C2 small: n=0 held=0 failed=0 held_rate=n/a
+     bucket C2 large: n=0 held=0 failed=0 held_rate=n/a
+   caretaker C3 predictions=1 held=1 failed=0 undecidable=0 failed_rate=0
+     bucket C3 zero: n=0 held=0 failed=0 held_rate=n/a
+     bucket C3 small: n=0 held=0 failed=0 held_rate=n/a
+     bucket C3 large: n=1 held=1 failed=0 held_rate=1
+-- s2_escalate_method_review exit=1 stderr_lines=0
+   ESCALATE method_review
+   chain_head=333b0531606b3426e3d9cae1e24a483f9f1303f7829fd2c326e3e36438bcee51
+   predictions=6 now=100
+   prediction p1 C1 HELD within_band
+   prediction p2 C2 HELD within_band
+   prediction p3 C3 HELD sign_held
+   prediction p4 C1 FAILED outside_band
+   prediction p5 C2 FAILED outside_band
+   prediction p6 C2 FAILED wrong_sign
+   caretaker C1 predictions=2 held=1 failed=1 undecidable=0 failed_rate=1/2
+     bucket C1 zero: n=0 held=0 failed=0 held_rate=n/a
+     bucket C1 small: n=1 held=1 failed=0 held_rate=1
+     bucket C1 large: n=1 held=0 failed=1 held_rate=0
+   caretaker C2 predictions=3 held=1 failed=2 undecidable=0 failed_rate=2/3
+     bucket C2 zero: n=1 held=1 failed=0 held_rate=1
+     bucket C2 small: n=0 held=0 failed=0 held_rate=n/a
+     bucket C2 large: n=2 held=0 failed=2 held_rate=0
+   caretaker C3 predictions=1 held=1 failed=0 undecidable=0 failed_rate=0
+     bucket C3 zero: n=0 held=0 failed=0 held_rate=n/a
+     bucket C3 small: n=0 held=0 failed=0 held_rate=n/a
+     bucket C3 large: n=1 held=1 failed=0 held_rate=1
+   method_review_for=C2 (review of the prediction method, not of the person)
+-- s3_hold_unmeasured exit=1 stderr_lines=0
+   HOLD unmeasured
+   chain_head=8aa7e0a6d9d778cedd98c1b6445276a681babcf893e3e0e9ad8148592a3f12da
+   predictions=4 now=100
+   prediction p1 C1 HELD within_band
+   prediction p2 C2 HELD within_band
+   prediction p3 C3 UNDECIDABLE unmeasured
+   prediction p4 C1 FAILED outside_band
+   caretaker C1 predictions=2 held=1 failed=1 undecidable=0 failed_rate=1/2
+     bucket C1 zero: n=0 held=0 failed=0 held_rate=n/a
+     bucket C1 small: n=1 held=1 failed=0 held_rate=1
+     bucket C1 large: n=1 held=0 failed=1 held_rate=0
+   caretaker C2 predictions=1 held=1 failed=0 undecidable=0 failed_rate=0
+     bucket C2 zero: n=1 held=1 failed=0 held_rate=1
+     bucket C2 small: n=0 held=0 failed=0 held_rate=n/a
+     bucket C2 large: n=0 held=0 failed=0 held_rate=n/a
+   caretaker C3 predictions=1 held=0 failed=0 undecidable=1 failed_rate=n/a
+     bucket C3 zero: n=0 held=0 failed=0 held_rate=n/a
+     bucket C3 small: n=0 held=0 failed=0 held_rate=n/a
+     bucket C3 large: n=1 held=0 failed=0 held_rate=n/a
+-- s4_hold_window_open exit=1 stderr_lines=0
+   HOLD undecidable
+   chain_head=687d88f37dab6766fcde2f437ec72e8ae24a3e15814475d85d59a85eee3f2fdf
+   predictions=5 now=100
+   prediction p1 C1 HELD within_band
+   prediction p2 C2 HELD within_band
+   prediction p3 C3 HELD sign_held
+   prediction p4 C1 FAILED outside_band
+   prediction p7 C3 UNDECIDABLE window_open
+   caretaker C1 predictions=2 held=1 failed=1 undecidable=0 failed_rate=1/2
+     bucket C1 zero: n=0 held=0 failed=0 held_rate=n/a
+     bucket C1 small: n=1 held=1 failed=0 held_rate=1
+     bucket C1 large: n=1 held=0 failed=1 held_rate=0
+   caretaker C2 predictions=1 held=1 failed=0 undecidable=0 failed_rate=0
+     bucket C2 zero: n=1 held=1 failed=0 held_rate=1
+     bucket C2 small: n=0 held=0 failed=0 held_rate=n/a
+     bucket C2 large: n=0 held=0 failed=0 held_rate=n/a
+   caretaker C3 predictions=2 held=1 failed=0 undecidable=1 failed_rate=0
+     bucket C3 zero: n=0 held=0 failed=0 held_rate=n/a
+     bucket C3 small: n=0 held=0 failed=0 held_rate=n/a
+     bucket C3 large: n=2 held=1 failed=0 held_rate=1
+-- s5_expired_on_expiry_escalate exit=1 stderr_lines=0
+   ESCALATE expired
+   chain_head=99b66e937d274010ea2ebd7b9feb057d159ef90063a86076b662cba70d5506b6
+   predictions=5 now=100
+   prediction p1 C1 HELD within_band
+   prediction p2 C2 HELD within_band
+   prediction p3 C3 HELD sign_held
+   prediction p4 C1 FAILED outside_band
+   prediction p8 C3 UNDECIDABLE expired
+   caretaker C1 predictions=2 held=1 failed=1 undecidable=0 failed_rate=1/2
+     bucket C1 zero: n=0 held=0 failed=0 held_rate=n/a
+     bucket C1 small: n=1 held=1 failed=0 held_rate=1
+     bucket C1 large: n=1 held=0 failed=1 held_rate=0
+   caretaker C2 predictions=1 held=1 failed=0 undecidable=0 failed_rate=0
+     bucket C2 zero: n=1 held=1 failed=0 held_rate=1
+     bucket C2 small: n=0 held=0 failed=0 held_rate=n/a
+     bucket C2 large: n=0 held=0 failed=0 held_rate=n/a
+   caretaker C3 predictions=2 held=1 failed=0 undecidable=1 failed_rate=0
+     bucket C3 zero: n=0 held=0 failed=0 held_rate=n/a
+     bucket C3 small: n=0 held=0 failed=0 held_rate=n/a
+     bucket C3 large: n=2 held=1 failed=0 held_rate=1
+-- s6_goodhart_tiny exit=0 stderr_lines=0
+   HEALTHY all_decided
+   chain_head=4a64209b25de6fd3f08ee686be7408705f5a260b39b2794eb22da9986b4d8cda
+   predictions=2 now=100
+   prediction t0 C1 HELD within_band
+   prediction t1 C2 HELD within_band
+   caretaker C1 predictions=1 held=1 failed=0 undecidable=0 failed_rate=0
+     bucket C1 zero: n=1 held=1 failed=0 held_rate=1
+     bucket C1 small: n=0 held=0 failed=0 held_rate=n/a
+     bucket C1 large: n=0 held=0 failed=0 held_rate=n/a
+   caretaker C2 predictions=1 held=1 failed=0 undecidable=0 failed_rate=0
+     bucket C2 zero: n=0 held=0 failed=0 held_rate=n/a
+     bucket C2 small: n=1 held=1 failed=0 held_rate=1
+     bucket C2 large: n=0 held=0 failed=0 held_rate=n/a
+-- s7_boundary_gap_equals_tol exit=0 stderr_lines=0
+   HEALTHY all_decided
+   chain_head=79388860d14ae930ec6088677201ca09396bbd771910b0d3e9fa11c149aa0598
+   predictions=1 now=100
+   prediction b1 C3 HELD within_band
+   caretaker C3 predictions=1 held=1 failed=0 undecidable=0 failed_rate=0
+     bucket C3 zero: n=0 held=0 failed=0 held_rate=n/a
+     bucket C3 small: n=1 held=1 failed=0 held_rate=1
+     bucket C3 large: n=0 held=0 failed=0 held_rate=n/a
+== DENY map: expected -> got | exit | stdout bytes | stderr lines | fixture
+   bad_argv                       -> bad_argv                       | 2 | 0 | 1 | (no args)
+   io_error                       -> io_error                       | 2 | 0 | 1 | missing.json
+   input_too_large                -> input_too_large                | 2 | 0 | 1 | deny_big.json
+   bom_rejected                   -> bom_rejected                   | 2 | 0 | 1 | deny_bom.json
+   bad_utf8                       -> bad_utf8                       | 2 | 0 | 1 | deny_utf8.json
+   too_deep                       -> too_deep                       | 2 | 0 | 1 | deny_deep4.json
+   bad_json                       -> bad_json                       | 2 | 0 | 1 | deny_brackets_in_string.json
+   non_finite                     -> non_finite                     | 2 | 0 | 1 | deny_dup_then_nan.json
+   bad_number                     -> bad_number                     | 2 | 0 | 1 | deny_dup_then_negative.json
+   duplicate_key                  -> duplicate_key                  | 2 | 0 | 1 | deny_dup_closes_before_nan.json
+   duplicate_key                  -> duplicate_key                  | 2 | 0 | 1 | deny_float_then_dup.json
+   bad_schema                     -> bad_schema                     | 2 | 0 | 1 | deny_schema.json
+   unknown_key                    -> unknown_key                    | 2 | 0 | 1 | deny_unk.json
+   missing_field                  -> missing_field                  | 2 | 0 | 1 | deny_miss.json
+   bad_type                       -> bad_type                       | 2 | 0 | 1 | deny_bool_tick.json
+   bad_type                       -> bad_type                       | 2 | 0 | 1 | deny_int_size.json
+   bad_type                       -> bad_type                       | 2 | 0 | 1 | deny_str_tick.json
+   bad_type                       -> bad_type                       | 2 | 0 | 1 | deny_float_now.json
+   bad_rational                   -> bad_rational                   | 2 | 0 | 1 | deny_unicode_digit.json
+   bad_id                         -> bad_id                         | 2 | 0 | 1 | deny_caretaker_name.json
+   bad_id                         -> bad_id                         | 2 | 0 | 1 | deny_bad_hex.json
+   unknown_caretaker              -> unknown_caretaker              | 2 | 0 | 1 | deny_unknown_caretaker.json
+   count_cap                      -> count_cap                      | 2 | 0 | 1 | deny_registry4.json
+   count_cap                      -> count_cap                      | 2 | 0 | 1 | deny_caretakers4.json
+   duplicate_id                   -> duplicate_id                   | 2 | 0 | 1 | deny_dupid.json
+   duplicate_id                   -> duplicate_id                   | 2 | 0 | 1 | deny_dual_dupid_and_bad_direction.json
+   unknown_ref                    -> unknown_ref                    | 2 | 0 | 1 | deny_unknown_metric.json
+   bad_enum                       -> bad_enum                       | 2 | 0 | 1 | deny_bad_direction.json
+   bad_kind                       -> bad_kind                       | 2 | 0 | 1 | deny_bad_kind.json
+   bad_on_unmeasured              -> bad_on_unmeasured              | 2 | 0 | 1 | deny_onu.json
+   bad_on_expiry                  -> bad_on_expiry                  | 2 | 0 | 1 | deny_on_expiry.json
+   domain_error                   -> domain_error                   | 2 | 0 | 1 | deny_flat_nonzero.json
+   chain_broken                   -> chain_broken                   | 2 | 0 | 1 | deny_edit_size.json
+   chain_broken                   -> chain_broken                   | 2 | 0 | 1 | deny_delete_record.json
+   chain_broken                   -> chain_broken                   | 2 | 0 | 1 | deny_reorder.json
+   chain_broken                   -> chain_broken                   | 2 | 0 | 1 | deny_dual_edit_tick_after_intervention.json
+   prediction_after_intervention  -> prediction_after_intervention  | 2 | 0 | 1 | deny_pred_tick_after_intv.json
+   prediction_after_intervention  -> prediction_after_intervention  | 2 | 0 | 1 | deny_pred_after_intv_in_chain.json
+   not_regular_file (l.json, temp dir) -> DENY not_regular_file: symlink
+   not_regular_file (f.json, temp dir) -> DENY not_regular_file: mode
+   bit_budget_exceeded (BIT_BUDGET lowered to 2 on s1) -> bit_budget_exceeded
+DENY codes exercised (29): bad_argv bad_enum bad_id bad_json bad_kind bad_number bad_on_expiry bad_on_unmeasured bad_rational bad_schema bad_type bad_utf8 bit_budget_exceeded bom_rejected chain_broken count_cap domain_error duplicate_id duplicate_key input_too_large io_error missing_field non_finite not_regular_file prediction_after_intervention too_deep unknown_caretaker unknown_key unknown_ref
+DENY map all as expected: True
+== cap fixtures: at cap -> accepted (exit 0/1), cap+1 mutant -> DENY
+   bytes                    at=65536      -> exit 0 HEALTHY    | over=65537 -> exit 2 input_too_large | cap_bytes_at.json / cap_bytes_over.json | ok=True
+   depth                    at=3          -> exit 0 HEALTHY    | over=4 -> exit 2 too_deep | cap_depth_at.json / cap_depth_over.json | ok=True
+   records                  at=64         -> exit 1 HOLD       | over=65 -> exit 2 count_cap | cap_records_at.json / cap_records_over.json | ok=True
+   observations             at=256        -> exit 0 HEALTHY    | over=257 -> exit 2 count_cap | cap_obs_at.json / cap_obs_over.json | ok=True
+   metrics                  at=8          -> exit 1 HOLD       | over=9 -> exit 2 count_cap | cap_metrics_at.json / cap_metrics_over.json | ok=True
+   caretakers (registry)    at=3          -> exit 0 HEALTHY    | over=4 -> exit 2 count_cap | cap_caretakers_at.json / cap_caretakers_over.json | ok=True
+   grid records x metrics   at=32x8=256   -> exit 1 HOLD       | over=43x6=258 (cap+1) -> exit 2 grid_too_large | cap_grid_at.json / cap_grid_over.json | ok=True
+   int digits               at=9999       -> exit 0 HEALTHY    | over=10000 -> exit 2 bad_number | cap_int_at.json / cap_int_over.json | ok=True
+   rational part            at=999        -> exit 0 HEALTHY    | over=1000 -> exit 2 bad_rational | cap_rat_at.json / cap_rat_over.json | ok=True
+   id length                at=32         -> exit 0 HEALTHY    | over=33 -> exit 2 bad_id | cap_id_at.json / cap_id_over.json | ok=True
+cap table all as expected: True
+== cap-1 fixtures (must be accepted, exit 0/1)
+   bytes                    under=65535      -> exit 0 HEALTHY | ok=True
+   records                  under=63         -> exit 1 HOLD | ok=True
+   observations             under=255        -> exit 0 HEALTHY | ok=True
+   grid records x metrics   under=51x5=255   -> exit 1 HOLD | ok=True
+   depth                    2 (document without any list content is impossible; 3 is the minimum)
+   rational denominator over=1000 -> exit 2 DENY bad_rational: records[0].tol | cap_rat_den_over.json | ok=True
+cap table (incl. cap-1 and denominator over) all as expected: True
+== anchor arguments: --expect-count N / --expect-tip SHA256 (mismatch -> DENY truncated)
+   s1 full, no anchor args                              -> exit 0 HEALTHY all_decided | expected exit 0 | ok=True
+   s1 full, matching count and tip                      -> exit 0 HEALTHY all_decided | expected exit 0 | ok=True
+   s1 full, count+1                                     -> exit 2 DENY truncated: records 8 != expect-count 9 | expected truncated | ok=True
+   s1 full, wrong tip                                   -> exit 2 DENY truncated: chain tip != expect-tip | expected truncated | ok=True
+   tail pair removed, no anchor args                    -> exit 0 HEALTHY all_decided | expected accepted (undetected) | ok=True
+   tail pair removed, --expect-count                    -> exit 2 DENY truncated: records 6 != expect-count 8 | expected truncated | ok=True
+   tail pair removed, --expect-tip                      -> exit 2 DENY truncated: chain tip != expect-tip | expected truncated | ok=True
+   tail one record removed, no anchor args              -> exit 2 DENY unknown_ref: p4.intervention | expected unknown_ref | ok=True
+   tail one record removed, --expect-count              -> exit 2 DENY unknown_ref: p4.intervention | expected unknown_ref | ok=True
+   full rewrite with recomputed chain, no anchor args   -> exit 0 HEALTHY all_decided | expected accepted (undetected) | ok=True
+   full rewrite with recomputed chain, --expect-tip     -> exit 2 DENY truncated: chain tip != expect-tip | expected truncated | ok=True
+   bad --expect-tip syntax                              -> exit 2 DENY bad_argv: --expect-tip | expected bad_argv | ok=True
+   bad --expect-count syntax                            -> exit 2 DENY bad_argv: --expect-count | expected bad_argv | ok=True
+   s1 records=8 tip=8aa7e0a6d9d778cedd98c1b6445276a681babcf893e3e0e9ad8148592a3f12da
+== dual-DENY fixtures (two codes triggered by one input; winner = earlier stage)
+   deny_dual_unk_and_miss.json                          -> exit 2 DENY unknown_key: $.extra | expected unknown_key | unknown_key before missing_field | ok=True
+   deny_dual_miss_and_type.json                         -> exit 2 DENY missing_field: records[0].tol | expected missing_field | missing_field before bad_type | ok=True
+   deny_dual_bad_kind_and_bad_id.json                   -> exit 2 DENY bad_kind: records[0].kind | expected bad_kind | bad_kind before syntax | ok=True
+   deny_dual_dupid_and_bad_direction.json               -> exit 2 DENY duplicate_id: records | expected duplicate_id | duplicate_id before bad_enum | ok=True
+   deny_dual_unknown_caretaker_and_bad_direction.json   -> exit 2 DENY unknown_caretaker: p1 | expected unknown_caretaker | unknown_caretaker before bad_enum | ok=True
+   deny_dual_domain_and_chain.json                      -> exit 2 DENY domain_error: p2 flat size | expected domain_error | domain_error before chain_broken (edited flat size, chain not recomputed) | ok=True
+   deny_dual_edit_tick_after_intervention.json          -> exit 2 DENY chain_broken: records[1] | expected chain_broken | chain_broken before prediction_after_intervention | ok=True
+   deny_dual_after_and_window_before.json               -> exit 2 DENY window_before_intervention: p1 | expected window_before_intervention | window_before_intervention (domain stage) before chain and order checks | ok=True
+   deny_dual_truncated_and_bit.json                     -> exit 2 DENY truncated: records 8 != expect-count 9 | expected truncated | truncated before bit_budget_exceeded | ok=True
+== H4 check: per-caretaker rows in fixed label order even when failed rates would sort differently
+   exit 1 first line ESCALATE method_review | row order ['C1', 'C2', 'C3'] | failed rates ['0', '1', '1'] | order if sorted by failed rate desc ['C3', 'C2', 'C1']
+   rows in fixed label order: True; rate-sorted order differs (fixture is discriminating): True; ranking/combining fields present: []
+   caretaker C1 predictions=1 held=1 failed=0 undecidable=0 failed_rate=0
+   caretaker C2 predictions=1 held=0 failed=1 undecidable=0 failed_rate=1
+   caretaker C3 predictions=1 held=0 failed=1 undecidable=0 failed_rate=1
+== independent integer oracle vs proto.judge: 2400 predictions (400 seeded random.Random(5757) docs), mismatches: 0
+== invariants (held+failed+undecidable = predictions per caretaker; observation-order invariance): True
+== mutants (killed = some pinned scenario output differs)
+   unmeasured judged HELD       killed=True
+   tolerance <= becomes <       killed=True
+   window-open check dropped    killed=True
+   direction sign flipped       killed=True
+   failed band ignored          killed=True
+   chain check removed          killed=True
+== bit-growth corners (enforcement off): max numerator/denominator bits over every chk'd value (delta, gap, |gap|, rates)
+   corner records=64 observations=65 (3-digit prime denominators): max_bits=22
+   corner records=32 observations=33 (3-digit prime denominators): max_bits=22
+   analytic bound: |gap| = |b - a - e| has denominator <= 999^3 and numerator <= 3*999^3 (<= 32 bits); compared value tol <= 999/1; rates <= 64/64: 32 bits
+   measured worst case = 22 bits; BIT_BUDGET = 32; equal to analytic bound: True; measured <= budget: True

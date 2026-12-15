@@ -1,0 +1,110 @@
+{
+ "events": [
+  {
+   "day": 1,
+   "seq": 1,
+   "agent": "a2",
+   "op": "create",
+   "rule_id": "n01",
+   "actions_spent": 3,
+   "scope": "desk",
+   "key": "tone",
+   "directive": "set:calm"
+  },
+  {
+   "day": 2,
+   "seq": 2,
+   "agent": "a1",
+   "op": "create",
+   "rule_id": "n02",
+   "actions_spent": 3,
+   "scope": "shelf",
+   "key": "order",
+   "directive": "set:fifo"
+  },
+  {
+   "day": 5,
+   "seq": 3,
+   "agent": "a2",
+   "op": "retire",
+   "rule_id": "n01",
+   "actions_spent": 1
+  },
+  {
+   "day": 6,
+   "seq": 4,
+   "agent": "a2",
+   "op": "create",
+   "rule_id": "n03",
+   "actions_spent": 3,
+   "scope": "gate",
+   "key": "a",
+   "directive": "require"
+  },
+  {
+   "day": 6,
+   "seq": 5,
+   "agent": "a2",
+   "op": "create",
+   "rule_id": "n04",
+   "actions_spent": 3,
+   "scope": "gate",
+   "key": "b",
+   "directive": "require"
+  },
+  {
+   "day": 6,
+   "seq": 6,
+   "agent": "a2",
+   "op": "create",
+   "rule_id": "n05",
+   "actions_spent": 3,
+   "scope": "gate",
+   "key": "c",
+   "directive": "require"
+  },
+  {
+   "day": 6,
+   "seq": 7,
+   "agent": "a4",
+   "op": "create",
+   "rule_id": "n06",
+   "actions_spent": 3,
+   "scope": "bin",
+   "key": "size",
+   "directive": "set:small"
+  },
+  {
+   "day": 7,
+   "seq": 8,
+   "agent": "a3",
+   "op": "apply",
+   "rule_id": "r03",
+   "actions_spent": 1
+  },
+  {
+   "day": 7,
+   "seq": 9,
+   "agent": "a1",
+   "op": "renew",
+   "rule_id": "r01",
+   "actions_spent": 1
+  },
+  {
+   "day": 9,
+   "seq": 10,
+   "agent": "a1",
+   "op": "apply",
+   "rule_id": "r01",
+   "actions_spent": 1
+  },
+  {
+   "day": 12,
+   "seq": 11,
+   "agent": "a5",
+   "op": "apply",
+   "rule_id": "n06",
+   "actions_spent": 0
+  }
+ ]
+}

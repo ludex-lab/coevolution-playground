@@ -1,0 +1,6 @@
+{
+  "argv": [
+    "absent.json",
+    "../../../declared.json"
+  ]
+}

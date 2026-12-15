@@ -1,0 +1,15 @@
+{
+ "events": [
+  {
+   "day": 10,
+   "seq": 1,
+   "agent": "a1",
+   "op": "create",
+   "rule_id": "r1",
+   "actions_spent": 3,
+   "scope": "dock",
+   "key": "lift",
+   "directive": "require"
+  }
+ ]
+}

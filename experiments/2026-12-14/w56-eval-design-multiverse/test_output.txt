@@ -1,0 +1,87 @@
+test_bit_budget_lowered (test_cli.TestCaps.test_bit_budget_lowered) ... ok
+test_constants (test_cli.TestCaps.test_constants) ... ok
+test_largest_accepted_grid_completes (test_cli.TestCaps.test_largest_accepted_grid_completes) ... ok
+test_max_cells_lowered_edge (test_cli.TestCaps.test_max_cells_lowered_edge) ... ok
+test_all_codes_reachable (test_cli.TestDenyTemplate.test_all_codes_reachable) ... ok
+test_argv_cases (test_cli.TestDenyTemplate.test_argv_cases) ... ok
+test_hostile_keys_single_ascii_line (test_cli.TestDenyTemplate.test_hostile_keys_single_ascii_line) ... ok
+test_table_is_fixed_ascii (test_cli.TestDenyTemplate.test_table_is_fixed_ascii) ... ok
+test_escalate_boundaries_hold_interaction_label (test_cli.TestGateLines.test_escalate_boundaries_hold_interaction_label) ... ok
+test_healthy_boundary_and_d10 (test_cli.TestGateLines.test_healthy_boundary_and_d10) ... ok
+test_item_order_invariance (test_cli.TestGateLines.test_item_order_invariance) ... ok
+test_mut_boundary (test_cli.TestGateLines.test_mut_boundary) ... ok
+test_odd_first_zero_indexed (test_cli.TestGateLines.test_odd_first_zero_indexed) ... ok
+test_ratio_equal_floor_is_tie (test_cli.TestGateLines.test_ratio_equal_floor_is_tie) ... ok
+test_reversal_only_gate_sensitivity (test_cli.TestGateLines.test_reversal_only_gate_sensitivity) ... ok
+test_sample_first_n (test_cli.TestGateLines.test_sample_first_n) ... ok
+test_unmeasured_not_flips (test_cli.TestGateLines.test_unmeasured_not_flips) ... ok
+test_all_fixture_outputs (test_cli.TestPinned.test_all_fixture_outputs) ... ok
+test_pinned_scenarios (test_cli.TestPinned.test_pinned_scenarios) ... ok
+test_scenario_d_pair_rate_na (test_cli.TestPinned.test_scenario_d_pair_rate_na) ... ok
+test_scenario_flip_counts (test_cli.TestPinned.test_scenario_flip_counts) ... ok
+test_single_level_dim_na_next_to_measured (test_cli.TestPinned.test_single_level_dim_na_next_to_measured) ... ok
+test_domain_before_arithmetic (test_cli.TestPrecedence.test_domain_before_arithmetic) ... ok
+test_readme_equals_code (test_cli.TestPrecedence.test_readme_equals_code) ... ok
+test_source_raise_order_equals_table (test_cli.TestPrecedence.test_source_raise_order_equals_table) ... ok
+test_validate_stage_order (test_cli.TestPrecedence.test_validate_stage_order) ... ok
+test_transcript (test_demo.TestDemo.test_transcript) ... ok
+test_banned_stems_files_and_names (test_hygiene.TestHygiene.test_banned_stems_files_and_names) ... ok
+test_clean_room (test_hygiene.TestHygiene.test_clean_room) ... ok
+test_day_index (test_hygiene.TestHygiene.test_day_index) ... ok
+test_no_bytecode (test_hygiene.TestHygiene.test_no_bytecode) ... ok
+test_file_kinds (test_low2.TestLow2.test_file_kinds) ... ok
+test_no_path_based_stat (test_low2.TestLow2.test_no_path_based_stat) ... ok
+test_nul_path_in_process (test_low2.TestLow2.test_nul_path_in_process) ... ok
+test_path_swap_race (test_low2.TestLow2.test_path_swap_race) ... ok
+test_invariants (test_oracle.TestOracle.test_invariants) ... ok
+test_oracle_agreement (test_oracle.TestOracle.test_oracle_agreement) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests
+
+OK
+m01_threshold_gt                   KILLED
+m02_sample_order_ignored           KILLED
+m03_tiebreak_last_dim              KILLED
+m04_interaction_reason_dropped     KILLED
+m05_band_ge                        KILLED
+s01_unmeasured_in_denominator      KILLED
+s02_baseline_as_alternative        KILLED
+s03_ratio_zero_is_tie              KILLED
+s04_bucket_div_100                 KILLED
+s05_swap_arms                      KILLED
+s06_odd_first_from_0               KILLED
+s07_bool_as_int                    KILLED
+s08_int_as_string                  KILLED
+s09_bare_int                       KILLED
+s10_bom_after_decode               KILLED
+s11_no_pairs_hook                  KILLED
+s12_no_parse_constant              KILLED
+s13_no_parse_int                   KILLED
+s14_depth_counts_strings           KILLED
+s15_no_grid_cap                    KILLED
+s16_no_bit_check                   KILLED
+s17_path_stat                      KILLED
+s18_no_nofollow                    KILLED
+s19_hold_exits_0                   KILLED
+s20_float_reaches_verdict          KILLED
+o01_ratio_floor_strict             KILLED
+o02_escalate_strict                KILLED
+o03_healthy_strict                 KILLED
+o04_sample_last_n                  KILLED
+o05_unmeasured_as_flip             KILLED
+o06_json_item_order                KILLED
+x01_stderr_echo_on                 KILLED
+x02_top_non_object_bad_type        KILLED
+x03_nul_path_uncaught              KILLED
+x04_pair_rate_0_for_t0             KILLED
+x05_reversals_count_tie            KILLED
+e01_float_cast_gate                SURVIVED (equivalent; not counted)
+e02_noop_floor_div                 SURVIVED (equivalent; not counted)
+e03_skip_bit_check_gap             SURVIVED (equivalent; not counted)
+e04_noop_slice                     SURVIVED (equivalent; not counted)
+control_unmutated                  SURVIVED
+probe_absent_anchor                RUNNER_ERROR
+mutants killed 36/36; control SURVIVED; absent anchor RUNNER_ERROR
+bytecode dirs: 0
+run_tests status: 0

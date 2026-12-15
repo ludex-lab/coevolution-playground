@@ -1,0 +1,15 @@
+exit=1
+case estimand=item_fixed K=1 K_cal=1 gold_design=random_subsample attested=true on_expiry=HOLD on_unmeasured=HOLD
+calibration judge_id=toy-judge-a gold_source=hand-labelled sample of the same gated items calibrated_on=2026-12-10
+thresholds j_floor=0.500000 exact=1/2 min_per_class=30 slip_tolerance=0.050000 exact=1/20 z2=3.8416
+gated accepted=18600 n=20000 r=0.930000 exact=93/100 (unit: rate)
+gold n_gold=429 n1=400 n0=29 x1=380 x0=1 classes=small
+gate q1_hat=0.950000 q0_hat=0.034483 (unit: rate)
+J J_hat=+0.915517 exact=531/580 ci95=[+0.815686, +1.015348] (Agresti-Coull, unit: rate difference) J_lb_vs_floor=clears
+gold_mean y_bar=0.932401 se=0.012379 (unit: rate)
+ppi_tuned theta=0.956215 raw=+0.956215 lambda=0.568514 (our reconstruction, UNVERIFIED against arXiv 2311.01453)
+ppi_classic theta=0.974289 raw=+0.974289 (lambda=1, comparison only)
+rg suppressed (needs classes ok, K_cal=K and J lower 95% bound >= j_floor)
+slip source=gold_mean r-pi_hat=-0.002401 |r-pi_hat|=0.002401 exact=103/42900 tol-|r-pi_hat| exact=1021/21450 point_within_tol=yes ci_test=within (unit: rate)
+finding HOLD gold_too_small: n0=29<min_per_class=30
+verdict HOLD gold_too_small

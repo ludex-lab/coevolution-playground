@@ -1,0 +1,1 @@
+{"schema": "w53-ambiguity/1", "window": [{"id": "w1", "outputs": [[1], [2]]}, {"id": "w1", "outputs": [[1], [2]]}], "threshold": "3/2", "converged": true, "on_unmeasured": "HOLD"}

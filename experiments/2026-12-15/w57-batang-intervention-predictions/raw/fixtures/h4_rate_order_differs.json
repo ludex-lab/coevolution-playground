@@ -1,0 +1,136 @@
+{
+ "schema": "w57-batang/1",
+ "metrics": [
+  "calm",
+  "chores",
+  "visits"
+ ],
+ "records": [
+  {
+   "kind": "prediction",
+   "id": "q1",
+   "caretaker": "C1",
+   "tick": 9,
+   "intervention": "k1",
+   "metric": "calm",
+   "direction": "up",
+   "size": "1/10",
+   "tol": "1/20",
+   "start": 10,
+   "end": 20,
+   "falsifier": "outside_band",
+   "prev_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  {
+   "kind": "intervention",
+   "id": "k1",
+   "caretaker": "C1",
+   "tick": 10,
+   "prev_sha256": "dfbe29fba549cba9a3d809a6e88ddb7de6d975d61c30550ebef0605ea8295e1b"
+  },
+  {
+   "kind": "prediction",
+   "id": "q2",
+   "caretaker": "C2",
+   "tick": 9,
+   "intervention": "k2",
+   "metric": "calm",
+   "direction": "down",
+   "size": "1",
+   "tol": "0",
+   "start": 10,
+   "end": 20,
+   "falsifier": "outside_band",
+   "prev_sha256": "a3ddbdb3b35d6bb6d922773926996dd960b84f6a466caf24cac3ea2ead4342cc"
+  },
+  {
+   "kind": "intervention",
+   "id": "k2",
+   "caretaker": "C2",
+   "tick": 10,
+   "prev_sha256": "e6561d888c3896972ad76373efc667db149d18ae5ab97adcd2a635665443b219"
+  },
+  {
+   "kind": "prediction",
+   "id": "q3",
+   "caretaker": "C3",
+   "tick": 9,
+   "intervention": "k3",
+   "metric": "chores",
+   "direction": "up",
+   "size": "1",
+   "tol": "0",
+   "start": 10,
+   "end": 20,
+   "falsifier": "outside_band",
+   "prev_sha256": "5b5f0f417922d8e51a5f28f74ca4ee3f83878ee6b2100f2bc899fe9d631af226"
+  },
+  {
+   "kind": "intervention",
+   "id": "k3",
+   "caretaker": "C3",
+   "tick": 10,
+   "prev_sha256": "a8ee7af38c8c2373227e9a27af7559757c637c4deec72f61cdbdf17ab37b0063"
+  }
+ ],
+ "observations": [
+  {
+   "metric": "calm",
+   "tick": 10,
+   "value": "1/2"
+  },
+  {
+   "metric": "calm",
+   "tick": 20,
+   "value": "3/5"
+  },
+  {
+   "metric": "calm",
+   "tick": 30,
+   "value": "7/10"
+  },
+  {
+   "metric": "chores",
+   "tick": 10,
+   "value": "2"
+  },
+  {
+   "metric": "chores",
+   "tick": 20,
+   "value": "2"
+  },
+  {
+   "metric": "chores",
+   "tick": 30,
+   "value": "9/5"
+  },
+  {
+   "metric": "visits",
+   "tick": 10,
+   "value": "4"
+  },
+  {
+   "metric": "visits",
+   "tick": 20,
+   "value": "5"
+  },
+  {
+   "metric": "visits",
+   "tick": 30,
+   "value": "5"
+  }
+ ],
+ "params": {
+  "caretakers": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "now": 100,
+  "expiry_tick": 200,
+  "small_max": "1/10",
+  "failed_band": "1/2",
+  "on_unmeasured": "HOLD",
+  "on_expiry": "HOLD"
+ }
+}

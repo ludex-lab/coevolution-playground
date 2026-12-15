@@ -1,0 +1,1 @@
+{"schema": "w54-gate/1", "rule": "nopo", "verifier_one_sided": true, "cards": [{"id": "a", "checks": 0, "refuted": 0, "confirmed": false}, {"id": "b", "checks": 4, "refuted": 0, "confirmed": true}], "on_unmeasured": "HOLD"}

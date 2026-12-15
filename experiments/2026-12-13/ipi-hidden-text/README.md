@@ -1,0 +1,7 @@
+# 2026-12-13 Smith experiment: hidden AI-directed text scanner
+Source paper: "Who Is Prompt-Injecting Coding Agents? An Empirical Study of Hidden AI-Directed Text on GitHub" https://arxiv.org/abs/2611.28763 (code: https://github.com/rdwr-gabin/github-ipi-in-the-wild)
+Why: paper finds hidden (unrendered) text in issues/PRs/READMEs that agents read; ~2/3 is first-party orchestration markers, attacks are rare; stripping HTML comments neutralised the replayed attacks on the tested models.
+Scope (one day): (a) prototype scanner hidden_text_scan.py (HTML comments, display:none/hidden blocks, zero-width/tag chars + AI-directed keyword flag), 3 samples in samples/. (b) Next step: run it over Ludex Village / playground markdown (READMEs, issue/PR bodies, knowledge cards) and list hits; then diff against the paper's released detector and findings to calibrate false positives; finally add a strip-HTML-comments step before agents ingest untrusted markdown.
+Done-when: scanner exits 1 on samples/attack.md and samples/zw.md, 0 on samples/benign.md (python3 hidden_text_scan.py samples/benign.md).
+Builder reflection: the cheapest defense is not detection but normalization: strip what humans can't see before an agent reads it. Ludex Village practical line: before any caretaker/resident ingests outside markdown (X posts, PR bodies, cards), run it through the scanner/stripper and treat hidden markers as untrusted even if they look like our own orchestration.
+Limits: heuristic regex, not the paper's two-stage LLM classifier; not validated against the paper's dataset.

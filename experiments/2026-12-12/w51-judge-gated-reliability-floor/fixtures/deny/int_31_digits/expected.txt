@@ -1,0 +1,2 @@
+exit=2
+DENY bad_json: integer longer than 30 digits

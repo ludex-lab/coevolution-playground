@@ -1,0 +1,34 @@
+{
+ "events": [
+  {
+   "day": 3,
+   "seq": 1,
+   "agent": "a2",
+   "op": "create",
+   "rule_id": "n1",
+   "actions_spent": 3,
+   "scope": "dock",
+   "key": "k1",
+   "directive": "require"
+  },
+  {
+   "day": 3,
+   "seq": 2,
+   "agent": "a2",
+   "op": "create",
+   "rule_id": "n2",
+   "actions_spent": 3,
+   "scope": "dock",
+   "key": "k2",
+   "directive": "require"
+  },
+  {
+   "day": 3,
+   "seq": 3,
+   "agent": "a2",
+   "op": "apply",
+   "rule_id": "n1",
+   "actions_spent": 5
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "events": [
+  {
+   "day": 1,
+   "seq": 1,
+   "agent": "a1",
+   "op": "create",
+   "rule_id": "n1",
+   "actions_spent": 3,
+   "scope": "dock",
+   "key": "lift",
+   "directive": "require"
+  },
+  {
+   "day": 2,
+   "seq": 2,
+   "agent": "a4",
+   "op": "create",
+   "rule_id": "n2",
+   "actions_spent": 3,
+   "scope": "dock",
+   "key": "lift",
+   "directive": "forbid"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+HOLD unmeasured
+chain_head=8aa7e0a6d9d778cedd98c1b6445276a681babcf893e3e0e9ad8148592a3f12da
+predictions=4 now=100
+prediction p1 C1 HELD within_band
+prediction p2 C2 HELD within_band
+prediction p3 C3 UNDECIDABLE unmeasured
+prediction p4 C1 FAILED outside_band
+caretaker C1 predictions=2 held=1 failed=1 undecidable=0 failed_rate=1/2
+  bucket C1 zero: n=0 held=0 failed=0 held_rate=n/a
+  bucket C1 small: n=1 held=1 failed=0 held_rate=1
+  bucket C1 large: n=1 held=0 failed=1 held_rate=0
+caretaker C2 predictions=1 held=1 failed=0 undecidable=0 failed_rate=0
+  bucket C2 zero: n=1 held=1 failed=0 held_rate=1
+  bucket C2 small: n=0 held=0 failed=0 held_rate=n/a
+  bucket C2 large: n=0 held=0 failed=0 held_rate=n/a
+caretaker C3 predictions=1 held=0 failed=0 undecidable=1 failed_rate=n/a
+  bucket C3 zero: n=0 held=0 failed=0 held_rate=n/a
+  bucket C3 small: n=0 held=0 failed=0 held_rate=n/a
+  bucket C3 large: n=1 held=0 failed=0 held_rate=n/a

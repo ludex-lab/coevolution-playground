@@ -1,0 +1,21 @@
+{
+ "agents": [
+  "a1",
+  "a2",
+  "a3",
+  "a4",
+  "a5"
+ ],
+ "days": NaN,
+ "as_of_day": 12,
+ "sunset_days": 7,
+ "quota_per_agent": 3,
+ "book_cap": 8,
+ "window_days": 5,
+ "max_creates_per_agent": 3,
+ "create_cost_actions": 3,
+ "renew_cost_actions": 1,
+ "actions_per_agent_day": 9,
+ "on_zombie": "HOLD",
+ "on_unmeasured": "HOLD"
+}

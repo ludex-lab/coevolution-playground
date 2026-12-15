@@ -1,0 +1,2 @@
+exit=2
+DENY bad_json: nesting or size too deep to parse

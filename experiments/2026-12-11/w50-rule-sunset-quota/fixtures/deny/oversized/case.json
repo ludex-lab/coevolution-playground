@@ -1,0 +1,24 @@
+{
+ "agents": [
+  "a1",
+  "a2",
+  "a3",
+  "a4",
+  "a5",
+  "a6",
+  "a7",
+  "a8"
+ ],
+ "days": 60,
+ "as_of_day": 60,
+ "sunset_days": 60,
+ "quota_per_agent": 64,
+ "book_cap": 64,
+ "window_days": 60,
+ "max_creates_per_agent": 64,
+ "create_cost_actions": 1,
+ "renew_cost_actions": 1,
+ "actions_per_agent_day": 500,
+ "on_zombie": "HOLD",
+ "on_unmeasured": "HOLD"
+}

@@ -1,0 +1,68 @@
+{
+ "rules": [
+  {
+   "id": "r1",
+   "owner": "a1",
+   "scope": "shelf",
+   "key": "k1",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r2",
+   "owner": "a1",
+   "scope": "shelf",
+   "key": "k2",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r3",
+   "owner": "a1",
+   "scope": "shelf",
+   "key": "k3",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r4",
+   "owner": "a2",
+   "scope": "shelf",
+   "key": "k4",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r5",
+   "owner": "a2",
+   "scope": "shelf",
+   "key": "k5",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r6",
+   "owner": "a2",
+   "scope": "shelf",
+   "key": "k6",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r7",
+   "owner": "a3",
+   "scope": "shelf",
+   "key": "k7",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r8",
+   "owner": "a3",
+   "scope": "shelf",
+   "key": "k8",
+   "directive": "require",
+   "created_day": 0
+  }
+ ]
+}

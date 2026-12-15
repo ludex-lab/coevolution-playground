@@ -1,0 +1,28 @@
+{
+ "rules": [
+  {
+   "id": "r01",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "lift",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r02",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "load",
+   "directive": "forbid",
+   "created_day": 0
+  },
+  {
+   "id": "r03",
+   "owner": "a3",
+   "scope": "desk",
+   "key": "tone",
+   "directive": "set:calm",
+   "created_day": 0
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+  "title": "The receipts add nothing",
+  "slots": {
+    "q_a": [
+      "a1",
+      "a2",
+      "a3"
+    ],
+    "q_b": [
+      "b1",
+      "b2",
+      "b3"
+    ],
+    "q_c": [
+      "c1",
+      "c2",
+      "c3"
+    ]
+  },
+  "answer": {
+    "q_a": "a3",
+    "q_b": "b3",
+    "q_c": "c3"
+  },
+  "items": [
+    {
+      "id": "m1",
+      "channel": "msg",
+      "time": "09:00",
+      "text": "Message rules out a1.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_a": [
+              "a1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "channel": "msg",
+      "time": "09:05",
+      "text": "Message rules out a2.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_a": [
+              "a2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "channel": "msg",
+      "time": "09:10",
+      "text": "Message rules out b1.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_b": [
+              "b1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "channel": "photo",
+      "time": "09:30",
+      "text": "Photo rules out b2.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_b": [
+              "b2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "channel": "photo",
+      "time": "09:35",
+      "text": "Photo rules out c1.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_c": [
+              "c1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "channel": "photo",
+      "time": "09:40",
+      "text": "Photo rules out c2.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_c": [
+              "c2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "t1",
+      "channel": "txn",
+      "time": "10:00",
+      "text": "Receipt rules out a1 again.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_a": [
+              "a1"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

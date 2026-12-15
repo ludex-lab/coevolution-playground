@@ -1,0 +1,2 @@
+exit=2
+DENY bad_threshold: j_floor must be in (0, 1]

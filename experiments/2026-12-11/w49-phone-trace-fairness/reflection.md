@@ -1,0 +1,2 @@
+# Builder reflection
+The hardest part was not the search but the one-line spec rule that the play card must not contain the solution: a card that lists the options would print it, so the card became the phone only and the clue prose names only what it rules out. The deletion matrix was the honest test of the fair case: three essential items force exactly one solving triple, and that is pinned rather than claimed. The tool certifies per-slot eliminations only; whether people enjoy combining these traces is still Ieum's playtest to find out.

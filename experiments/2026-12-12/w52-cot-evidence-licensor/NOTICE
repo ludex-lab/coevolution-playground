@@ -1,0 +1,12 @@
+w52-cot-evidence-licensor
+
+Clean-room toy. Idea source (cited, not reproduced):
+  Sichao Li, Sai Ma, Xiyang Hu, Chudi Zhong, Tongliang Liu.
+  "Chain-of-Thought Oversight Requires Separate Evidence for Faithfulness and Monitorability."
+  arXiv:2611.01620, NeurIPS 2026 Position Track (poster 140099).
+  Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Short quotations from the paper appear in README.md with attribution.
+
+The authors' repository (github.com/Sichao-Li/cot-oversight-evidence, MIT) was not cloned,
+run or used. The property map, evidence kinds, tier rules, use_kind list, monitor baseline
+rule, finding codes and CLI schema are this toy's own design.

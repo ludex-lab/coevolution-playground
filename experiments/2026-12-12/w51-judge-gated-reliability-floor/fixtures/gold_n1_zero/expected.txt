@@ -1,0 +1,16 @@
+exit=1
+case estimand=item_fixed K=1 K_cal=1 gold_design=random_subsample attested=true on_expiry=HOLD on_unmeasured=HOLD
+calibration judge_id=toy-judge-a gold_source=hand-labelled sample of the same gated items calibrated_on=2026-12-10
+thresholds j_floor=0.500000 exact=1/2 min_per_class=30 slip_tolerance=0.050000 exact=1/20 z2=3.8416
+gated accepted=500 n=1000 r=0.500000 exact=1/2 (unit: rate)
+gold n_gold=100 n1=0 n0=100 x1=0 x0=10 classes=empty
+gate n/a (empty gold class)
+J n/a (empty gold class)
+gold_mean y_bar=0.000000 se=0.013223 (unit: rate)
+ppi_tuned theta=0.000000 raw=0.000000 lambda=0.000000 (our reconstruction, UNVERIFIED against arXiv 2311.01453)
+ppi_classic theta=0.400000 raw=+0.400000 (lambda=1, comparison only)
+rg suppressed (needs classes ok, K_cal=K and J lower 95% bound >= j_floor)
+slip source=gold_mean r-pi_hat=+0.500000 |r-pi_hat|=0.500000 exact=1/2 tol-|r-pi_hat| exact=-9/20 point_within_tol=no ci_test=exceeds (unit: rate)
+finding HOLD gold_class_empty: n1=0 n0=100; an empty class is never read as q=0
+finding HOLD gold_mean_disagrees: inflated by +0.500000 vs gold_mean; gold-only evidence, gate not fit to correct (unit: rate)
+verdict HOLD gold_class_empty

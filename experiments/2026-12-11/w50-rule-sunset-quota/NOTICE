@@ -1,0 +1,25 @@
+w50-rule-sunset-quota (Lab Dig 2, Wave 50, 2026-12-11)
+
+Idea source: Anthropic, "The political economy of multi-agent governance"
+(Andrew Hall, Helen Wang, Carolyn Zou, Miles McCain, Deep Ganguli),
+published 2026-12-09 09:00 KST (midnight-UTC placeholder 2026-12-09T00:00:00Z),
+modified 2026-12-10 03:26 KST. © 2026 Anthropic PBC.
+Used for ideas and short factual attribution only. No prose, figures or code
+were copied. The article states no open licence.
+
+Primary-source qualifiers:
+- Figure 3 alt text: net new rules per team grew 1,200% at the median and
+  390% on average over 21 days (Sep 20 to Oct 11, 2026) across selected
+  busier teams, with no stated baseline denominator.
+- "Roughly 1 in 100" is a share of sessions (an LLM judge reading the main
+  thread only, footnote 1), not a share of rules.
+- The toy drops the primary's 250-word rulebook cap. The primary's per-agent
+  quota was on API requests (mixed Opus results: 81% urgent fixes, 41%
+  correct reviews). The per-agent rule quota, conflict check, spike window
+  and daily action budget here are explicit transfers, not primary
+  conditions.
+- Not a reproduction of the food-pantry experiment; no claim that fewer rules
+  improve outcomes; no real village files were read. Measuring the real Naru
+  and Yeoul files and picking thresholds stays Cody's and Ieum's step.
+
+All code and fixtures in this folder are original and invented for this toy.

@@ -1,0 +1,2 @@
+exit=2
+DENY bad_gold_design: gold_design must be random_subsample or class_stratified

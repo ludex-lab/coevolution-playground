@@ -1,0 +1,13 @@
+HEALTHY all_decided
+chain_head=4a64209b25de6fd3f08ee686be7408705f5a260b39b2794eb22da9986b4d8cda
+predictions=2 now=100
+prediction t0 C1 HELD within_band
+prediction t1 C2 HELD within_band
+caretaker C1 predictions=1 held=1 failed=0 undecidable=0 failed_rate=0
+  bucket C1 zero: n=1 held=1 failed=0 held_rate=1
+  bucket C1 small: n=0 held=0 failed=0 held_rate=n/a
+  bucket C1 large: n=0 held=0 failed=0 held_rate=n/a
+caretaker C2 predictions=1 held=1 failed=0 undecidable=0 failed_rate=0
+  bucket C2 zero: n=0 held=0 failed=0 held_rate=n/a
+  bucket C2 small: n=1 held=1 failed=0 held_rate=1
+  bucket C2 large: n=0 held=0 failed=0 held_rate=n/a

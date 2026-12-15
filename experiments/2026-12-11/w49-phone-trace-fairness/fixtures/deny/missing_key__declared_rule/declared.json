@@ -1,0 +1,8 @@
+{
+  "required_channels": [
+    "msg",
+    "photo",
+    "txn"
+  ],
+  "target_clue_count": 3
+}

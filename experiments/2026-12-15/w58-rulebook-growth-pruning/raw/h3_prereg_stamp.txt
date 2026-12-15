@@ -1,0 +1,3 @@
+H3-PREREG.md sha256 12a59f4e73b2ad06aa356623bcd1605d75cd24ec6ed7f985738b2a904153a589
+H3-PREREG.md mtime 2026-12-15 18:09:50 KST
+stamp written 2026-12-15 18:09:52 KST, before any R3 H3 run

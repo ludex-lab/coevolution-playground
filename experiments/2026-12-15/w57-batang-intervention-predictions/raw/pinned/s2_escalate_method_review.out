@@ -1,0 +1,22 @@
+ESCALATE method_review
+chain_head=333b0531606b3426e3d9cae1e24a483f9f1303f7829fd2c326e3e36438bcee51
+predictions=6 now=100
+prediction p1 C1 HELD within_band
+prediction p2 C2 HELD within_band
+prediction p3 C3 HELD sign_held
+prediction p4 C1 FAILED outside_band
+prediction p5 C2 FAILED outside_band
+prediction p6 C2 FAILED wrong_sign
+caretaker C1 predictions=2 held=1 failed=1 undecidable=0 failed_rate=1/2
+  bucket C1 zero: n=0 held=0 failed=0 held_rate=n/a
+  bucket C1 small: n=1 held=1 failed=0 held_rate=1
+  bucket C1 large: n=1 held=0 failed=1 held_rate=0
+caretaker C2 predictions=3 held=1 failed=2 undecidable=0 failed_rate=2/3
+  bucket C2 zero: n=1 held=1 failed=0 held_rate=1
+  bucket C2 small: n=0 held=0 failed=0 held_rate=n/a
+  bucket C2 large: n=2 held=0 failed=2 held_rate=0
+caretaker C3 predictions=1 held=1 failed=0 undecidable=0 failed_rate=0
+  bucket C3 zero: n=0 held=0 failed=0 held_rate=n/a
+  bucket C3 small: n=0 held=0 failed=0 held_rate=n/a
+  bucket C3 large: n=1 held=1 failed=0 held_rate=1
+method_review_for=C2 (review of the prediction method, not of the person)

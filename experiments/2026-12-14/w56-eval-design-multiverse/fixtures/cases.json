@@ -1,0 +1,861 @@
+{
+ "beh_json_order_reversed_b.json": {
+  "exit": 1,
+  "stdout": [
+   "ESCALATE fragile",
+   "baseline=B cells=96 measured=95 unmeasured=0",
+   "grid_flips=42/95 flip_rate=42/95",
+   "reversals=10/95",
+   "sweep_flips=1/7",
+   "interaction=false",
+   "most_fragile=format",
+   "most_fragile_ties=format",
+   "dim format sweep=1/1 pairs=42/48 skipped=0 pair_rate=7/8",
+   "dim scale sweep=0/2 pairs=6/96 skipped=0 pair_rate=1/16",
+   "dim threshold sweep=0/1 pairs=6/48 skipped=0 pair_rate=1/8",
+   "dim order sweep=0/1 pairs=12/48 skipped=0 pair_rate=1/4",
+   "dim sample_n sweep=0/1 pairs=12/48 skipped=0 pair_rate=1/4",
+   "dim rule sweep=0/1 pairs=6/48 skipped=0 pair_rate=1/8"
+  ]
+ },
+ "beh_odd_first_order.json": {
+  "exit": 1,
+  "stdout": [
+   "ESCALATE fragile",
+   "baseline=A cells=4 measured=3 unmeasured=0",
+   "grid_flips=1/3 flip_rate=1/3",
+   "reversals=0/3",
+   "sweep_flips=1/2",
+   "interaction=false",
+   "most_fragile=order",
+   "most_fragile_ties=order,sample_n",
+   "dim format sweep=0/0 pairs=0/0 skipped=0 pair_rate=n/a",
+   "dim scale sweep=0/0 pairs=0/0 skipped=0 pair_rate=n/a",
+   "dim threshold sweep=0/0 pairs=0/0 skipped=0 pair_rate=n/a",
+   "dim order sweep=1/1 pairs=1/2 skipped=0 pair_rate=1/2",
+   "dim sample_n sweep=0/1 pairs=1/2 skipped=0 pair_rate=1/2",
+   "dim rule sweep=0/0 pairs=0/0 skipped=0 pair_rate=n/a"
+  ]
+ },
+ "beh_sample_first_n.json": {
+  "exit": 1,
+  "stdout": [
+   "ESCALATE fragile",
+   "baseline=A cells=2 measured=1 unmeasured=0",
+   "grid_flips=1/1 flip_rate=1",
+   "reversals=1/1",
+   "sweep_flips=1/1",
+   "interaction=false",
+   "most_fragile=order",
+   "most_fragile_ties=order",
+   "dim format sweep=0/0 pairs=0/0 skipped=0 pair_rate=n/a",
+   "dim scale sweep=0/0 pairs=0/0 skipped=0 pair_rate=n/a",
+   "dim threshold sweep=0/0 pairs=0/0 skipped=0 pair_rate=n/a",
+   "dim order sweep=1/1 pairs=1/1 skipped=0 pair_rate=1",
+   "dim sample_n sweep=0/0 pairs=0/0 skipped=0 pair_rate=n/a",
+   "dim rule sweep=0/0 pairs=0/0 skipped=0 pair_rate=n/a"
+  ]
+ },
+ "beh_single_level_dim.json": {
+  "exit": 1,
+  "stdout": [
+   "ESCALATE fragile",
+   "baseline=B cells=48 measured=47 unmeasured=0",
+   "grid_flips=18/47 flip_rate=18/47",
+   "reversals=4/47",
+   "sweep_flips=1/6",
+   "interaction=false",
+   "most_fragile=format",
+   "most_fragile_ties=format",
+   "dim format sweep=1/1 pairs=18/24 skipped=0 pair_rate=3/4",
+   "dim scale sweep=0/2 pairs=6/48 skipped=0 pair_rate=1/8",
+   "dim threshold sweep=0/1 pairs=6/24 skipped=0 pair_rate=1/4",
+   "dim order sweep=0/1 pairs=6/24 skipped=0 pair_rate=1/4",
+   "dim sample_n sweep=0/1 pairs=6/24 skipped=0 pair_rate=1/4",
+   "dim rule sweep=0/0 pairs=0/0 skipped=0 pair_rate=n/a"
+  ]
+ },
+ "beh_unmeasured_not_flip.json": {
+  "exit": 1,
+  "stdout": [
+   "HOLD unmeasured_cells",
+   "baseline=TIE cells=96 measured=47 unmeasured=48",
+   "grid_flips=0/47 flip_rate=0",
+   "reversals=n/a",
+   "sweep_flips=0/7",
+   "interaction=n/a",
+   "most_fragile=none",
+   "most_fragile_ties=none",
+   "dim format sweep=0/1 pairs=0/24 skipped=24 pair_rate=0",
+   "dim scale sweep=0/2 pairs=0/48 skipped=48 pair_rate=0",
+   "dim threshold sweep=0/1 pairs=0/24 skipped=24 pair_rate=0",
+   "dim order sweep=0/1 pairs=0/24 skipped=24 pair_rate=0",
+   "dim sample_n sweep=0/1 pairs=0/24 skipped=24 pair_rate=0",
+   "dim rule sweep=0/1 pairs=0/0 skipped=48 pair_rate=n/a"
+  ]
+ },
+ "bnd_escalate_eq_c_16_95.json": {
+  "exit": 1,
+  "stdout": [
+   "ESCALATE fragile",
+   "baseline=A cells=96 measured=95 unmeasured=0",
+   "grid_flips=16/95 flip_rate=16/95",
+   "reversals=0/95",
+   "sweep_flips=0/7",
+   "interaction=true",
+   "most_fragile=format",
+   "most_fragile_ties=format,rule",
+   "dim format sweep=0/1 pairs=16/48 skipped=0 pair_rate=1/3",
+   "dim scale sweep=0/2 pairs=16/96 skipped=0 pair_rate=1/6",
+   "dim threshold sweep=0/1 pairs=0/48 skipped=0 pair_rate=0",
+   "dim order sweep=0/1 pairs=0/48 skipped=0 pair_rate=0",
+   "dim sample_n sweep=0/1 pairs=0/48 skipped=0 pair_rate=0",
+   "dim rule sweep=0/1 pairs=16/48 skipped=0 pair_rate=1/3"
+  ]
+ },
+ "bnd_escalate_eq_c_1_6.json": {
+  "exit": 1,
+  "stdout": [
+   "ESCALATE fragile",
+   "baseline=A cells=96 measured=95 unmeasured=0",
+   "grid_flips=16/95 flip_rate=16/95",
+   "reversals=0/95",
+   "sweep_flips=0/7",
+   "interaction=true",
+   "most_fragile=format",
+   "most_fragile_ties=format,rule",
+   "dim format sweep=0/1 pairs=16/48 skipped=0 pair_rate=1/3",
+   "dim scale sweep=0/2 pairs=16/96 skipped=0 pair_rate=1/6",
+   "dim threshold sweep=0/1 pairs=0/48 skipped=0 pair_rate=0",
+   "dim order sweep=0/1 pairs=0/48 skipped=0 pair_rate=0",
+   "dim sample_n sweep=0/1 pairs=0/48 skipped=0 pair_rate=0",
+   "dim rule sweep=0/1 pairs=16/48 skipped=0 pair_rate=1/3"
+  ]
+ },
+ "bnd_healthy_eq_c_16_95.json": {
+  "exit": 0,
+  "stdout": [
+   "HEALTHY robust",
+   "baseline=A cells=96 measured=95 unmeasured=0",
+   "grid_flips=16/95 flip_rate=16/95",
+   "reversals=0/95",
+   "sweep_flips=0/7",
+   "interaction=true",
+   "most_fragile=format",
+   "most_fragile_ties=format,rule",
+   "dim format sweep=0/1 pairs=16/48 skipped=0 pair_rate=1/3",
+   "dim scale sweep=0/2 pairs=16/96 skipped=0 pair_rate=1/6",
+   "dim threshold sweep=0/1 pairs=0/48 skipped=0 pair_rate=0",
+   "dim order sweep=0/1 pairs=0/48 skipped=0 pair_rate=0",
+   "dim sample_n sweep=0/1 pairs=0/48 skipped=0 pair_rate=0",
+   "dim rule sweep=0/1 pairs=16/48 skipped=0 pair_rate=1/3"
+  ]
+ },
+ "bnd_ratio_eq_floor.json": {
+  "exit": 1,
+  "stdout": [
+   "ESCALATE fragile",
+   "baseline=TIE cells=2 measured=1 unmeasured=0",
+   "grid_flips=1/1 flip_rate=1",
+   "reversals=n/a",
+   "sweep_flips=1/1",
+   "interaction=false",
+   "most_fragile=rule",
+   "most_fragile_ties=rule",
+   "dim format sweep=0/0 pairs=0/0 skipped=0 pair_rate=n/a",
+   "dim scale sweep=0/0 pairs=0/0 skipped=0 pair_rate=n/a",
+   "dim threshold sweep=0/0 pairs=0/0 skipped=0 pair_rate=n/a",
+   "dim order sweep=0/0 pairs=0/0 skipped=0 pair_rate=n/a",
+   "dim sample_n sweep=0/0 pairs=0/0 skipped=0 pair_rate=n/a",
+   "dim rule sweep=1/1 pairs=1/1 skipped=0 pair_rate=1"
+  ]
+ },
+ "d10_healthy_with_sweep_flip.json": {
+  "exit": 0,
+  "stdout": [
+   "HEALTHY robust",
+   "baseline=A cells=96 measured=95 unmeasured=0",
+   "grid_flips=28/95 flip_rate=28/95",
+   "reversals=0/95",
+   "sweep_flips=1/7",
+   "interaction=false",
+   "most_fragile=rule",
+   "most_fragile_ties=rule",
+   "dim format sweep=0/1 pairs=4/48 skipped=0 pair_rate=1/12",
+   "dim scale sweep=0/2 pairs=32/96 skipped=0 pair_rate=1/3",
+   "dim threshold sweep=0/1 pairs=0/48 skipped=0 pair_rate=0",
+   "dim order sweep=0/1 pairs=0/48 skipped=0 pair_rate=0",
+   "dim sample_n sweep=0/1 pairs=4/48 skipped=0 pair_rate=1/12",
+   "dim rule sweep=1/1 pairs=28/48 skipped=0 pair_rate=7/12"
+  ]
+ },
+ "deny_bad_arm.json": {
+  "code": "bad_enum",
+  "exit": 2
+ },
+ "deny_bad_rule.json": {
+  "code": "bad_enum",
+  "exit": 2
+ },
+ "deny_badid.json": {
+  "code": "bad_id",
+  "exit": 2
+ },
+ "deny_bands_inverted.json": {
+  "code": "domain_error",
+  "exit": 2
+ },
+ "deny_big.json": {
+  "code": "input_too_large",
+  "exit": 2
+ },
+ "deny_big_bom.json": {
+  "code": "input_too_large",
+  "exit": 2
+ },
+ "deny_bom.json": {
+  "code": "bom_rejected",
+  "exit": 2
+ },
+ "deny_bool_sample_n.json": {
+  "code": "bad_type",
+  "exit": 2
+ },
+ "deny_bool_score.json": {
+  "code": "bad_type",
+  "exit": 2
+ },
+ "deny_brackets_in_string.json": {
+  "code": "bad_json",
+  "exit": 2
+ },
+ "deny_deep6.json": {
+  "code": "too_deep",
+  "exit": 2
+ },
+ "deny_dup_level.json": {
+  "code": "duplicate_id",
+  "exit": 2
+ },
+ "deny_dup_object_closes_before_nan.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "deny_dup_then_nan_same_object.json": {
+  "code": "non_finite",
+  "exit": 2
+ },
+ "deny_dup_then_negative_same_object.json": {
+  "code": "bad_number",
+  "exit": 2
+ },
+ "deny_dup_then_trailing_brace.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "deny_dupid.json": {
+  "code": "duplicate_id",
+  "exit": 2
+ },
+ "deny_empty.json": {
+  "code": "empty_input",
+  "exit": 2
+ },
+ "deny_five_digit_int.json": {
+  "code": "bad_number",
+  "exit": 2
+ },
+ "deny_float_score.json": {
+  "code": "bad_type",
+  "exit": 2
+ },
+ "deny_float_then_dup.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "deny_grid_4320.json": {
+  "code": "grid_too_large",
+  "exit": 2
+ },
+ "deny_grid_7776.json": {
+  "code": "grid_too_large",
+  "exit": 2
+ },
+ "deny_inner_list_type.json": {
+  "code": "bad_type",
+  "exit": 2
+ },
+ "deny_int_as_threshold.json": {
+  "code": "bad_type",
+  "exit": 2
+ },
+ "deny_lead0.json": {
+  "code": "bad_rational",
+  "exit": 2
+ },
+ "deny_leading_zero_int.json": {
+  "code": "bad_json",
+  "exit": 2
+ },
+ "deny_levels7.json": {
+  "code": "count_cap",
+  "exit": 2
+ },
+ "deny_low1_base_missing_and_bad_enum.json": {
+  "code": "unknown_ref",
+  "exit": 2
+ },
+ "deny_low1_dupid_and_bad_arm.json": {
+  "code": "duplicate_id",
+  "exit": 2
+ },
+ "deny_miss.json": {
+  "code": "missing_field",
+  "exit": 2
+ },
+ "deny_nan.json": {
+  "code": "non_finite",
+  "exit": 2
+ },
+ "deny_one_arm.json": {
+  "code": "domain_error",
+  "exit": 2
+ },
+ "deny_one_item.json": {
+  "code": "count_cap",
+  "exit": 2
+ },
+ "deny_onu.json": {
+  "code": "bad_on_unmeasured",
+  "exit": 2
+ },
+ "deny_sample_n9.json": {
+  "code": "domain_error",
+  "exit": 2
+ },
+ "deny_schema.json": {
+  "code": "bad_schema",
+  "exit": 2
+ },
+ "deny_schema_missing.json": {
+  "code": "bad_schema",
+  "exit": 2
+ },
+ "deny_score101.json": {
+  "code": "domain_error",
+  "exit": 2
+ },
+ "deny_space.json": {
+  "code": "bad_rational",
+  "exit": 2
+ },
+ "deny_str_scale.json": {
+  "code": "bad_type",
+  "exit": 2
+ },
+ "deny_top_bool.json": {
+  "code": "bad_schema",
+  "exit": 2
+ },
+ "deny_top_int.json": {
+  "code": "bad_schema",
+  "exit": 2
+ },
+ "deny_top_list.json": {
+  "code": "bad_schema",
+  "exit": 2
+ },
+ "deny_top_null.json": {
+  "code": "bad_schema",
+  "exit": 2
+ },
+ "deny_top_string.json": {
+  "code": "bad_schema",
+  "exit": 2
+ },
+ "deny_trailing.json": {
+  "code": "bad_json",
+  "exit": 2
+ },
+ "deny_unicode_digit.json": {
+  "code": "bad_rational",
+  "exit": 2
+ },
+ "deny_unk.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "deny_unknown_format.json": {
+  "code": "unknown_ref",
+  "exit": 2
+ },
+ "deny_utf8.json": {
+  "code": "bad_utf8",
+  "exit": 2
+ },
+ "deny_zeroden.json": {
+  "code": "bad_rational",
+  "exit": 2
+ },
+ "grid_3888_corner.json": {
+  "corner": 3888
+ },
+ "grid_4050_accepted.json": {
+  "exit": 0,
+  "stdout": [
+   "HEALTHY robust",
+   "baseline=TIE cells=4050 measured=4049 unmeasured=0",
+   "grid_flips=228/4049 flip_rate=228/4049",
+   "reversals=n/a",
+   "sweep_flips=1/19",
+   "interaction=false",
+   "most_fragile=format",
+   "most_fragile_ties=format",
+   "dim format sweep=0/2 pairs=396/4050 skipped=0 pair_rate=22/225",
+   "dim scale sweep=0/4 pairs=64/8100 skipped=0 pair_rate=16/2025",
+   "dim threshold sweep=0/4 pairs=774/8100 skipped=0 pair_rate=43/450",
+   "dim order sweep=0/2 pairs=289/4050 skipped=0 pair_rate=289/4050",
+   "dim sample_n sweep=1/5 pairs=626/10125 skipped=0 pair_rate=626/10125",
+   "dim rule sweep=0/2 pairs=360/4050 skipped=0 pair_rate=4/45"
+  ]
+ },
+ "hostile_dup_dims_crlf_forged.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_dims_esc.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_dims_format_crlf_forged.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_dims_format_esc.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_dims_format_lone_surrogate.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_dims_format_long_1000.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_dims_format_newline.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_dims_format_rtl.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_dims_format_u2028.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_dims_lone_surrogate.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_dims_long_1000.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_dims_newline.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_dims_rtl.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_dims_u2028.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_item0_crlf_forged.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_item0_esc.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_item0_lone_surrogate.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_item0_long_1000.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_item0_newline.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_item0_rtl.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_item0_u2028.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_top_crlf_forged.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_top_esc.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_top_lone_surrogate.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_top_long_1000.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_top_newline.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_top_rtl.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_dup_top_u2028.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "hostile_unknown_dims_crlf_forged.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_dims_esc.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_dims_format_crlf_forged.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_dims_format_esc.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_dims_format_lone_surrogate.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_dims_format_long_1000.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_dims_format_newline.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_dims_format_rtl.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_dims_format_u2028.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_dims_lone_surrogate.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_dims_long_1000.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_dims_newline.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_dims_rtl.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_dims_u2028.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_item0_crlf_forged.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_item0_esc.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_item0_lone_surrogate.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_item0_long_1000.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_item0_newline.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_item0_rtl.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_item0_u2028.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_top_crlf_forged.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_top_esc.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_top_lone_surrogate.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_top_long_1000.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_top_newline.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_top_rtl.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "hostile_unknown_top_u2028.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "mut_boundary.json": {
+  "exit": 1,
+  "stdout": [
+   "ESCALATE fragile",
+   "baseline=TIE cells=2 measured=1 unmeasured=0",
+   "grid_flips=1/1 flip_rate=1",
+   "reversals=n/a",
+   "sweep_flips=1/1",
+   "interaction=false",
+   "most_fragile=rule",
+   "most_fragile_ties=rule",
+   "dim format sweep=0/0 pairs=0/0 skipped=0 pair_rate=n/a",
+   "dim scale sweep=0/0 pairs=0/0 skipped=0 pair_rate=n/a",
+   "dim threshold sweep=0/0 pairs=0/0 skipped=0 pair_rate=n/a",
+   "dim order sweep=0/0 pairs=0/0 skipped=0 pair_rate=n/a",
+   "dim sample_n sweep=0/0 pairs=0/0 skipped=0 pair_rate=n/a",
+   "dim rule sweep=1/1 pairs=1/1 skipped=0 pair_rate=1"
+  ]
+ },
+ "prec_bytes_bom_vs_depth.json": {
+  "code": "bom_rejected",
+  "exit": 2
+ },
+ "prec_bytes_utf8_vs_depth.json": {
+  "code": "bad_utf8",
+  "exit": 2
+ },
+ "prec_counts_vs_identity.json": {
+  "code": "grid_too_large",
+  "exit": 2
+ },
+ "prec_depth_vs_parse.json": {
+  "code": "too_deep",
+  "exit": 2
+ },
+ "prec_domain_vs_arith.json": {
+  "budget": 3,
+  "code": "domain_error",
+  "exit": 2
+ },
+ "prec_identity_vs_policy.json": {
+  "code": "bad_enum",
+  "exit": 2
+ },
+ "prec_in_bytes_bom_vs_utf8.json": {
+  "code": "bom_rejected",
+  "exit": 2
+ },
+ "prec_in_counts_cap_vs_grid.json": {
+  "code": "count_cap",
+  "exit": 2
+ },
+ "prec_in_counts_empty_vs_cap.json": {
+  "code": "empty_input",
+  "exit": 2
+ },
+ "prec_in_identity_dup_vs_ref.json": {
+  "code": "duplicate_id",
+  "exit": 2
+ },
+ "prec_in_parse_nan_vs_badjson.json": {
+  "code": "non_finite",
+  "exit": 2
+ },
+ "prec_in_shape_missing_vs_type.json": {
+  "code": "missing_field",
+  "exit": 2
+ },
+ "prec_in_shape_schema_vs_unknown.json": {
+  "code": "bad_schema",
+  "exit": 2
+ },
+ "prec_in_shape_unknown_vs_missing.json": {
+  "code": "unknown_key",
+  "exit": 2
+ },
+ "prec_parse_vs_shape_badjson.json": {
+  "code": "bad_json",
+  "exit": 2
+ },
+ "prec_parse_vs_shape_dupkey.json": {
+  "code": "duplicate_key",
+  "exit": 2
+ },
+ "prec_policy_vs_domain.json": {
+  "code": "bad_on_unmeasured",
+  "exit": 2
+ },
+ "prec_shape_vs_syntax.json": {
+  "code": "bad_type",
+  "exit": 2
+ },
+ "prec_syntax_vs_counts.json": {
+  "code": "bad_id",
+  "exit": 2
+ },
+ "scen_a_robust.json": {
+  "exit": 0,
+  "stdout": [
+   "HEALTHY robust",
+   "baseline=A cells=96 measured=95 unmeasured=0",
+   "grid_flips=0/95 flip_rate=0",
+   "reversals=0/95",
+   "sweep_flips=0/7",
+   "interaction=false",
+   "most_fragile=none",
+   "most_fragile_ties=none",
+   "dim format sweep=0/1 pairs=0/48 skipped=0 pair_rate=0",
+   "dim scale sweep=0/2 pairs=0/96 skipped=0 pair_rate=0",
+   "dim threshold sweep=0/1 pairs=0/48 skipped=0 pair_rate=0",
+   "dim order sweep=0/1 pairs=0/48 skipped=0 pair_rate=0",
+   "dim sample_n sweep=0/1 pairs=0/48 skipped=0 pair_rate=0",
+   "dim rule sweep=0/1 pairs=0/48 skipped=0 pair_rate=0"
+  ]
+ },
+ "scen_b_fragile_one_dim.json": {
+  "exit": 1,
+  "stdout": [
+   "ESCALATE fragile",
+   "baseline=B cells=96 measured=95 unmeasured=0",
+   "grid_flips=42/95 flip_rate=42/95",
+   "reversals=10/95",
+   "sweep_flips=1/7",
+   "interaction=false",
+   "most_fragile=format",
+   "most_fragile_ties=format",
+   "dim format sweep=1/1 pairs=42/48 skipped=0 pair_rate=7/8",
+   "dim scale sweep=0/2 pairs=6/96 skipped=0 pair_rate=1/16",
+   "dim threshold sweep=0/1 pairs=6/48 skipped=0 pair_rate=1/8",
+   "dim order sweep=0/1 pairs=12/48 skipped=0 pair_rate=1/4",
+   "dim sample_n sweep=0/1 pairs=12/48 skipped=0 pair_rate=1/4",
+   "dim rule sweep=0/1 pairs=6/48 skipped=0 pair_rate=1/8"
+  ]
+ },
+ "scen_c_interaction_only.json": {
+  "exit": 1,
+  "stdout": [
+   "ESCALATE interaction_only",
+   "baseline=A cells=96 measured=95 unmeasured=0",
+   "grid_flips=16/95 flip_rate=16/95",
+   "reversals=0/95",
+   "sweep_flips=0/7",
+   "interaction=true",
+   "most_fragile=format",
+   "most_fragile_ties=format,rule",
+   "dim format sweep=0/1 pairs=16/48 skipped=0 pair_rate=1/3",
+   "dim scale sweep=0/2 pairs=16/96 skipped=0 pair_rate=1/6",
+   "dim threshold sweep=0/1 pairs=0/48 skipped=0 pair_rate=0",
+   "dim order sweep=0/1 pairs=0/48 skipped=0 pair_rate=0",
+   "dim sample_n sweep=0/1 pairs=0/48 skipped=0 pair_rate=0",
+   "dim rule sweep=0/1 pairs=16/48 skipped=0 pair_rate=1/3"
+  ]
+ },
+ "scen_d_unmeasured.json": {
+  "exit": 1,
+  "stdout": [
+   "HOLD baseline_unmeasured",
+   "baseline=UNMEASURED cells=96 measured=48 unmeasured=47",
+   "grid_flips=n/a flip_rate=n/a",
+   "reversals=n/a",
+   "sweep_flips=n/a",
+   "interaction=n/a",
+   "most_fragile=none",
+   "most_fragile_ties=none",
+   "dim format sweep=n/a pairs=0/24 skipped=24 pair_rate=0",
+   "dim scale sweep=n/a pairs=0/48 skipped=48 pair_rate=0",
+   "dim threshold sweep=n/a pairs=0/24 skipped=24 pair_rate=0",
+   "dim order sweep=n/a pairs=0/24 skipped=24 pair_rate=0",
+   "dim sample_n sweep=n/a pairs=0/24 skipped=24 pair_rate=0",
+   "dim rule sweep=n/a pairs=0/0 skipped=48 pair_rate=n/a"
+  ]
+ },
+ "scen_e_between_bands.json": {
+  "exit": 1,
+  "stdout": [
+   "HOLD between_bands",
+   "baseline=A cells=96 measured=95 unmeasured=0",
+   "grid_flips=28/95 flip_rate=28/95",
+   "reversals=0/95",
+   "sweep_flips=1/7",
+   "interaction=false",
+   "most_fragile=rule",
+   "most_fragile_ties=rule",
+   "dim format sweep=0/1 pairs=4/48 skipped=0 pair_rate=1/12",
+   "dim scale sweep=0/2 pairs=32/96 skipped=0 pair_rate=1/3",
+   "dim threshold sweep=0/1 pairs=0/48 skipped=0 pair_rate=0",
+   "dim order sweep=0/1 pairs=0/48 skipped=0 pair_rate=0",
+   "dim sample_n sweep=0/1 pairs=4/48 skipped=0 pair_rate=1/12",
+   "dim rule sweep=1/1 pairs=28/48 skipped=0 pair_rate=7/12"
+  ]
+ },
+ "walk_id_order_level_vs_rational_escalate.json": {
+  "code": "bad_id",
+  "exit": 2
+ },
+ "walk_missing_scale_base_vs_type_score.json": {
+  "code": "bad_type",
+  "exit": 2
+ },
+ "walk_rational_band_vs_id_item0.json": {
+  "code": "bad_id",
+  "exit": 2
+ },
+ "walk_rational_threshold_vs_id_formats1.json": {
+  "code": "bad_id",
+  "exit": 2
+ },
+ "walk_unknown_dims_vs_missing_band.json": {
+  "code": "missing_field",
+  "exit": 2
+ },
+ "walk_unknown_item1_vs_type_formats0.json": {
+  "code": "bad_type",
+  "exit": 2
+ }
+}

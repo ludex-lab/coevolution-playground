@@ -1,0 +1,158 @@
+{
+ "schema": "w57-batang/1",
+ "metrics": [
+  "calm",
+  "chores",
+  "visits"
+ ],
+ "records": [
+  {
+   "kind": "prediction",
+   "id": "p1",
+   "caretaker": "C2",
+   "tick": 9,
+   "intervention": "i1",
+   "metric": "calm",
+   "direction": "up",
+   "size": "1/10",
+   "tol": "1/20",
+   "start": 10,
+   "end": 20,
+   "falsifier": "outside_band",
+   "prev_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  {
+   "kind": "intervention",
+   "id": "i1",
+   "caretaker": "C2",
+   "tick": 10,
+   "prev_sha256": "d548442fb82fb6b3e5b6bb6b94b11a77d1990816edde181fc3877aee3ee429f2"
+  },
+  {
+   "kind": "prediction",
+   "id": "p2",
+   "caretaker": "C3",
+   "tick": 9,
+   "intervention": "i2",
+   "metric": "chores",
+   "direction": "flat",
+   "size": "0",
+   "tol": "0",
+   "start": 10,
+   "end": 20,
+   "falsifier": "outside_band",
+   "prev_sha256": "5fa93110c1205c9656adb60027a5abfdd3ae80f8c3f9975110d19d70c155b989"
+  },
+  {
+   "kind": "intervention",
+   "id": "i2",
+   "caretaker": "C3",
+   "tick": 10,
+   "prev_sha256": "2c45b7adeb5e0a3e23f32aeb5b87cd90989c5bad2e922c9707b5b095331d6860"
+  },
+  {
+   "kind": "prediction",
+   "id": "p3",
+   "caretaker": "C1",
+   "tick": 9,
+   "intervention": "i3",
+   "metric": "visits",
+   "direction": "up",
+   "size": "1",
+   "tol": "0",
+   "start": 10,
+   "end": 20,
+   "falsifier": "wrong_sign",
+   "prev_sha256": "bff0c0ba3fae3da0a6cf712957bdaf0dfef10f72debc536d91487ab95d91cf7d"
+  },
+  {
+   "kind": "intervention",
+   "id": "i3",
+   "caretaker": "C1",
+   "tick": 10,
+   "prev_sha256": "fcf833aabd651f14f93d62ed27e4727748f02a12a4c1c1872337d99656530b42"
+  },
+  {
+   "kind": "prediction",
+   "id": "p4",
+   "caretaker": "C2",
+   "tick": 19,
+   "intervention": "i4",
+   "metric": "calm",
+   "direction": "up",
+   "size": "1/2",
+   "tol": "1/20",
+   "start": 20,
+   "end": 30,
+   "falsifier": "outside_band",
+   "prev_sha256": "a1fc3a4ce6fc3e0c49b8f9261eb5c34f91eafd8c58e4e8ac8d28a1e50e2b820e"
+  },
+  {
+   "kind": "intervention",
+   "id": "i4",
+   "caretaker": "C2",
+   "tick": 20,
+   "prev_sha256": "b6edd5f6aede0c07570585f4aaeb3e11838b3c9d09e4c46a699bca883e1d84e2"
+  }
+ ],
+ "observations": [
+  {
+   "metric": "calm",
+   "tick": 10,
+   "value": "1/2"
+  },
+  {
+   "metric": "calm",
+   "tick": 20,
+   "value": "3/5"
+  },
+  {
+   "metric": "calm",
+   "tick": 30,
+   "value": "7/10"
+  },
+  {
+   "metric": "chores",
+   "tick": 10,
+   "value": "2"
+  },
+  {
+   "metric": "chores",
+   "tick": 20,
+   "value": "2"
+  },
+  {
+   "metric": "chores",
+   "tick": 30,
+   "value": "9/5"
+  },
+  {
+   "metric": "visits",
+   "tick": 10,
+   "value": "4"
+  },
+  {
+   "metric": "visits",
+   "tick": 20,
+   "value": "5"
+  },
+  {
+   "metric": "visits",
+   "tick": 30,
+   "value": "5"
+  }
+ ],
+ "params": {
+  "caretakers": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "now": 100,
+  "expiry_tick": 200,
+  "small_max": "1/10",
+  "failed_band": "1/2",
+  "on_unmeasured": "HOLD",
+  "on_expiry": "HOLD"
+ }
+}

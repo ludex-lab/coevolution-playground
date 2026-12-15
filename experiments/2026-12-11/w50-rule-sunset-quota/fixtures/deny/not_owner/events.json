@@ -1,0 +1,12 @@
+{
+ "events": [
+  {
+   "day": 1,
+   "seq": 1,
+   "agent": "a2",
+   "op": "renew",
+   "rule_id": "r1",
+   "actions_spent": 1
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"required_channels": ["msg", "photo", "txn"], "target_clue_count": NaN, "tell_rule": "no_single_item_solves_or_fixes_slot"}

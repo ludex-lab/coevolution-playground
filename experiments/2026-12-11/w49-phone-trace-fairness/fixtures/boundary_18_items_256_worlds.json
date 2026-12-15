@@ -1,0 +1,334 @@
+{
+  "title": "Boundary: 18 items, 256 worlds",
+  "slots": {
+    "q_a": [
+      "a1",
+      "a2",
+      "a3",
+      "a4"
+    ],
+    "q_b": [
+      "b1",
+      "b2",
+      "b3",
+      "b4"
+    ],
+    "q_c": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+    ],
+    "q_d": [
+      "d1",
+      "d2",
+      "d3",
+      "d4"
+    ]
+  },
+  "answer": {
+    "q_a": "a4",
+    "q_b": "b4",
+    "q_c": "c4",
+    "q_d": "d4"
+  },
+  "items": [
+    {
+      "id": "m01",
+      "channel": "msg",
+      "time": "08:00",
+      "text": "Core message.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_a": [
+              "a1",
+              "a2"
+            ],
+            "q_b": [
+              "b1",
+              "b2"
+            ],
+            "q_c": [
+              "c1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p01",
+      "channel": "photo",
+      "time": "08:10",
+      "text": "Core photo.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_a": [
+              "a3"
+            ],
+            "q_b": [
+              "b3"
+            ],
+            "q_c": [
+              "c2",
+              "c3"
+            ],
+            "q_d": [
+              "d1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "t01",
+      "channel": "txn",
+      "time": "08:20",
+      "text": "Core receipt.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_d": [
+              "d2",
+              "d3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m02",
+      "channel": "msg",
+      "time": "09:00",
+      "text": "Decoy trace.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_a": [
+              "a2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p02",
+      "channel": "photo",
+      "time": "09:07",
+      "text": "Decoy trace.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_b": [
+              "b1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "channel": "txn",
+      "time": "09:14",
+      "text": "Decoy trace.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_c": [
+              "c1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m03",
+      "channel": "msg",
+      "time": "09:21",
+      "text": "Decoy trace.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_a": [
+              "a3"
+            ],
+            "q_b": [
+              "b2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p03",
+      "channel": "photo",
+      "time": "09:28",
+      "text": "Decoy trace.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_c": [
+              "c2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "channel": "txn",
+      "time": "09:35",
+      "text": "Decoy trace.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_b": [
+              "b3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m04",
+      "channel": "msg",
+      "time": "10:42",
+      "text": "Decoy trace.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_a": [
+              "a2",
+              "a3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p04",
+      "channel": "photo",
+      "time": "10:49",
+      "text": "Decoy trace.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_c": [
+              "c3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "channel": "txn",
+      "time": "10:56",
+      "text": "Decoy trace.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_d": [
+              "d3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m05",
+      "channel": "msg",
+      "time": "10:03",
+      "text": "Decoy trace.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_b": [
+              "b2",
+              "b3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p05",
+      "channel": "photo",
+      "time": "10:10",
+      "text": "Decoy trace.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_a": [
+              "a3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "channel": "txn",
+      "time": "10:17",
+      "text": "Decoy trace.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_d": [
+              "d3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m06",
+      "channel": "msg",
+      "time": "11:24",
+      "text": "Decoy trace.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_c": [
+              "c2"
+            ],
+            "q_b": [
+              "b1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p06",
+      "channel": "photo",
+      "time": "11:31",
+      "text": "Decoy trace.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_a": [
+              "a2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "channel": "txn",
+      "time": "11:38",
+      "text": "Decoy trace.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_b": [
+              "b3"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

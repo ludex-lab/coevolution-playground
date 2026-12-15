@@ -1,0 +1,197 @@
+{
+  "title": "The phone left on the ferry bench",
+  "slots": {
+    "q_person": [
+      "Ansel",
+      "Brin",
+      "Corra",
+      "Dovik"
+    ],
+    "q_place": [
+      "pier",
+      "bakery",
+      "rooftop",
+      "boathouse"
+    ],
+    "q_object": [
+      "umbrella",
+      "notebook",
+      "lantern"
+    ]
+  },
+  "answer": {
+    "q_person": "Dovik",
+    "q_place": "boathouse",
+    "q_object": "lantern"
+  },
+  "items": [
+    {
+      "id": "m1",
+      "channel": "msg",
+      "time": "18:05",
+      "text": "Ansel: Can't see you tonight, I'm on the late ferry shift. The pier is fenced off for repairs and the bakery shut at five. Your umbrella is still in my car.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_person": [
+              "Ansel"
+            ],
+            "q_place": [
+              "pier",
+              "bakery"
+            ],
+            "q_object": [
+              "umbrella"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "channel": "msg",
+      "time": "18:20",
+      "text": "Brin: Quiz night starts at seven, I'll be there till they throw us out.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_person": [
+              "Brin"
+            ]
+          }
+        },
+        {
+          "if": {
+            "time_after": "19:40"
+          },
+          "eliminate": {
+            "q_person": [
+              "Corra"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "channel": "msg",
+      "time": "18:47",
+      "text": "Group chat, neighbours: the bakery is closed for the week, and the umbrella from the lost box has been claimed.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_place": [
+              "bakery"
+            ],
+            "q_object": [
+              "umbrella"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "channel": "photo",
+      "time": "19:10",
+      "text": "Caption: Brin and Corra at the quiz table across town, 19:10. Behind the window the rooftop terrace is dark and roped off.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_person": [
+              "Brin",
+              "Corra"
+            ],
+            "q_place": [
+              "rooftop"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "channel": "photo",
+      "time": "18:40",
+      "text": "Caption: Ansel in a hi-vis vest on the ferry deck, waving.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_person": [
+              "Ansel"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "channel": "photo",
+      "time": "17:55",
+      "text": "Caption: the bakery shutters down, an umbrella hooked on the door handle with a 'found' tag.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_place": [
+              "bakery"
+            ],
+            "q_object": [
+              "umbrella"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "t1",
+      "channel": "txn",
+      "time": "20:30",
+      "text": "Card payment 20:30 at the ferry kiosk, paid by Ansel. Memo on the row before it: 'notebook dropped back at the shop, refund 0.00'.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_object": [
+              "notebook"
+            ],
+            "q_person": [
+              "Ansel"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "channel": "txn",
+      "time": "19:02",
+      "text": "Transfer received from Corra: quiz night entry fee, 19:02.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_person": [
+              "Corra"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "channel": "txn",
+      "time": "21:15",
+      "text": "Two rows: Brin's bar tab at the quiz venue, 21:15; a refund from the bakery marked 'closed today'.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_person": [
+              "Brin"
+            ],
+            "q_place": [
+              "bakery"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

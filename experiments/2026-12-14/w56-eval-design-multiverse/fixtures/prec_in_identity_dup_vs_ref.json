@@ -1,0 +1,188 @@
+{
+ "schema": "w56-multiverse/1",
+ "formats": [
+  "f1",
+  "f2"
+ ],
+ "items": [
+  {
+   "id": "a00",
+   "arm": "a",
+   "scores": [
+    73,
+    81
+   ]
+  },
+  {
+   "id": "a01",
+   "arm": "a",
+   "scores": [
+    81,
+    65
+   ]
+  },
+  {
+   "id": "a02",
+   "arm": "a",
+   "scores": [
+    76,
+    81
+   ]
+  },
+  {
+   "id": "a03",
+   "arm": "a",
+   "scores": [
+    78,
+    81
+   ]
+  },
+  {
+   "id": "a04",
+   "arm": "a",
+   "scores": [
+    70,
+    67
+   ]
+  },
+  {
+   "id": "a05",
+   "arm": "a",
+   "scores": [
+    82,
+    88
+   ]
+  },
+  {
+   "id": "a06",
+   "arm": "a",
+   "scores": [
+    82,
+    91
+   ]
+  },
+  {
+   "id": "a07",
+   "arm": "a",
+   "scores": [
+    75,
+    78
+   ]
+  },
+  {
+   "id": "b00",
+   "arm": "b",
+   "scores": [
+    52,
+    50
+   ]
+  },
+  {
+   "id": "b01",
+   "arm": "b",
+   "scores": [
+    52,
+    48
+   ]
+  },
+  {
+   "id": "b02",
+   "arm": "b",
+   "scores": [
+    45,
+    45
+   ]
+  },
+  {
+   "id": "b03",
+   "arm": "b",
+   "scores": [
+    42,
+    52
+   ]
+  },
+  {
+   "id": "b04",
+   "arm": "b",
+   "scores": [
+    55,
+    55
+   ]
+  },
+  {
+   "id": "b05",
+   "arm": "b",
+   "scores": [
+    53,
+    51
+   ]
+  },
+  {
+   "id": "b06",
+   "arm": "b",
+   "scores": [
+    48,
+    47
+   ]
+  },
+  {
+   "id": "b07",
+   "arm": "b",
+   "scores": [
+    53,
+    54
+   ]
+  }
+ ],
+ "dims": {
+  "format": {
+   "levels": [
+    "f1",
+    "f1",
+    "f9"
+   ],
+   "base": "f1"
+  },
+  "scale": {
+   "levels": [
+    100,
+    10,
+    4
+   ],
+   "base": 100
+  },
+  "threshold": {
+   "levels": [
+    "1/2",
+    "3/5"
+   ],
+   "base": "1/2"
+  },
+  "order": {
+   "levels": [
+    "asc",
+    "desc"
+   ],
+   "base": "asc"
+  },
+  "sample_n": {
+   "levels": [
+    8,
+    6
+   ],
+   "base": 8
+  },
+  "rule": {
+   "levels": [
+    "rate_gap",
+    "mean_gap"
+   ],
+   "base": "rate_gap"
+  }
+ },
+ "band": "1/10",
+ "ratio_floor": "4/5",
+ "healthy_max": "1/10",
+ "escalate_min": "1/3",
+ "on_unmeasured": "HOLD"
+}

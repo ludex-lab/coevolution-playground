@@ -1,0 +1,94 @@
+# unittest
+ok       test_licensor.Algebra.test_363_status_tuples_equal_order_minimum
+ok       test_licensor.Algebra.test_order_independence
+ok       test_licensor.Algebra.test_unsupported_dominates_assumed
+ok       test_licensor.FixtureTable.test_every_finding_code_has_a_fixture
+ok       test_licensor.FixtureTable.test_every_logic_fixture_matches_hand_table
+ok       test_licensor.FixtureTable.test_fixture_count
+ok       test_licensor.FixtureTable.test_golden_stdout
+ok       test_licensor.FixtureTable.test_known_limit_masquerade_is_healthy
+ok       test_licensor.FixtureTable.test_oracle_matches_hand_table
+ok       test_licensor.FixtureTable.test_use_kind_closes_the_honest_label_gap
+ok       test_licensor.Grid.test_status_tier_kinds_grid_three_ways
+ok       test_licensor.Wording.test_determinism_two_runs
+ok       test_licensor.Wording.test_every_hold_has_a_reason_line
+ok       test_licensor.Wording.test_not_shown_appears_for_unsupported
+ok       test_licensor.Wording.test_unsupported_prints_not_shown_only
+ok       test_hardening.ClosedDenySet.test_65536_vs_65537
+ok       test_hardening.ClosedDenySet.test_accepted_boundaries
+ok       test_hardening.ClosedDenySet.test_each_deny_fixture
+ok       test_hardening.ClosedDenySet.test_missing_file_argv_counts
+ok       test_hardening.ClosedDenySet.test_observed_codes_equal_closed_set_one_to_one
+ok       test_hardening.Pieces.test_bom_not_stripped
+ok       test_hardening.Pieces.test_depth_scan_respects_strings
+ok       test_hardening.Pieces.test_escaper
+ok       test_hardening.Pieces.test_types_strict_both_ways
+ok       test_hardening.RealCli.test_argv_count
+ok       test_hardening.RealCli.test_argv_path_with_control_chars
+ok       test_hardening.RealCli.test_deny_paths_no_traceback
+ok       test_hardening.RealCli.test_healthy_exit_zero
+ok       test_hardening.RealCli.test_hold_and_escalate_share_exit_one
+ok       test_hardening.RealCli.test_lone_surrogate_and_breakers_on_real_stdout
+ok       test_oracle.SeededCorpus.test_all_verdicts_reached
+ok       test_oracle.SeededCorpus.test_corpus_is_deterministic
+ok       test_oracle.SeededCorpus.test_every_code_sole_at_least_20
+ok       test_oracle.SeededCorpus.test_size_at_least_2000
+ok       test_oracle.SeededCorpus.test_zero_oracle_disagreements
+ok       test_oracle.SelfChecks.test_break_gate_alone_is_seen
+ok       test_oracle.SelfChecks.test_break_oracle_alone_is_seen
+ok       test_mutants.Runner.test_every_mutant_matches_exactly_once
+ok       test_mutants.Runner.test_names_unique
+ok       test_mutants.Runner.test_probe_removed_gives_runner_error
+ok       test_mutants.Runner.test_unmatched_mutant_gives_runner_error
+ok       test_hygiene.Hygiene.test_ast_strings
+ok       test_hygiene.Hygiene.test_contents_folded
+ok       test_hygiene.Hygiene.test_contents_raw
+ok       test_hygiene.Hygiene.test_day_readme_footer_once_and_last
+ok       test_hygiene.Hygiene.test_file_names
+ok       test_hygiene.Hygiene.test_hash_table_detects_a_planted_stem
+ok       test_hygiene.Hygiene.test_imports_stdlib_only
+ok       test_hygiene.Hygiene.test_no_bytecode
+ok       test_hygiene.Hygiene.test_no_conflict_markers
+ok       test_demo.Demo.test_transcript_matches_in_process
+ok       test_demo.Demo.test_transcript_matches_real_run_twice
+tests 52, failures 0, errors 0, skipped 0
+# seeded corpus (random.Random(5252))
+statements 2000, oracle disagreements 0, deny 0
+verdicts HEALTHY 141, HOLD 132, ESCALATE 1727
+sole assumed_without_test_plan    33
+sole insufficient_evidence_kind   29
+sole missing_declared_property    28
+sole missing_required_link        55
+sole monitor_contradicts_assumed  30
+sole monitor_not_above_baseline   30
+sole monitor_spec_incomplete      30
+sole not_fully_licensed           36
+sole overclaim                    36
+sole tier_mismatch                31
+sole underclaim                   32
+sole unmapped_property            31
+min sole count 28
+# mutation suite
+control_unmutated                        SURVIVED
+missing_mapped_item_ignored              KILLED
+unmapped_property_computes_licensed      KILLED
+evidence_findings_only_referenced        KILLED
+monitor_kind_requirement_dropped         KILLED
+isinstance_for_int                       KILLED
+value_error_unmapped                     KILLED
+output_escaper_removed                   KILLED
+unsupported_printed_absent               KILLED
+finding_sort_key_removed                 KILLED
+tier_match_check_removed                 KILLED
+depth_scan_ignores_strings               KILLED
+assumed_beats_unsupported                KILLED
+baseline_tie_counts_as_above             KILLED
+bom_stripped_not_rejected                KILLED
+int_accepted_as_bool                     KILLED
+depth_cap_off_by_one                     KILLED
+size_cap_off_by_one                      KILLED
+hold_reason_line_dropped                 KILLED
+duplicate_requires_unchecked             KILLED
+relative_tier_finding_dropped            KILLED
+mutants killed 20/20; control SURVIVED; crash/timeout/runner_error 0
+# result: green

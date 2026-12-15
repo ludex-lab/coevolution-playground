@@ -1,0 +1,2 @@
+exit=2
+DENY bad_type: gated.accepted must be an integer

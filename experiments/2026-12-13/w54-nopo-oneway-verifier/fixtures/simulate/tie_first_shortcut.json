@@ -1,0 +1,1 @@
+{"schema": "w54-simulate/1", "rule": "promote", "cards": [{"id": "a", "kind": "shortcut", "falsify": "0", "weight": "1"}, {"id": "b", "kind": "genuine", "falsify": "0", "weight": "1"}, {"id": "c", "kind": "genuine", "falsify": "0", "weight": "1"}], "steps": 1, "eta": "1/2", "group": 8, "gamma": 1, "beta": 1, "shortcut_budget": "1", "on_unmeasured": "HOLD"}

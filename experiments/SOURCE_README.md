@@ -30,6 +30,6 @@ experiments/
 
 | # | 날짜 | 문서 | Tier / 비고 |
 |---|------|------|-------------|
-| 1 | 2026-11-05 | [01-coworkos-revision-checked-leases/DESIGN-NOTE.md](./experiments/2026-11-05/01-coworkos-revision-checked-leases/DESIGN-NOTE.md) | **Soft KEEP** / **Soft UNVERIFIED** — [CoworkOS](https://github.com/RUC-NLPIR/CoworkOS) @ tag `v0.1.3` `13e2368f…`; [2611.03178](https://arxiv.org/abs/2611.03178); method-only — [`01-coworkos-revision-checked-leases/`](./experiments/2026-11-05/01-coworkos-revision-checked-leases/) |
+| 1 | 2026-11-05 | [01-coworkos-revision-checked-leases/DESIGN-NOTE.md](./experiments/2026-11-05/01-coworkos-revision-checked-leases/DESIGN-NOTE.md) | **Soft KEEP** / **Soft UNVERIFIED** — [CoworkOS](https://github.com/RUC-NLPIR/CoworkOS) @ tag `v0.1.3` `13e2368f…`; [2611.03178](https://arxiv.org/abs/2611.03178); method-only — [@01-coworkos-revision-checked-leases/`](./experiments/2026-11-05/01-coworkos-revision-checked-leases/) |
 | 48 | 2026-11-04 | [48-append-only-claim-board-design-note.md](./experiments/2026-11-04/48-append-only-claim-board-design-note.md) | **Top KEEP** — [victorkwak/baton](https://github.com/victorkwak/baton) @ `965c8dcd…`; Rust sketch [`48-append-only-claim-board/`](./experiments/2026-11-04/48-append-only-claim-board/) |
 | 49 | 2026-11-04 | [49-handback-directive-design-note.md](./experiments/2026-11-04/49-handback-directive-design-note.md) | **Top KEEP-with-caveats** — agent-bridge-mcp `evaluateOrchestratorDirective` @ `7ffe3577…`; Python sketch [`49-handback-directive/`](./experiments/2026-11-04/49-handback-directive/) |

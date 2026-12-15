@@ -1,0 +1,2 @@
+exit=2
+DENY bad_type: gated.n must be an integer

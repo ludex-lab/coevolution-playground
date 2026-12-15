@@ -1,0 +1,16 @@
+exit=1
+case estimand=item_fixed K=3 K_cal=3 gold_design=random_subsample attested=true on_expiry=HOLD on_unmeasured=HOLD
+calibration judge_id=toy-judge-a gold_source=hand-labelled sample of the same gated items calibrated_on=2026-12-10
+thresholds j_floor=0.500000 exact=1/2 min_per_class=30 slip_tolerance=0.050000 exact=1/20 z2=3.8416
+gated accepted=7686 n=10000 r=0.768600 exact=3843/5000 (unit: rate)
+gold n_gold=1000 n1=600 n0=400 x1=394 x0=374 classes=ok
+gate q1_hat=0.656667 q0_hat=0.935000 (unit: rate)
+J J_hat=-0.278333 exact=-167/600 ci95=[-0.323594, -0.233073] (Agresti-Coull, unit: rate difference) J_lb_vs_floor=below
+gold_mean y_bar=0.600000 se=0.015465 (unit: rate)
+ppi_tuned theta=0.600000 raw=+0.600000 lambda=0.000000 (our reconstruction, UNVERIFIED against arXiv 2311.01453)
+ppi_classic theta=0.600600 raw=+0.600600 (lambda=1, comparison only)
+rg suppressed (needs classes ok, K_cal=K and J lower 95% bound >= j_floor)
+slip source=gold_mean r-pi_hat=+0.168600 |r-pi_hat|=0.168600 exact=843/5000 tol-|r-pi_hat| exact=-593/5000 point_within_tol=no ci_test=exceeds (unit: rate)
+finding ESCALATE inverted_gate: J upper 95% bound < 0 (J_hat=-0.278333 exact=-167/600)
+finding HOLD gold_mean_disagrees: inflated by +0.168600 vs gold_mean; gold-only evidence, gate not fit to correct (unit: rate)
+verdict ESCALATE inverted_gate

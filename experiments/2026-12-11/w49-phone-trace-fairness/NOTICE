@@ -1,0 +1,26 @@
+NOTICE: w49-phone-trace-fairness
+
+Source of the idea (idea only):
+  매일경제 (MK), "몰입도 최고"… 인터페이스 게임 뜬다
+  Byline: 최근도 기자
+  Published (입력): 2026.12.08 17:39 KST
+  URL: https://www.mk.co.kr/news/it/12229083
+
+The article describes the Korean indie game '타인의 폰' and other "interface games", where the player reads
+someone else's phone and pieces together what happened from clues spread across its apps. Only that general idea
+(clues spread over several phone apps, combined by the player) is used here. No text, screens, rules, names or
+assets of '타인의 폰' or of any other game are used. The article is a proprietary news article; it is cited for
+the idea only, and at most the two sentences below are quoted:
+
+  "은행 거래 내역과 SNS 게시물도 중요한 단서다."
+  "흩어진 정보를 조합하다 보면 스마트폰 주인에게 무슨 일이 일어났는지 조금씩 드러난다."
+
+(Both as rendered by a web fetch of the article page; the raw HTML was not available.)
+
+The article also reports an 앱위너스 ranking (8 December, #1 among free games in the Korean app store). That is a
+single-outlet claim and is UNVERIFIED here.
+
+The observed need comes from the 2026-12-10 Ieum to Yeoul handoff: a resident phone mock-up with messages, photo
+captions and transactions, and a human test of whether the case can be deduced from 3 traces.
+
+All fixtures, characters, places and clues in this folder are invented (SYNTHETIC). No resident names appear.

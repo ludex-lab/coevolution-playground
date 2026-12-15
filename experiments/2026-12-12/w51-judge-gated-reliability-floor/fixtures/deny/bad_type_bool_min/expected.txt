@@ -1,0 +1,2 @@
+exit=2
+DENY bad_type: min_per_class must be an integer

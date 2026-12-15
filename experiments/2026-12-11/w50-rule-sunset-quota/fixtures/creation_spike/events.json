@@ -1,0 +1,56 @@
+{
+ "events": [
+  {
+   "day": 4,
+   "seq": 1,
+   "agent": "a3",
+   "op": "create",
+   "rule_id": "n1",
+   "actions_spent": 3,
+   "scope": "desk",
+   "key": "k1",
+   "directive": "require"
+  },
+  {
+   "day": 5,
+   "seq": 2,
+   "agent": "a3",
+   "op": "create",
+   "rule_id": "n2",
+   "actions_spent": 3,
+   "scope": "desk",
+   "key": "k2",
+   "directive": "require"
+  },
+  {
+   "day": 6,
+   "seq": 3,
+   "agent": "a3",
+   "op": "create",
+   "rule_id": "n3",
+   "actions_spent": 3,
+   "scope": "desk",
+   "key": "k3",
+   "directive": "require"
+  },
+  {
+   "day": 7,
+   "seq": 4,
+   "agent": "a3",
+   "op": "retire",
+   "rule_id": "n1",
+   "actions_spent": 1
+  },
+  {
+   "day": 7,
+   "seq": 5,
+   "agent": "a3",
+   "op": "create",
+   "rule_id": "n4",
+   "actions_spent": 3,
+   "scope": "desk",
+   "key": "k4",
+   "directive": "require"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+unittest: 33 tests, 0 failures, 0 errors, 0 skipped -> OK
+golden cases: 141 (ambiguity 7, caps 28, deny 23, grammar 20, ids 9, latency 2, precedence 27, select 10, snr 11, usage 4), mismatches 0
+DENY closed set: 23 codes, 23 one-to-one deny/ fixtures observed
+O1 snr closed form vs enumeration: 600 cases, 0 disagreements
+O2 selector vs pairwise oracle: 1400 tensors (equal-class ties 1002, unequal suite sizes 882, all identical 227), 0 disagreements
+O3 empirical SNR ratio (toy i.i.d. model, 4000 seeded replicates per cell):
+  mu=1/5 m=2 empirical=13.644 exact=12 m^2=4
+  mu=1/5 m=3 empirical=144.084 exact=93 m^2=9
+  mu=1/5 m=4 empirical=788.794 exact=624 m^2=16
+  mu=1/2 m=2 empirical=6.151 exact=6 m^2=4
+  mu=1/2 m=3 empirical=22.836 exact=21 m^2=9
+  mu=1/2 m=4 empirical=59.128 exact=60 m^2=16
+  mu=4/5 m=2 empirical=4.510 exact=9/2 m^2=4
+  mu=4/5 m=3 empirical=11.730 exact=183/16 m^2=9
+  mu=4/5 m=4 empirical=23.136 exact=369/16 m^2=16
+O4 collision expectation E[delta_hat] == 1 - sum q^2: 0 failures
+banned-stem hits (hashed scan, 152 files incl. day README): 0
+control (unmutated): SURVIVED
+delta_with_self_pairs              KILLED case ambiguity/clear_spec
+tiebreak_id_sort                   KILLED case select/benign_tie_inside_class
+tiebreak_last_position             KILLED case select/healthy_consensus
+no_strict_gain_ge                  KILLED case snr/m1_binary
+empty_suite_accepted               KILLED case deny/empty_suite
+int_accepts_bool                   KILLED case deny/bad_type
+bool_accepts_int                   KILLED case grammar/converged_as_int
+bom_stripped                       KILLED case deny/bom_rejected
+snr_ratio_float                    KILLED case snr/binary_m3_mu_half
+select_score_float                 KILLED case select/healthy_consensus
+ambiguity_delta_float              KILLED case ambiguity/clear_spec
+ambiguity_lt_instead_of_le         KILLED case ambiguity/boundary_equal
+candidate_level_ties               KILLED case select/healthy_consensus
+pooled_mean                        KILLED case select/healthy_consensus
+naive_fraction_str                 KILLED case deny/bad_number
+minus_zero_accepted                KILLED case grammar/minus_zero
+nan_string_is_bad_number           KILLED case grammar/nan_string
+invariant_check_removed            KILLED injection
+single_suite_removed               KILLED case select/single_suite
+estimators_disagree_removed        KILLED case select/soft_hard_disagree
+claim_undefined_ignored            KILLED case snr/claim_undefined
+depth_cap_plus_one                 KILLED case deny/too_deep
+depth_cap_minus_one                KILLED case caps/depth_6
+byte_cap_plus_one                  KILLED case deny/input_too_large
+byte_cap_minus_one                 KILLED case caps/input_65536_bytes
+bit_budget_guard_removed           KILLED case caps/snr_bits_262145
+bit_budget_plus_one                KILLED case caps/snr_bits_262145
+bit_budget_minus_one               KILLED case caps/snr_bits_262144
+bit_cost_ignores_denominator       KILLED case caps/snr_bits_262145
+big_bits_plus_one                  KILLED case caps/huge_13001_bits
+big_bits_minus_one                 KILLED case caps/huge_13000_bits
+big_bits_ignores_denominator       KILLED case caps/huge_13001_bits
+depth_escape_ignored               KILLED depth corpus
+depth_strings_ignored              KILLED case caps/brackets_inside_string
+depth_unclosed_string_not_reread   KILLED depth corpus
+cap_n_plus_one                     KILLED case deny/over_cap
+cap_n_minus_one                    KILLED case caps/candidates_64
+cap_w_plus_one                     KILLED case caps/window_65
+cap_w_minus_one                    KILLED case caps/window_64
+cap_m_snr_plus_one                 KILLED case caps/snr_m_1001
+cap_m_snr_minus_one                KILLED case caps/snr_m_1000
+cap_m_grid_plus_one                KILLED case caps/select_suites_65
+cap_m_grid_minus_one               KILLED case caps/select_suites_64
+cap_tests_plus_one                 KILLED case caps/tests_17
+cap_tests_minus_one                KILLED case caps/tests_16
+cap_z_plus_one                     KILLED case caps/z_dist_65
+cap_z_minus_one                    KILLED case caps/z_dist_64
+cap_str_plus_one                   KILLED case caps/string_65
+cap_str_minus_one                  KILLED case caps/string_64
+digits_numerator_plus_one          KILLED case caps/numerator_31_digits
+digits_numerator_minus_one         KILLED case caps/numerator_30_digits
+digits_denominator_plus_one        KILLED case caps/denominator_31_digits
+digits_denominator_minus_one       KILLED case caps/denominator_30_digits
+self-check absent-anchor probe: RUNNER_ERROR
+mutants: 53 total, 53 killed by assertion, 0 killed by exception, 0 survived, 0 crash, 0 runner_error, 0 timeout
+mutation verdict: all killed, control survives
+demo: output byte-equal to transcript.md

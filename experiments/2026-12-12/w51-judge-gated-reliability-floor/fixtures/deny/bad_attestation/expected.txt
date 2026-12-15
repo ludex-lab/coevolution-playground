@@ -1,0 +1,2 @@
+exit=2
+DENY bad_attestation: attested_random_or_stratified_from_gated must be true or false

@@ -1,0 +1,11 @@
+ESCALATE pruning_review
+sunset=off weeks=6 as_of_week=6 dead_weeks=2 threshold=1/3 monotone_k=3
+week 0 adds=8 retires=0 sunset_retires=0 net=8 active=8 dead=0 dead_share=0
+week 1 adds=0 retires=0 sunset_retires=0 net=0 active=8 dead=0 dead_share=0
+week 2 adds=0 retires=0 sunset_retires=0 net=0 active=8 dead=8 dead_share=1
+week 3 adds=0 retires=0 sunset_retires=0 net=0 active=8 dead=8 dead_share=1
+week 4 adds=0 retires=0 sunset_retires=0 net=0 active=8 dead=8 dead_share=1
+week 5 adds=0 retires=0 sunset_retires=0 net=0 active=8 dead=8 dead_share=1
+caretaker C1 adds=0 retires=0 active_added=0
+caretaker C2 adds=8 retires=0 active_added=8
+caretaker C3 adds=0 retires=0 active_added=0

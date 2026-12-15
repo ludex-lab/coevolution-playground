@@ -1,0 +1,18 @@
+NOTICE — w51-judge-gated-reliability-floor
+
+Idea source (abstract only, not reproduced):
+  Tautik Agrahari and Jeff Joji, "Below the Reliability Floor: Recovering True Success from
+  Judge-Gated Loops", NeurIPS 2026 Journal Track poster 156773, Wed 2026-12-09 10:00–13:00 AEDT
+  (08:00–11:00 KST), Hall 1–4 #S715. https://neurips.cc/virtual/2026/poster/156773
+  The OpenReview full text was not readable (browser challenge); its contents, licence and any
+  released code are UNVERIFIED. No text, figure, code or number from the paper is copied or reproduced.
+
+Method references:
+  Rogan WJ, Gladen B. Estimating prevalence from the results of a screening test.
+  Am J Epidemiol 1978;107(1):71–76. doi:10.1093/oxfordjournals.aje.a112510
+  Prediction-powered inference, arXiv 2301.09633, and PPI++, arXiv 2311.01453: context only, bodies not
+  read. The power-tuned lambda used here is our reconstruction, UNVERIFIED against arXiv 2311.01453.
+  Agresti–Coull, Wilson and Clopper–Pearson are named as standard interval methods; original citations
+  UNVERIFIED here.
+
+All code, fixtures and the clean-room model are original to this experiment. Stdlib Python only.

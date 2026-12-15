@@ -1,0 +1,15 @@
+{
+ "events": [
+  {
+   "day": 1,
+   "seq": 1,
+   "agent": "a3",
+   "op": "create",
+   "rule_id": "n9",
+   "actions_spent": 3,
+   "scope": "shelf",
+   "key": "k9",
+   "directive": "require"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+  "argv": [
+    "case.json",
+    "../../../declared.json"
+  ]
+}

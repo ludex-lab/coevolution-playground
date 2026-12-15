@@ -1,0 +1,2 @@
+exit=2
+DENY bad_label: pairs[0] must be [gate, gold] with each 0 or 1

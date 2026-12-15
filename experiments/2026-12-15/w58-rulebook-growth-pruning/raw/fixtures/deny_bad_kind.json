@@ -1,0 +1,86 @@
+{
+ "schema": "w58-rulebook/1",
+ "events": [
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "a1",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "delete",
+   "rule": "a2",
+   "caretaker": "C2"
+  },
+  {
+   "week": 1,
+   "kind": "cite",
+   "rule": "a1",
+   "caretaker": "C1"
+  },
+  {
+   "week": 2,
+   "kind": "add",
+   "rule": "a3",
+   "caretaker": "C3"
+  },
+  {
+   "week": 3,
+   "kind": "retire",
+   "rule": "a2",
+   "caretaker": "C2"
+  },
+  {
+   "week": 3,
+   "kind": "cite",
+   "rule": "a1",
+   "caretaker": "C3"
+  },
+  {
+   "week": 3,
+   "kind": "cite",
+   "rule": "a3",
+   "caretaker": "C1"
+  },
+  {
+   "week": 4,
+   "kind": "add",
+   "rule": "a4",
+   "caretaker": "C2"
+  },
+  {
+   "week": 4,
+   "kind": "cite",
+   "rule": "a3",
+   "caretaker": "C2"
+  },
+  {
+   "week": 5,
+   "kind": "cite",
+   "rule": "a1",
+   "caretaker": "C1"
+  },
+  {
+   "week": 5,
+   "kind": "cite",
+   "rule": "a4",
+   "caretaker": "C3"
+  }
+ ],
+ "params": {
+  "caretakers": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "as_of_week": 6,
+  "expiry_week": 60,
+  "dead_weeks": 2,
+  "dead_threshold": "1/3",
+  "monotone_k": 3,
+  "sunset": "off",
+  "on_unmeasured": "HOLD",
+  "on_expiry": "HOLD"
+ }
+}

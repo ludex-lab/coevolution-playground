@@ -1,0 +1,2 @@
+exit=2
+DENY not_object: top level must be a JSON object

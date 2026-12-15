@@ -1,0 +1,11 @@
+HEALTHY within_threshold
+sunset=on weeks=6 as_of_week=6 dead_weeks=2 threshold=1/3 monotone_k=3
+week 0 adds=2 retires=0 sunset_retires=0 net=2 active=2 dead=0 dead_share=0
+week 1 adds=2 retires=0 sunset_retires=0 net=2 active=4 dead=0 dead_share=0
+week 2 adds=2 retires=0 sunset_retires=2 net=0 active=4 dead=0 dead_share=0
+week 3 adds=2 retires=0 sunset_retires=2 net=0 active=4 dead=0 dead_share=0
+week 4 adds=2 retires=0 sunset_retires=2 net=0 active=4 dead=0 dead_share=0
+week 5 adds=2 retires=0 sunset_retires=2 net=0 active=4 dead=0 dead_share=0
+caretaker C1 adds=4 retires=0 active_added=1
+caretaker C2 adds=4 retires=0 active_added=2
+caretaker C3 adds=4 retires=0 active_added=1

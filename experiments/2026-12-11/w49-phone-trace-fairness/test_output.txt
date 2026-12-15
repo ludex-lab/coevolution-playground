@@ -1,0 +1,89 @@
+TIMEOUT={"seconds":60,"on_expiry":"DENY"}
+== unittest (python3 -B -m unittest discover)
+..........................................
+----------------------------------------------------------------------
+Ran 42 tests
+
+OK
+unittest exit=0
+== demo twice, byte compare, and equal to transcript.md
+demo exit=0
+cmp demo run1 run2: identical
+cmp demo transcript.md: identical
+== play card twice, byte compare, and equal to play_card.md
+render_card exit=0
+cmp render_card run1 run2: identical
+cmp render_card play_card.md: identical
+== CLI verdicts and exits on the planted fixtures
+fair_case.json -> exit=0 (want 0) FAIR solving_triples=1 worlds=48 items=9
+boundary_18_items_256_worlds.json -> exit=0 (want 0) FAIR solving_triples=1 worlds=256 items=18
+contradiction_case.json -> exit=1 (want 1) ESCALATE contradiction survivors=0
+ambiguous_case.json -> exit=1 (want 1) HOLD ambiguous survivors=2
+wrong_answer_case.json -> exit=1 (want 1) ESCALATE answer_not_derivable derived=q_object=lantern,q_person=Dovik,q_place=boathouse
+tell_case.json -> exit=1 (want 1) HOLD tell_clue=m1
+independent_slots_case.json -> exit=1 (want 1) HOLD slot_tell=m1:q_a
+two_clue_case.json -> exit=1 (want 1) HOLD solvable_with_fewer=2 subset=m1,p1
+channel_not_needed_case.json -> exit=1 (want 1) HOLD channel_not_needed=txn
+no_three_clue_path_case.json -> exit=1 (want 1) HOLD no_three_clue_path
+== DENY fixtures: exit 2, empty stdout, one stderr line
+bad_answer__extra_slot: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_answer
+bad_answer__missing_slot: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_answer
+bad_answer__not_candidate: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_answer
+bad_atom__empty_eliminate: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_atom
+bad_atom__mixed: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_atom
+bad_atom__unknown_slot: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_atom
+bad_atom__value_not_candidate: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_atom
+bad_candidates__empty_list: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_candidates
+bad_candidates__empty_name: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_candidates
+bad_candidates__one_element: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_candidates
+bad_candidates__repeat: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_candidates
+bad_channel__sms: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_channel
+bad_declared__channels_repeat: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_declared
+bad_declared__channels_two: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_declared
+bad_declared__count_two: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_declared
+bad_declared__tell_rule: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_declared
+bad_json__deep_nesting_case: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__deep_nesting_declared: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__nan: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__not_utf8: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_json__truncated: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_json
+bad_time__24_00: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_time
+bad_time__7_5: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_time
+bad_time__minute_60: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_time
+bad_time__seconds: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_time
+bad_type__count_bool: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__count_string: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__text_number: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bad_type__title_bool: exit=2 stdout_bytes=0 stderr_lines=1 DENY bad_type
+bom_input__case: exit=2 stdout_bytes=0 stderr_lines=1 DENY bom_input
+bom_input__declared: exit=2 stdout_bytes=0 stderr_lines=1 DENY bom_input
+declared_in_case__channels: exit=2 stdout_bytes=0 stderr_lines=1 DENY declared_in_case
+declared_in_case__tell_rule: exit=2 stdout_bytes=0 stderr_lines=1 DENY declared_in_case
+duplicate_id__item: exit=2 stdout_bytes=0 stderr_lines=1 DENY duplicate_id
+duplicate_json_key__atom: exit=2 stdout_bytes=0 stderr_lines=1 DENY duplicate_json_key
+duplicate_json_key__case: exit=2 stdout_bytes=0 stderr_lines=1 DENY duplicate_json_key
+empty_facts__item: exit=2 stdout_bytes=0 stderr_lines=1 DENY empty_facts
+missing_file__case: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_file
+missing_file__no_arguments: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_file
+missing_key__case_answer: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+missing_key__declared_rule: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+missing_key__item_time: exit=2 stdout_bytes=0 stderr_lines=1 DENY missing_key
+not_object__case_list: exit=2 stdout_bytes=0 stderr_lines=1 DENY not_object
+not_object__declared_string: exit=2 stdout_bytes=0 stderr_lines=1 DENY not_object
+oversized__case: exit=2 stdout_bytes=0 stderr_lines=1 DENY oversized
+too_many_items__19_items: exit=2 stdout_bytes=0 stderr_lines=1 DENY too_many_items
+too_many_worlds__257_worlds: exit=2 stdout_bytes=0 stderr_lines=1 DENY too_many_worlds
+unknown_key__case: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__declared: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__item: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+unknown_key__timed_atom: exit=2 stdout_bytes=0 stderr_lines=1 DENY unknown_key
+distinct DENY codes covered: 20
+== mutants (control first), output twice, equal to mutants_output.txt
+mutants exit=0
+cmp mutants run1 run2: identical
+cmp mutants mutants_output.txt: identical
+killed 34 / crash 0 / timeout 0 / runner_error 0 / survived 0 (of 34; required 13; control survived)
+== SHA256SUMS
+sha256sum -c: OK (125 files)
+pyc/__pycache__: 0
+run_tests exit=0

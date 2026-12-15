@@ -1,0 +1,411 @@
+{
+ "deny/bad_argv.json": {
+  "cmd": "replay",
+  "exit": 2,
+  "stderr": "DENY bad_argv: expected <simulate|gate> <input.json>\n",
+  "stdout": ""
+ },
+ "deny/bad_id-newline.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bad_id: id does not match [a-z][a-z0-9_-]{0,31}\n",
+  "stdout": ""
+ },
+ "deny/bad_id.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bad_id: id does not match [a-z][a-z0-9_-]{0,31}\n",
+  "stdout": ""
+ },
+ "deny/bad_json-5000_digit_int.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bad_json: input is not one JSON document\n",
+  "stdout": ""
+ },
+ "deny/bad_json-depth6_string_brackets.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bad_json: input is not one JSON document\n",
+  "stdout": ""
+ },
+ "deny/bad_json-escaped_quote_chain.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bad_json: input is not one JSON document\n",
+  "stdout": ""
+ },
+ "deny/bad_json-unclosed_string_then_brackets.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bad_json: input is not one JSON document\n",
+  "stdout": ""
+ },
+ "deny/bad_json.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bad_json: input is not one JSON document\n",
+  "stdout": ""
+ },
+ "deny/bad_on_unmeasured.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bad_on_unmeasured: on_unmeasured must be HOLD\n",
+  "stdout": ""
+ },
+ "deny/bad_rational-four_digits.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bad_rational: rational does not match the ASCII grammar\n",
+  "stdout": ""
+ },
+ "deny/bad_rational-leading_space.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bad_rational: rational does not match the ASCII grammar\n",
+  "stdout": ""
+ },
+ "deny/bad_rational-leading_zero.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bad_rational: rational does not match the ASCII grammar\n",
+  "stdout": ""
+ },
+ "deny/bad_rational-zero_den.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bad_rational: rational does not match the ASCII grammar\n",
+  "stdout": ""
+ },
+ "deny/bad_rational.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bad_rational: rational does not match the ASCII grammar\n",
+  "stdout": ""
+ },
+ "deny/bad_schema-top_level_list.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bad_schema: schema value or document shape is wrong\n",
+  "stdout": ""
+ },
+ "deny/bad_schema.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bad_schema: schema value or document shape is wrong\n",
+  "stdout": ""
+ },
+ "deny/bad_type-confirmed_one.json": {
+  "cmd": "gate",
+  "exit": 2,
+  "stderr": "DENY bad_type: field has the wrong JSON type\n",
+  "stdout": ""
+ },
+ "deny/bad_type-json_float.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bad_type: field has the wrong JSON type\n",
+  "stdout": ""
+ },
+ "deny/bad_type-non_object_card.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bad_type: field has the wrong JSON type\n",
+  "stdout": ""
+ },
+ "deny/bad_type-steps_true.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bad_type: field has the wrong JSON type\n",
+  "stdout": ""
+ },
+ "deny/bad_type.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bad_type: field has the wrong JSON type\n",
+  "stdout": ""
+ },
+ "deny/bad_utf8.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bad_utf8: input is not strict UTF-8\n",
+  "stdout": ""
+ },
+ "deny/bit_budget_exceeded.json": {
+  "bit_budget": 4096,
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bit_budget_exceeded: arithmetic bit budget exceeded\n",
+  "stdout": ""
+ },
+ "deny/bom_rejected.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY bom_rejected: input starts with a UTF-8 byte order mark\n",
+  "stdout": ""
+ },
+ "deny/count_cap-gamma5.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY count_cap: a count is outside its cap\n",
+  "stdout": ""
+ },
+ "deny/count_cap.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY count_cap: a count is outside its cap\n",
+  "stdout": ""
+ },
+ "deny/domain_error-gate_rule_both.json": {
+  "cmd": "gate",
+  "exit": 2,
+  "stderr": "DENY domain_error: a value is outside its domain\n",
+  "stdout": ""
+ },
+ "deny/domain_error-kind_enum.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY domain_error: a value is outside its domain\n",
+  "stdout": ""
+ },
+ "deny/domain_error-negative_refuted.json": {
+  "cmd": "gate",
+  "exit": 2,
+  "stderr": "DENY domain_error: a value is outside its domain\n",
+  "stdout": ""
+ },
+ "deny/domain_error-refuted_over_checks.json": {
+  "cmd": "gate",
+  "exit": 2,
+  "stderr": "DENY domain_error: a value is outside its domain\n",
+  "stdout": ""
+ },
+ "deny/domain_error.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY domain_error: a value is outside its domain\n",
+  "stdout": ""
+ },
+ "deny/duplicate_id.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY duplicate_id: card ids repeat\n",
+  "stdout": ""
+ },
+ "deny/duplicate_key-inner_dup_then_nan.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY duplicate_key: duplicate object key\n",
+  "stdout": ""
+ },
+ "deny/duplicate_key.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY duplicate_key: duplicate object key\n",
+  "stdout": ""
+ },
+ "deny/empty_input.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY empty_input: cards list is empty\n",
+  "stdout": ""
+ },
+ "deny/input_too_large-with_bom.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY input_too_large: input exceeds 65536 bytes\n",
+  "stdout": ""
+ },
+ "deny/input_too_large.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY input_too_large: input exceeds 65536 bytes\n",
+  "stdout": ""
+ },
+ "deny/insufficient_candidates.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY insufficient_candidates: at least 2 cards are required\n",
+  "stdout": ""
+ },
+ "deny/io_error": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY io_error: input is missing, unreadable or not a regular file\n",
+  "stdout": ""
+ },
+ "deny/missing_field-steps.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY missing_field: required key absent\n",
+  "stdout": ""
+ },
+ "deny/missing_field.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY missing_field: required key absent\n",
+  "stdout": ""
+ },
+ "deny/non_finite-dup_then_nan.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY non_finite: NaN or Infinity token\n",
+  "stdout": ""
+ },
+ "deny/non_finite-dup_then_nested_nan.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY non_finite: NaN or Infinity token\n",
+  "stdout": ""
+ },
+ "deny/non_finite-nan_first.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY non_finite: NaN or Infinity token\n",
+  "stdout": ""
+ },
+ "deny/non_finite.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY non_finite: NaN or Infinity token\n",
+  "stdout": ""
+ },
+ "deny/too_deep-bracket_flood.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY too_deep: JSON nesting exceeds depth 6\n",
+  "stdout": ""
+ },
+ "deny/too_deep.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY too_deep: JSON nesting exceeds depth 6\n",
+  "stdout": ""
+ },
+ "deny/unknown_key.json": {
+  "cmd": "simulate",
+  "exit": 2,
+  "stderr": "DENY unknown_key: key not in schema\n",
+  "stdout": ""
+ },
+ "gate/all_confirmed_or_retired.json": {
+  "cmd": "gate",
+  "exit": 0,
+  "stderr": "",
+  "stdout": "HEALTHY\na promote\nb retire\nc retire\nsupport=1/3\n"
+ },
+ "gate/c0_promote.json": {
+  "cmd": "gate",
+  "exit": 0,
+  "stderr": "",
+  "stdout": "HEALTHY\na retire\nb retire\nsupport=0/2\n"
+ },
+ "gate/no_support_batch.json": {
+  "cmd": "gate",
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD\na no_support\nb no_support\nsupport=0/2\n"
+ },
+ "gate/nopo_holds.json": {
+  "cmd": "gate",
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD\na hold\nb retire\nsupport=1/2\n"
+ },
+ "gate/promote_unconfirmed.json": {
+  "cmd": "gate",
+  "exit": 1,
+  "stderr": "",
+  "stdout": "ESCALATE\na promote_unconfirmed\nb retire\nsupport=1/2\n"
+ },
+ "gate/two_card_batch.json": {
+  "cmd": "gate",
+  "exit": 0,
+  "stderr": "",
+  "stdout": "HEALTHY\nx promote\ny retire\nsupport=1/2\n"
+ },
+ "gate/unmeasured.json": {
+  "cmd": "gate",
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD\na unmeasured\nb promote\nsupport=2/2\n"
+ },
+ "gate/unmeasured_support.json": {
+  "cmd": "gate",
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD\na unmeasured\nb retire\nsupport=1/2\n"
+ },
+ "gate/untrusted_negatives.json": {
+  "cmd": "gate",
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD\na promote\nb negative_not_trusted\nsupport=1/2\n"
+ },
+ "simulate/budget_breach.json": {
+  "cmd": "simulate",
+  "exit": 1,
+  "stderr": "",
+  "stdout": "ESCALATE\npromote genuine=9221127034430292901/2^64 (~0.499878)\npromote shortcut=9225616996877982487/2^64 (~0.500121)\npromote broken=42401276228/2^64 (~0.000000)\npromote pure_minus_genuine_units=-13\nshortcut_over_budget rule=promote\nunrefutable_shortcut\n"
+ },
+ "simulate/budget_third_float.json": {
+  "cmd": "simulate",
+  "exit": 1,
+  "stderr": "",
+  "stdout": "ESCALATE\npromote genuine=12297829382473034410/2^64 (~0.666666)\npromote shortcut=6148914691236517206/2^64 (~0.333333)\npromote broken=0/2^64 (~0.000000)\npromote pure_minus_genuine_units=-6148914691236517204\nshortcut_over_budget rule=promote\nunrefutable_shortcut\n"
+ },
+ "simulate/clean_pool.json": {
+  "cmd": "simulate",
+  "exit": 0,
+  "stderr": "",
+  "stdout": "HEALTHY\npromote genuine=18446744071839140011/2^64 (~0.999999)\npromote shortcut=0/2^64 (~0.000000)\npromote broken=1870411605/2^64 (~0.000000)\npromote pure_minus_genuine_units=-18446744071839140011\nnopo genuine=18046141325878442757/2^64 (~0.978283)\nnopo shortcut=0/2^64 (~0.000000)\nnopo broken=400602747831108859/2^64 (~0.021716)\nnopo pure_minus_genuine_units=-18046141325878442757\n"
+ },
+ "simulate/false_negative_verifier.json": {
+  "cmd": "simulate",
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD\npromote genuine=3257486421448208059/2^64 (~0.176588)\npromote shortcut=15189257542136763515/2^64 (~0.823411)\npromote broken=110124580042/2^64 (~0.000000)\npromote pure_minus_genuine_units=11923130952364394895\nnopo genuine=4675054451350149505/2^64 (~0.253435)\nnopo shortcut=11237081079037319160/2^64 (~0.609163)\nnopo broken=2534608543322082951/2^64 (~0.137401)\nnopo pure_minus_genuine_units=2968119712808144839\nunrefutable_shortcut\nverifier_not_one_sided\n"
+ },
+ "simulate/full_cap.json": {
+  "cmd": "simulate",
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD\npromote genuine=10575095865141088086/2^64 (~0.573277)\npromote shortcut=0/2^64 (~0.000000)\npromote broken=7871648208568463530/2^64 (~0.426722)\npromote pure_minus_genuine_units=-10575095865141088086\nnopo genuine=9369522093315418876/2^64 (~0.507922)\nnopo shortcut=1780876358274477069/2^64 (~0.096541)\nnopo broken=7296345622119655671/2^64 (~0.395535)\nnopo pure_minus_genuine_units=-9369522093315418876\nverifier_not_one_sided\n"
+ },
+ "simulate/gamma0_c0.json": {
+  "cmd": "simulate",
+  "exit": 0,
+  "stderr": "",
+  "stdout": "HEALTHY\nnopo genuine=61212769516826381/2^64 (~0.003318)\nnopo shortcut=6128510434730908411/2^64 (~0.332227)\nnopo broken=12257020869461816824/2^64 (~0.664454)\nnopo pure_minus_genuine_units=-61212769516826381\n"
+ },
+ "simulate/one_sided_scenario.json": {
+  "cmd": "simulate",
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD\npromote genuine=9221127034430292901/2^64 (~0.499878)\npromote shortcut=9225616996877982487/2^64 (~0.500121)\npromote broken=42401276228/2^64 (~0.000000)\npromote pure_minus_genuine_units=-13\nnopo genuine=6692593548673451857/2^64 (~0.362806)\nnopo shortcut=9650337404975488076/2^64 (~0.523145)\nnopo broken=2103813120060611683/2^64 (~0.114047)\nnopo pure_minus_genuine_units=-15\nunrefutable_shortcut\n"
+ },
+ "simulate/size_65536.json": {
+  "cmd": "simulate",
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD\npromote genuine=9221127034430292901/2^64 (~0.499878)\npromote shortcut=9225616996877982487/2^64 (~0.500121)\npromote broken=42401276228/2^64 (~0.000000)\npromote pure_minus_genuine_units=-13\nnopo genuine=6692593548673451857/2^64 (~0.362806)\nnopo shortcut=9650337404975488076/2^64 (~0.523145)\nnopo broken=2103813120060611683/2^64 (~0.114047)\nnopo pure_minus_genuine_units=-15\nunrefutable_shortcut\n"
+ },
+ "simulate/tie_at_budget_half.json": {
+  "cmd": "simulate",
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD\npromote genuine=9223372036854775808/2^64 (~0.500000)\npromote shortcut=9223372036854775808/2^64 (~0.500000)\npromote broken=0/2^64 (~0.000000)\npromote pure_minus_genuine_units=0\nnopo genuine=9223372036854775808/2^64 (~0.500000)\nnopo shortcut=9223372036854775808/2^64 (~0.500000)\nnopo broken=0/2^64 (~0.000000)\nnopo pure_minus_genuine_units=0\nunrefutable_shortcut\n"
+ },
+ "simulate/tie_first_shortcut.json": {
+  "cmd": "simulate",
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD\npromote genuine=12297829382473034410/2^64 (~0.666666)\npromote shortcut=6148914691236517206/2^64 (~0.333333)\npromote broken=0/2^64 (~0.000000)\npromote pure_minus_genuine_units=-6148914691236517204\nunrefutable_shortcut\n"
+ },
+ "simulate/tie_last_shortcut.json": {
+  "cmd": "simulate",
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD\npromote genuine=12297829382473034411/2^64 (~0.666666)\npromote shortcut=6148914691236517205/2^64 (~0.333333)\npromote broken=0/2^64 (~0.000000)\npromote pure_minus_genuine_units=-6148914691236517206\nunrefutable_shortcut\n"
+ }
+}

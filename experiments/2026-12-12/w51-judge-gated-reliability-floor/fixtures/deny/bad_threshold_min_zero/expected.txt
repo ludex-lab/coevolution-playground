@@ -1,0 +1,2 @@
+exit=2
+DENY bad_threshold: min_per_class must be in 1..4000

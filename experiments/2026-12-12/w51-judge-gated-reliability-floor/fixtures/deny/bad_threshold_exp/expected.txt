@@ -1,0 +1,2 @@
+exit=2
+DENY bad_threshold: slip_tolerance uses exponent form 1e999999

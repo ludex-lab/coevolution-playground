@@ -1,0 +1,2 @@
+exit=2
+DENY bad_K: K must be in 1..16

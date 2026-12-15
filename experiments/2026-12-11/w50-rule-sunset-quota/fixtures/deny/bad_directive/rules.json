@@ -1,0 +1,12 @@
+{
+ "rules": [
+  {
+   "id": "r1",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "lift",
+   "directive": "set:",
+   "created_day": 0
+  }
+ ]
+}

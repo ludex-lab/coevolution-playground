@@ -1,0 +1,16 @@
+exit=1
+case estimand=item_fixed K=1 K_cal=1 gold_design=random_subsample attested=true on_expiry=HOLD on_unmeasured=HOLD
+calibration judge_id=toy-judge-a gold_source=hand-labelled sample of the same gated items calibrated_on=2026-12-10
+thresholds j_floor=0.500000 exact=1/2 min_per_class=30 slip_tolerance=0.300000 exact=3/10 z2=3.8416
+gated accepted=700 n=1000 r=0.700000 exact=7/10 (unit: rate)
+gold n_gold=100 n1=40 n0=60 x1=24 x0=27 classes=ok
+gate q1_hat=0.600000 q0_hat=0.450000 (unit: rate)
+J J_hat=+0.150000 exact=3/20 ci95=[-0.039967, +0.339967] (Agresti-Coull, unit: rate difference) J_lb_vs_floor=below
+gold_mean y_bar=0.400000 se=0.048148 (unit: rate)
+ppi_tuned theta=0.424883 raw=+0.424883 lambda=0.130961 (our reconstruction, UNVERIFIED against arXiv 2311.01453)
+ppi_classic theta=0.590000 raw=+0.590000 (lambda=1, comparison only)
+rg suppressed (needs classes ok, K_cal=K and J lower 95% bound >= j_floor)
+slip source=gold_mean r-pi_hat=+0.300000 |r-pi_hat|=0.300000 exact=3/10 tol-|r-pi_hat| exact=0 point_within_tol=yes ci_test=inconclusive (unit: rate)
+finding HOLD below_reliability_floor: J lower 95% bound < j_floor=1/2 (J_hat=+0.150000 exact=3/20)
+finding HOLD slip_inconclusive: |r-pi_hat| vs tol undecided at 95% (source gold_mean)
+verdict HOLD below_reliability_floor

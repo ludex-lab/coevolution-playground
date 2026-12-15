@@ -1,0 +1,2 @@
+exit=2
+DENY bad_threshold: slip_tolerance must be in [0, 1)

@@ -1,0 +1,2 @@
+exit=2
+DENY unknown_key: case has unknown key bad\x0akey\x0d

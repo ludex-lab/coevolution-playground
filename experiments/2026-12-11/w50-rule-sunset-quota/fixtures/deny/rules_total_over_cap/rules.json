@@ -1,0 +1,516 @@
+{
+ "rules": [
+  {
+   "id": "r00",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k00",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r01",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k01",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r02",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k02",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r03",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k03",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r04",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k04",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r05",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k05",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r06",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k06",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r07",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k07",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r08",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k08",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r09",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k09",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r10",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k10",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r11",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k11",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r12",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k12",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r13",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k13",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r14",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k14",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r15",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k15",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r16",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k16",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r17",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k17",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r18",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k18",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r19",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k19",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r20",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k20",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r21",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k21",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r22",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k22",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r23",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k23",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r24",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k24",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r25",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k25",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r26",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k26",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r27",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k27",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r28",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k28",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r29",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k29",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r30",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k30",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r31",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k31",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r32",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k32",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r33",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k33",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r34",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k34",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r35",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k35",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r36",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k36",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r37",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k37",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r38",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k38",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r39",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k39",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r40",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k40",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r41",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k41",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r42",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k42",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r43",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k43",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r44",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k44",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r45",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k45",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r46",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k46",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r47",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k47",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r48",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k48",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r49",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k49",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r50",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k50",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r51",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k51",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r52",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k52",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r53",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k53",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r54",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k54",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r55",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k55",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r56",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k56",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r57",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k57",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r58",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k58",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r59",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k59",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r60",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k60",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r61",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k61",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r62",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k62",
+   "directive": "require",
+   "created_day": 0
+  },
+  {
+   "id": "r63",
+   "owner": "a1",
+   "scope": "dock",
+   "key": "k63",
+   "directive": "require",
+   "created_day": 0
+  }
+ ]
+}

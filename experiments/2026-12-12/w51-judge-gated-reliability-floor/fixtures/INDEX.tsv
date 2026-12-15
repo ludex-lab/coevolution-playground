@@ -1,0 +1,81 @@
+healthy_k1	verdict HEALTHY
+inflated_k3	verdict ESCALATE reported_rate_biased
+deflated_strict	verdict HOLD gold_mean_disagrees
+below_floor_k3	verdict HOLD below_reliability_floor
+inverted_k1	verdict ESCALATE inverted_gate
+inverted_k3	verdict ESCALATE inverted_gate
+j_zero	verdict HOLD slip_inconclusive
+j_sign_unresolved	verdict HOLD j_sign_unresolved
+floor_hat_above	verdict HOLD below_reliability_floor
+floor_hat_below	verdict HOLD below_reliability_floor
+floor_lb_clears	verdict HOLD gold_mean_disagrees
+pos_min_minus	verdict HOLD gold_too_small
+pos_min	verdict HOLD slip_inconclusive
+pos_min_plus	verdict HOLD slip_inconclusive
+neg_min_minus	verdict HOLD gold_too_small
+neg_min	verdict HOLD slip_inconclusive
+neg_min_plus	verdict HOLD slip_inconclusive
+gold_n1_zero	verdict HOLD gold_class_empty
+gold_n0_zero	verdict HOLD gold_class_empty
+k_mismatch_low	verdict HOLD calibration_not_at_gate_K
+k_mismatch_high	verdict HOLD calibration_not_at_gate_K
+unattested	verdict HOLD calibration_unattested
+stratified_far	verdict HEALTHY
+stratified_below_floor	verdict HOLD below_reliability_floor
+q_hat_zero	verdict HOLD slip_inconclusive
+q_hat_one	verdict HOLD slip_inconclusive
+se_zero	verdict ESCALATE inverted_gate
+sp_zero	verdict ESCALATE inverted_gate
+pi_hat_zero	verdict HOLD slip_inconclusive
+pi_hat_one	verdict HOLD slip_inconclusive
+n_gold_30	verdict HOLD slip_inconclusive
+n_gold_60	verdict HOLD slip_inconclusive
+clipped_rg	verdict HOLD clipped_estimate
+slip_exact_tol	verdict HOLD below_reliability_floor
+boundary_cap	verdict HEALTHY
+deny/not_object	DENY not_object
+deny/unknown_key	DENY unknown_key
+deny/unknown_key_newline	DENY unknown_key
+deny/missing_field	DENY missing_field
+deny/missing_nested	DENY missing_field
+deny/bad_estimand	DENY bad_estimand
+deny/bad_K_zero	DENY bad_K
+deny/bad_K_17	DENY bad_K
+deny/bad_K_cal_17	DENY bad_K
+deny/bad_type_bool_K	DENY bad_type
+deny/bad_type_float_K	DENY bad_type
+deny/bad_type_exp_K	DENY bad_type
+deny/bad_type_str_n	DENY bad_type
+deny/bad_type_null_accepted	DENY bad_type
+deny/bad_type_bool_min	DENY bad_type
+deny/bad_type_date	DENY bad_type
+deny/bad_count_n_zero	DENY bad_count
+deny/bad_count_accepted_over	DENY bad_count
+deny/bad_count_gold_over_n	DENY bad_count
+deny/bad_count_no_pairs	DENY bad_count
+deny/bad_count_4001_pairs	DENY bad_count
+deny/bad_label_two	DENY bad_label
+deny/bad_label_bool	DENY bad_label
+deny/bad_label_triple	DENY bad_label
+deny/bad_threshold_exp	DENY bad_threshold
+deny/bad_threshold_floor_zero	DENY bad_threshold
+deny/bad_threshold_floor_big	DENY bad_threshold
+deny/bad_threshold_tol_neg	DENY bad_threshold
+deny/bad_threshold_min_zero	DENY bad_threshold
+deny/bad_on_expiry	DENY bad_on_expiry
+deny/bad_on_unmeasured	DENY bad_on_unmeasured
+deny/bad_gold_design	DENY bad_gold_design
+deny/bad_attestation	DENY bad_attestation
+deny/bom	DENY bad_json
+deny/non_utf8	DENY bad_json
+deny/dup_key_top	DENY bad_json
+deny/dup_key_nested	DENY bad_json
+deny/nan	DENY bad_json
+deny/infinity	DENY bad_json
+deny/neg_infinity	DENY bad_json
+deny/int_5000_digits	DENY bad_json
+deny/int_31_digits	DENY bad_json
+deny/deep_list	DENY bad_json
+deny/deep_object	DENY bad_json
+deny/syntax	DENY bad_json
+deny/oversized	DENY oversized

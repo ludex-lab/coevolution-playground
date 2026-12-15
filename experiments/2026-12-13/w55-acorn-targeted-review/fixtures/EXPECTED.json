@@ -1,0 +1,680 @@
+{
+ "bins/equal_adjacent_ratio.json": {
+  "exit": 2,
+  "stderr": "DENY domain_error: values are outside the model domain\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "bins/shuffled_bins.json": {
+  "exit": 2,
+  "stderr": "DENY domain_error: values are outside the model domain\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "boundary/grid_point_eq_tau.json": {
+  "exit": 0,
+  "stderr": "",
+  "stdout": "HEALTHY rate_at_or_below_threshold\ntarget_vr verdict=HEALTHY reason=rate_at_or_below_threshold reviews=0 p_above=1/3 mean=1/2 var=8/75\ntheta_vr verdict=HEALTHY reason=rate_at_or_below_threshold reviews=0 p_above=1/3 mean=1/2 var=8/75\nmax_score verdict=HEALTHY reason=rate_at_or_below_threshold reviews=0 p_above=1/3 mean=1/2 var=8/75\nuncertain verdict=HEALTHY reason=rate_at_or_below_threshold reviews=0 p_above=1/3 mean=1/2 var=8/75\nrandom_lcg verdict=HEALTHY reason=rate_at_or_below_threshold reviews=0 p_above=1/3 mean=1/2 var=8/75\nfirst_k verdict=HEALTHY reason=rate_at_or_below_threshold reviews=0 p_above=1/3 mean=1/2 var=8/75\n",
+  "sub": "simulate"
+ },
+ "boundary/hi_eq_alpha.json": {
+  "exit": 0,
+  "stderr": "",
+  "stdout": "HEALTHY rate_at_or_below_threshold\ntarget_vr verdict=HEALTHY reason=rate_at_or_below_threshold reviews=0 p_above=1/3 mean=1/2 var=8/75\ntheta_vr verdict=HEALTHY reason=rate_at_or_below_threshold reviews=0 p_above=1/3 mean=1/2 var=8/75\nmax_score verdict=HEALTHY reason=rate_at_or_below_threshold reviews=0 p_above=1/3 mean=1/2 var=8/75\nuncertain verdict=HEALTHY reason=rate_at_or_below_threshold reviews=0 p_above=1/3 mean=1/2 var=8/75\nrandom_lcg verdict=HEALTHY reason=rate_at_or_below_threshold reviews=0 p_above=1/3 mean=1/2 var=8/75\nfirst_k verdict=HEALTHY reason=rate_at_or_below_threshold reviews=0 p_above=1/3 mean=1/2 var=8/75\n",
+  "sub": "simulate"
+ },
+ "boundary/hi_eq_one_minus_alpha.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "ESCALATE rate_above_threshold\ntarget_vr verdict=ESCALATE reason=rate_above_threshold reviews=0 p_above=2/3 mean=1/2 var=8/75\ntheta_vr verdict=ESCALATE reason=rate_above_threshold reviews=0 p_above=2/3 mean=1/2 var=8/75\nmax_score verdict=ESCALATE reason=rate_above_threshold reviews=0 p_above=2/3 mean=1/2 var=8/75\nuncertain verdict=ESCALATE reason=rate_above_threshold reviews=0 p_above=2/3 mean=1/2 var=8/75\nrandom_lcg verdict=ESCALATE reason=rate_above_threshold reviews=0 p_above=2/3 mean=1/2 var=8/75\nfirst_k verdict=ESCALATE reason=rate_above_threshold reviews=0 p_above=2/3 mean=1/2 var=8/75\n",
+  "sub": "simulate"
+ },
+ "boundary/rank_p_above_one.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "ESCALATE rate_above_threshold\np_above=1\nreview a00 ring=r1 target_gain=0\nreview a01 ring=r2 target_gain=0\nreview a02 ring=r3 target_gain=0\nreview a03 ring=r1 target_gain=0\nreview a04 ring=r2 target_gain=0\n",
+  "sub": "rank"
+ },
+ "boundary/rank_p_above_zero.json": {
+  "exit": 0,
+  "stderr": "",
+  "stdout": "HEALTHY rate_at_or_below_threshold\np_above=0\nreview a00 ring=r1 distance_to_half=485493220015/1602964744078\nreview a05 ring=r3 distance_to_half=485493220015/1602964744078\nreview a06 ring=r1 distance_to_half=485493220015/1602964744078\nreview a08 ring=r3 distance_to_half=654773122885/1602964744078\nreview a01 ring=r2 distance_to_half=730657217275/1602964744078\n",
+  "sub": "rank"
+ },
+ "deny/bad_enum.json": {
+  "exit": 2,
+  "stderr": "DENY bad_enum: a value is outside its enum\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bad_id.json": {
+  "exit": 2,
+  "stderr": "DENY bad_id: an id string fails the grammar\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bad_json-brackets_in_string.json": {
+  "exit": 2,
+  "stderr": "DENY bad_json: input is not valid JSON\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bad_json-escaped_quotes.json": {
+  "exit": 2,
+  "stderr": "DENY bad_json: input is not valid JSON\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bad_json-seed_5000_digits.json": {
+  "exit": 2,
+  "stderr": "DENY bad_json: input is not valid JSON\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bad_json.json": {
+  "exit": 2,
+  "stderr": "DENY bad_json: input is not valid JSON\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bad_on_unmeasured.json": {
+  "exit": 2,
+  "stderr": "DENY bad_on_unmeasured: on_unmeasured must be HOLD\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bad_rational-four_digits.json": {
+  "exit": 2,
+  "stderr": "DENY bad_rational: a rational string fails the grammar\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bad_rational-leading_zero.json": {
+  "exit": 2,
+  "stderr": "DENY bad_rational: a rational string fails the grammar\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bad_rational-space.json": {
+  "exit": 2,
+  "stderr": "DENY bad_rational: a rational string fails the grammar\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bad_rational-zero_den.json": {
+  "exit": 2,
+  "stderr": "DENY bad_rational: a rational string fails the grammar\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bad_rational.json": {
+  "exit": 2,
+  "stderr": "DENY bad_rational: a rational string fails the grammar\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bad_schema-top_list.json": {
+  "exit": 2,
+  "stderr": "DENY bad_schema: top level is not an object with the expected schema\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bad_schema-top_null.json": {
+  "exit": 2,
+  "stderr": "DENY bad_schema: top level is not an object with the expected schema\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bad_schema-top_string.json": {
+  "exit": 2,
+  "stderr": "DENY bad_schema: top level is not an object with the expected schema\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bad_schema.json": {
+  "exit": 2,
+  "stderr": "DENY bad_schema: top level is not an object with the expected schema\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bad_type-float_budget.json": {
+  "exit": 2,
+  "stderr": "DENY bad_type: a value has the wrong JSON type\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bad_type-int_review.json": {
+  "exit": 2,
+  "stderr": "DENY bad_type: a value has the wrong JSON type\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bad_type-int_stop.json": {
+  "exit": 2,
+  "stderr": "DENY bad_type: a value has the wrong JSON type\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bad_type.json": {
+  "exit": 2,
+  "stderr": "DENY bad_type: a value has the wrong JSON type\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bad_utf8.json": {
+  "exit": 2,
+  "stderr": "DENY bad_utf8: input is not strict UTF-8\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/bom_rejected.json": {
+  "exit": 2,
+  "stderr": "DENY bom_rejected: input starts with a UTF-8 BOM\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/count_cap-grid_lcm.json": {
+  "exit": 2,
+  "stderr": "DENY count_cap: a size or integer is outside its cap\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/count_cap-items25.json": {
+  "exit": 2,
+  "stderr": "DENY count_cap: a size or integer is outside its cap\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/count_cap-ring_cap4.json": {
+  "exit": 2,
+  "stderr": "DENY count_cap: a size or integer is outside its cap\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/count_cap-seed_4300_digits.json": {
+  "exit": 2,
+  "stderr": "DENY count_cap: a size or integer is outside its cap\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/count_cap.json": {
+  "exit": 2,
+  "stderr": "DENY count_cap: a size or integer is outside its cap\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/domain_error.json": {
+  "exit": 2,
+  "stderr": "DENY domain_error: values are outside the model domain\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/duplicate_id.json": {
+  "exit": 2,
+  "stderr": "DENY duplicate_id: an id is used twice\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/duplicate_key-escaped.json": {
+  "exit": 2,
+  "stderr": "DENY duplicate_key: an object repeats a key\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/duplicate_key-float_first.json": {
+  "exit": 2,
+  "stderr": "DENY duplicate_key: an object repeats a key\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/duplicate_key-inner_closes_first.json": {
+  "exit": 2,
+  "stderr": "DENY duplicate_key: an object repeats a key\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/duplicate_key.json": {
+  "exit": 2,
+  "stderr": "DENY duplicate_key: an object repeats a key\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/empty_input.json": {
+  "exit": 2,
+  "stderr": "DENY empty_input: items list is empty\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/input_too_large.json": {
+  "exit": 2,
+  "stderr": "DENY input_too_large: input exceeds 65536 bytes\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/insufficient_candidates.json": {
+  "exit": 2,
+  "stderr": "DENY insufficient_candidates: fewer than 2 items\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/missing_field.json": {
+  "exit": 2,
+  "stderr": "DENY missing_field: an object lacks a required key\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/non_finite-before_close.json": {
+  "exit": 2,
+  "stderr": "DENY non_finite: NaN or Infinity literal\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/non_finite.json": {
+  "exit": 2,
+  "stderr": "DENY non_finite: NaN or Infinity literal\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/too_deep-13k_objects.json": {
+  "exit": 2,
+  "stderr": "DENY too_deep: nesting depth exceeds 6\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/too_deep-65536_brackets.json": {
+  "exit": 2,
+  "stderr": "DENY too_deep: nesting depth exceeds 6\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/too_deep.json": {
+  "exit": 2,
+  "stderr": "DENY too_deep: nesting depth exceeds 6\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/unknown_key.json": {
+  "exit": 2,
+  "stderr": "DENY unknown_key: an object has a key outside the schema\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "deny/unknown_ref.json": {
+  "exit": 2,
+  "stderr": "DENY unknown_ref: an item refers to an undefined bin\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "echo/duplicate_key-esc.json": {
+  "exit": 2,
+  "stderr": "DENY duplicate_key: an object repeats a key\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "echo/duplicate_key-newline.json": {
+  "exit": 2,
+  "stderr": "DENY duplicate_key: an object repeats a key\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "echo/duplicate_key-surrogate.json": {
+  "exit": 2,
+  "stderr": "DENY duplicate_key: an object repeats a key\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "echo/duplicate_key-u2028.json": {
+  "exit": 2,
+  "stderr": "DENY duplicate_key: an object repeats a key\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "echo/missing_field-esc.json": {
+  "exit": 2,
+  "stderr": "DENY missing_field: an object lacks a required key\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "echo/missing_field-newline.json": {
+  "exit": 2,
+  "stderr": "DENY missing_field: an object lacks a required key\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "echo/missing_field-surrogate.json": {
+  "exit": 2,
+  "stderr": "DENY missing_field: an object lacks a required key\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "echo/missing_field-u2028.json": {
+  "exit": 2,
+  "stderr": "DENY missing_field: an object lacks a required key\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "echo/unknown_key-esc.json": {
+  "exit": 2,
+  "stderr": "DENY unknown_key: an object has a key outside the schema\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "echo/unknown_key-newline.json": {
+  "exit": 2,
+  "stderr": "DENY unknown_key: an object has a key outside the schema\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "echo/unknown_key-surrogate.json": {
+  "exit": 2,
+  "stderr": "DENY unknown_key: an object has a key outside the schema\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "echo/unknown_key-u2028.json": {
+  "exit": 2,
+  "stderr": "DENY unknown_key: an object has a key outside the schema\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "gain/flat_bin_target_196_3025.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD undecided\np_above=7/11\nreview a00 ring=r1 target_gain=196/3025\nreview a01 ring=r1 target_gain=196/3025\nreview a02 ring=r2 target_gain=196/3025\n",
+  "sub": "rank"
+ },
+ "gain/flat_bin_theta_1_25.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD undecided\np_above=7/11\nreview a00 ring=r1 theta_gain=1/25\nreview a01 ring=r1 theta_gain=1/25\nreview a02 ring=r2 theta_gain=1/25\n",
+  "sub": "rank"
+ },
+ "grid/interior_none_prereviewed.json": {
+  "exit": 2,
+  "stderr": "DENY domain_error: values are outside the model domain\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "grid/interior_none_reveal.json": {
+  "exit": 2,
+  "stderr": "DENY domain_error: values are outside the model domain\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "grid/interior_one_point.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "ESCALATE rate_above_threshold\ntarget_vr verdict=ESCALATE reason=rate_above_threshold reviews=1 p_above=1 mean=783841/1174466 var=19200000000/344842596289\ntheta_vr verdict=ESCALATE reason=rate_above_threshold reviews=2 p_above=1 mean=1/2 var=0\nmax_score verdict=ESCALATE reason=rate_above_threshold reviews=1 p_above=1 mean=783841/1174466 var=19200000000/344842596289\nuncertain verdict=ESCALATE reason=rate_above_threshold reviews=1 p_above=1 mean=1177057/1567682 var=38400000000/614406713281\nrandom_lcg verdict=ESCALATE reason=rate_above_threshold reviews=2 p_above=1 mean=1/2 var=0\nfirst_k verdict=ESCALATE reason=rate_above_threshold reviews=1 p_above=1 mean=783841/1174466 var=19200000000/344842596289\n",
+  "sub": "simulate"
+ },
+ "lcg/rank_seed_0.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD undecided\np_above=66629071/138833805\nreview a00 ring=r0 lcg_key=12345\nreview a04 ring=r4 lcg_key=229283573\nreview a02 ring=r2 lcg_key=654583775\nreview a05 ring=r5 lcg_key=1109335178\nreview a01 ring=r1 lcg_key=1406932606\n",
+  "sub": "rank"
+ },
+ "lcg/rank_seed_2147483647.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD undecided\np_above=66629071/138833805\nreview a01 ring=r1 lcg_key=288979989\nreview a04 ring=r4 lcg_key=571035320\nreview a02 ring=r2 lcg_key=646343466\nreview a00 ring=r0 lcg_key=1043980748\nreview a03 ring=r3 lcg_key=1751031067\n",
+  "sub": "rank"
+ },
+ "lcg/rank_seed_7.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD undecided\np_above=66629071/138833805\nreview a05 ring=r5 lcg_key=220562521\nreview a01 ring=r1 lcg_key=642666333\nreview a02 ring=r2 lcg_key=712265938\nreview a00 ring=r0 lcg_key=1282168116\nreview a03 ring=r3 lcg_key=1486001571\n",
+  "sub": "rank"
+ },
+ "pairs/p03_input_too_large__over__bom_rejected.json": {
+  "exit": 2,
+  "stderr": "DENY input_too_large: input exceeds 65536 bytes\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p04_bom_rejected__over__bad_utf8.json": {
+  "exit": 2,
+  "stderr": "DENY bom_rejected: input starts with a UTF-8 BOM\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p05_bad_utf8__over__too_deep.json": {
+  "exit": 2,
+  "stderr": "DENY bad_utf8: input is not strict UTF-8\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p06_too_deep__over__non_finite.json": {
+  "exit": 2,
+  "stderr": "DENY too_deep: nesting depth exceeds 6\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p07_non_finite__over__duplicate_key.json": {
+  "exit": 2,
+  "stderr": "DENY non_finite: NaN or Infinity literal\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p08_duplicate_key__over__bad_json.json": {
+  "exit": 2,
+  "stderr": "DENY duplicate_key: an object repeats a key\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p09_bad_json__over__bad_schema.json": {
+  "exit": 2,
+  "stderr": "DENY bad_json: input is not valid JSON\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p10_bad_schema__over__unknown_key.json": {
+  "exit": 2,
+  "stderr": "DENY bad_schema: top level is not an object with the expected schema\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p11_unknown_key__over__missing_field.json": {
+  "exit": 2,
+  "stderr": "DENY unknown_key: an object has a key outside the schema\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p12_missing_field__over__bad_type.json": {
+  "exit": 2,
+  "stderr": "DENY missing_field: an object lacks a required key\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p13_bad_type__over__bad_rational.json": {
+  "exit": 2,
+  "stderr": "DENY bad_type: a value has the wrong JSON type\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p14_bad_rational__over__bad_id.json": {
+  "exit": 2,
+  "stderr": "DENY bad_rational: a rational string fails the grammar\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p15_bad_id__over__bad_rational.json": {
+  "exit": 2,
+  "stderr": "DENY bad_id: an id string fails the grammar\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p16_bad_id__over__empty_input.json": {
+  "exit": 2,
+  "stderr": "DENY bad_id: an id string fails the grammar\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p17_empty_input__over__count_cap.json": {
+  "exit": 2,
+  "stderr": "DENY empty_input: items list is empty\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p18_insufficient_candidates__over__count_cap.json": {
+  "exit": 2,
+  "stderr": "DENY insufficient_candidates: fewer than 2 items\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p19_count_cap__over__duplicate_id.json": {
+  "exit": 2,
+  "stderr": "DENY count_cap: a size or integer is outside its cap\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p20_duplicate_id__over__unknown_ref.json": {
+  "exit": 2,
+  "stderr": "DENY duplicate_id: an id is used twice\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p21_bad_enum__over__unknown_ref.json": {
+  "exit": 2,
+  "stderr": "DENY bad_enum: a value is outside its enum\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p22_unknown_ref__over__bad_enum.json": {
+  "exit": 2,
+  "stderr": "DENY unknown_ref: an item refers to an undefined bin\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p23_bad_enum__over__bad_on_unmeasured.json": {
+  "exit": 2,
+  "stderr": "DENY bad_enum: a value is outside its enum\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "pairs/p24_bad_on_unmeasured__over__domain_error.json": {
+  "exit": 2,
+  "stderr": "DENY bad_on_unmeasured: on_unmeasured must be HOLD\n",
+  "stdout": "",
+  "sub": "simulate"
+ },
+ "ringcap/mirror_tie_high_bin_first.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD undecided\np_above=1/2\nreview a00 ring=r1 target_gain=25/357\nreview a01 ring=r2 target_gain=25/357\n",
+  "sub": "rank"
+ },
+ "ringcap/mirror_tie_low_bin_first.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD undecided\np_above=1/2\nreview a00 ring=r1 target_gain=25/357\nreview a01 ring=r2 target_gain=25/357\n",
+  "sub": "rank"
+ },
+ "ringcap/pre_reviewed_at_cap.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD ring_caps_or_pool_exhausted\ntarget_vr verdict=HOLD reason=ring_caps_or_pool_exhausted reviews=3 p_above=809960117/1151116725 mean=68403683/153482230 var=153716890214994/5889198731443225\ntheta_vr verdict=ESCALATE reason=rate_above_threshold reviews=3 p_above=1541053697/1594890165 mean=136732115/212652022 var=259553031917394/11305220615172121\nmax_score verdict=HOLD reason=ring_caps_or_pool_exhausted reviews=3 p_above=809960117/1151116725 mean=68403683/153482230 var=153716890214994/5889198731443225\nuncertain verdict=ESCALATE reason=rate_above_threshold reviews=3 p_above=1088325149/1190875125 mean=91151171/158783350 var=156837922297746/6303038059305625\nrandom_lcg verdict=ESCALATE reason=rate_above_threshold reviews=3 p_above=1253398601/1333245045 mean=107819315/177766006 var=198403747123986/7900188222298009\nfirst_k verdict=HOLD reason=ring_caps_or_pool_exhausted reviews=3 p_above=889756601/1071599925 mean=72933299/142879990 var=132794548657746/5103672885600025\n",
+  "sub": "simulate"
+ },
+ "ringcap/pre_reviewed_cap_minus_1.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD ring_caps_or_pool_exhausted\ntarget_vr verdict=HOLD reason=ring_caps_or_pool_exhausted reviews=3 p_above=391170191/526091835 mean=362883487/771601358 var=4259506593022722/148842163916861041\ntheta_vr verdict=ESCALATE reason=rate_above_threshold reviews=3 p_above=6478661197/6927870345 mean=562036159/923716046 var=5609632061197698/213312833409468529\nmax_score verdict=HOLD reason=ring_caps_or_pool_exhausted reviews=3 p_above=391170191/526091835 mean=362883487/771601358 var=4259506593022722/148842163916861041\nuncertain verdict=ESCALATE reason=rate_above_threshold reviews=3 p_above=6478661197/6927870345 mean=562036159/923716046 var=5609632061197698/213312833409468529\nrandom_lcg verdict=HOLD reason=ring_caps_or_pool_exhausted reviews=3 p_above=5062086649/5881289865 mean=425478703/784171982 var=4458194287256322/153731424338452081\nfirst_k verdict=ESCALATE reason=rate_above_threshold reviews=3 p_above=6478661197/6927870345 mean=562036159/923716046 var=5609632061197698/213312833409468529\n",
+  "sub": "simulate"
+ },
+ "ringcap/rank_pre_reviewed_at_cap_first_k.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "ESCALATE rate_above_threshold\np_above=177677827753/195297075105\nreview a03 ring=r1 position=3\nreview a04 ring=r1 position=4\nreview a05 ring=r1 position=5\n",
+  "sub": "rank"
+ },
+ "ringcap/rank_pre_reviewed_at_cap_target.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "ESCALATE rate_above_threshold\np_above=177677827753/195297075105\nreview a08 ring=r1 target_gain=970861452414978563033951253008409696/210841625720072295460681064944605555625\nreview a05 ring=r1 target_gain=850272444579237431330039731184186944/196720855191212494474487902000428711625\nreview a06 ring=r1 target_gain=850272444579237431330039731184186944/196720855191212494474487902000428711625\n",
+  "sub": "rank"
+ },
+ "scenarios/hold_top_A_budget1.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD budget_exhausted\ntarget_vr verdict=HOLD reason=budget_exhausted reviews=1 p_above=4668354173641/5543853913785 mean=446579956095/739180521838 var=7364437889059859937922/136596960966174498724561\ntheta_vr verdict=ESCALATE reason=rate_above_threshold reviews=1 p_above=6178811616577/6726827205945 mean=611810492255/896910294126 var=9540796533887879796098/201112018927296957525969\nmax_score verdict=HOLD reason=budget_exhausted reviews=1 p_above=4668354173641/5543853913785 mean=446579956095/739180521838 var=7364437889059859937922/136596960966174498724561\nuncertain verdict=ESCALATE reason=rate_above_threshold reviews=1 p_above=6178811616577/6726827205945 mean=611810492255/896910294126 var=9540796533887879796098/201112018927296957525969\nrandom_lcg verdict=HOLD reason=budget_exhausted reviews=1 p_above=2849363203309/7022570528985 mean=292600565743/936342737198 var=10648252256221971005922/219184430375860723222801\nfirst_k verdict=HOLD reason=budget_exhausted reviews=1 p_above=4668354173641/5543853913785 mean=446579956095/739180521838 var=7364437889059859937922/136596960966174498724561\n",
+  "sub": "simulate"
+ },
+ "scenarios/policies_disagree_witness.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "ESCALATE policies_disagree\ntarget_vr verdict=ESCALATE reason=rate_above_threshold reviews=1 p_above=19748470/25803383 mean=22035461/25803383 var=2360401099806408/32624914137989761\ntheta_vr verdict=ESCALATE reason=rate_above_threshold reviews=1 p_above=19748470/25803383 mean=22035461/25803383 var=2360401099806408/32624914137989761\nmax_score verdict=HEALTHY reason=rate_at_or_below_threshold reviews=1 p_above=0 mean=185165/777479 var=537494602632/29619206176609\nuncertain verdict=HEALTHY reason=rate_at_or_below_threshold reviews=1 p_above=0 mean=185165/777479 var=537494602632/29619206176609\nrandom_lcg verdict=ESCALATE reason=rate_above_threshold reviews=1 p_above=19748470/25803383 mean=22035461/25803383 var=2360401099806408/32624914137989761\nfirst_k verdict=ESCALATE reason=rate_above_threshold reviews=1 p_above=19748470/25803383 mean=22035461/25803383 var=2360401099806408/32624914137989761\n",
+  "sub": "simulate"
+ },
+ "scenarios/rank_A_first_k.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD undecided\np_above=21522779897873/29197986184125\nreview a00 ring=r1 position=0\nreview a01 ring=r2 position=1\nreview a02 ring=r3 position=2\nreview a03 ring=r1 position=3\nreview a04 ring=r2 position=4\n",
+  "sub": "rank"
+ },
+ "scenarios/rank_A_max_score.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD undecided\np_above=21522779897873/29197986184125\nreview a00 ring=r1 score_bin=s4\nreview a05 ring=r3 score_bin=s4\nreview a06 ring=r1 score_bin=s4\nreview a08 ring=r3 score_bin=s3\nreview a01 ring=r2 score_bin=s2\n",
+  "sub": "rank"
+ },
+ "scenarios/rank_A_target.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD undecided\np_above=21522779897873/29197986184125\nreview a00 ring=r1 target_gain=42398020065302130923630229513100248230696289856/1219118147967041874722212644538265844845958890625\nreview a05 ring=r3 target_gain=42398020065302130923630229513100248230696289856/1219118147967041874722212644538265844845958890625\nreview a06 ring=r1 target_gain=42398020065302130923630229513100248230696289856/1219118147967041874722212644538265844845958890625\nreview a08 ring=r3 target_gain=109244410170711936916222154908396481541228852512/3186385013778147623304240375611165873950618171875\nreview a01 ring=r2 target_gain=10361504930579555907979114201610592473455739168/368493561809226047643650926575754000388867296875\n",
+  "sub": "rank"
+ },
+ "scenarios/rank_A_theta_vr.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD undecided\np_above=21522779897873/29197986184125\nreview a01 ring=r2 theta_gain=30705818283073555268328411629643817511998592/1637749163596560211749559673670017779506076875\nreview a03 ring=r1 theta_gain=30705818283073555268328411629643817511998592/1637749163596560211749559673670017779506076875\nreview a04 ring=r2 theta_gain=30705818283073555268328411629643817511998592/1637749163596560211749559673670017779506076875\nreview a08 ring=r3 theta_gain=257299061797567200930046062521794558637875328/14161711172347322770241068336049626106447191875\nreview a02 ring=r3 theta_gain=107547514268565241951945360582002600428280064/6205434777540598311488672254721264730600650625\n",
+  "sub": "rank"
+ },
+ "scenarios/rank_A_uncertain.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD undecided\np_above=21522779897873/29197986184125\nreview a01 ring=r2 distance_to_half=4627631031/117971661350\nreview a03 ring=r1 distance_to_half=4627631031/117971661350\nreview a04 ring=r2 distance_to_half=4627631031/117971661350\nreview a08 ring=r3 distance_to_half=37592277157/353914984050\nreview a02 ring=r3 distance_to_half=71483381743/353914984050\n",
+  "sub": "rank"
+ },
+ "scenarios/scen_A_beats_baselines.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "ESCALATE rate_above_threshold\ntarget_vr verdict=ESCALATE reason=rate_above_threshold reviews=2 p_above=68128967773/73604510485 mean=338718525689/500510671298 var=2790781456882082360226/62627733020793650251201\ntheta_vr verdict=ESCALATE reason=rate_above_threshold reviews=1 p_above=6178811616577/6726827205945 mean=611810492255/896910294126 var=9540796533887879796098/201112018927296957525969\nmax_score verdict=HOLD reason=budget_exhausted reviews=5 p_above=391170191/526091835 mean=362883487/771601358 var=4259506593022722/148842163916861041\nuncertain verdict=ESCALATE reason=rate_above_threshold reviews=1 p_above=6178811616577/6726827205945 mean=611810492255/896910294126 var=9540796533887879796098/201112018927296957525969\nrandom_lcg verdict=HOLD reason=budget_exhausted reviews=5 p_above=5062086649/5881289865 mean=425478703/784171982 var=4458194287256322/153731424338452081\nfirst_k verdict=ESCALATE reason=rate_above_threshold reviews=2 p_above=1386808067609/1463662770405 mean=138885152067/195155036054 var=398117463317975449234/9521372024309509972729\n",
+  "sub": "simulate"
+ },
+ "scenarios/scen_B_boundary.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "ESCALATE rate_above_threshold\ntarget_vr verdict=ESCALATE reason=rate_above_threshold reviews=5 p_above=101728165414495/108798573989409 mean=44434134995147/72532382659606 var=182891383673068100810498778/6576183167849391447580094045\ntheta_vr verdict=HOLD reason=budget_exhausted reviews=5 p_above=66283146745615/84133849779681 mean=27264174653771/56089233186454 var=105562685221525903626145818/3932502599305515917911367645\nmax_score verdict=ESCALATE reason=rate_above_threshold reviews=5 p_above=93580455142315/102424576673553 mean=40405283066219/68283051115702 var=169959668432624703166910442/5828218837086965183738691005\nuncertain verdict=HOLD reason=budget_exhausted reviews=5 p_above=60268081888915/90672766139121 mean=25627460475371/60448510759414 var=116424354743315183016376458/4567528066288737653737029245\nrandom_lcg verdict=HOLD reason=budget_exhausted reviews=5 p_above=5889365456705/7702535833779 mean=26750585602955/56485262781046 var=105296531792497359790824138/3988231139304775622671067645\nfirst_k verdict=HOLD reason=budget_exhausted reviews=5 p_above=4828341243995/5382934546881 mean=34280126361515/61006591531318 var=120635329173980156512304682/4652255262836351395218521405\n",
+  "sub": "simulate"
+ },
+ "scenarios/scen_C_ringcap1.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "ESCALATE rate_above_threshold\ntarget_vr verdict=ESCALATE reason=rate_above_threshold reviews=2 p_above=68128967773/73604510485 mean=338718525689/500510671298 var=2790781456882082360226/62627733020793650251201\ntheta_vr verdict=ESCALATE reason=rate_above_threshold reviews=1 p_above=6178811616577/6726827205945 mean=611810492255/896910294126 var=9540796533887879796098/201112018927296957525969\nmax_score verdict=HOLD reason=ring_caps_or_pool_exhausted reviews=3 p_above=131679510997/164004299745 mean=11467548007/21867239966 var=4330536149231291874/119544045932656920289\nuncertain verdict=ESCALATE reason=rate_above_threshold reviews=1 p_above=6178811616577/6726827205945 mean=611810492255/896910294126 var=9540796533887879796098/201112018927296957525969\nrandom_lcg verdict=HOLD reason=ring_caps_or_pool_exhausted reviews=3 p_above=131679510997/164004299745 mean=11467548007/21867239966 var=4330536149231291874/119544045932656920289\nfirst_k verdict=ESCALATE reason=rate_above_threshold reviews=2 p_above=1386808067609/1463662770405 mean=138885152067/195155036054 var=398117463317975449234/9521372024309509972729\n",
+  "sub": "simulate"
+ },
+ "scenarios/worst_2505_bits.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD budget_exhausted\ntarget_vr verdict=HOLD reason=budget_exhausted reviews=5 p_above=17075796122172700253977051305990793098915347905645390397192990142777693225502402895162051137557145155620866614107486691112059656011741252124385378734339513647/27021720445927201828336468751411378413254230055740690145113218673443437010717691325425299538174216583432968084581200867690402665720917808880034606708048037018 mean=737756133972992129021331592110258311011008628641640669854752200295833102043672996141201093173145302306206660654930457851514386185196723441066195551130401158817/1310553441627469288674318734443451853042830157703423472037991105662006695019808029283127027601449504296498952102188242082984529287464513730681678425340329795373 var=40406931665265958506708930152829759845729363132217855424322511759070074897928073626805043401487096542117827359317231156296980890181564677887506351327280739111865930181021168055048738299276246161505286553075693858715150889655852987930214256407655083336772375160750493703026157844694819171014057152733825482921184909585/1717550323361604552181619199740717628673508143717137663101542840236112851145288444216796940950079532454860608791852633886272966889154416820839960154369300901758730613440915239934186179608026056634477842874391318704655641927474964999013563304746954926360740043801525700706301101234282879034169525476702224668628052209129\ntheta_vr verdict=HOLD reason=budget_exhausted reviews=5 p_above=17075796122172700253977051305990793098915347905645390397192990142777693225502402895162051137557145155620866614107486691112059656011741252124385378734339513647/27021720445927201828336468751411378413254230055740690145113218673443437010717691325425299538174216583432968084581200867690402665720917808880034606708048037018 mean=737756133972992129021331592110258311011008628641640669854752200295833102043672996141201093173145302306206660654930457851514386185196723441066195551130401158817/1310553441627469288674318734443451853042830157703423472037991105662006695019808029283127027601449504296498952102188242082984529287464513730681678425340329795373 var=40406931665265958506708930152829759845729363132217855424322511759070074897928073626805043401487096542117827359317231156296980890181564677887506351327280739111865930181021168055048738299276246161505286553075693858715150889655852987930214256407655083336772375160750493703026157844694819171014057152733825482921184909585/1717550323361604552181619199740717628673508143717137663101542840236112851145288444216796940950079532454860608791852633886272966889154416820839960154369300901758730613440915239934186179608026056634477842874391318704655641927474964999013563304746954926360740043801525700706301101234282879034169525476702224668628052209129\nmax_score verdict=HOLD reason=budget_exhausted reviews=5 p_above=10642458723328498252214647041885807979930811528680993093540235912365140455293295898255440355909572532131713347690929507301254981171987143820420037937223198886411/19073697238533411384771832443858063346538551346241047222661709642327527171013808316499540018980486108755351945876569952079217705237796408425216989210562222320062 mean=495648979785043317687083377390779967043425525768301455159210910729035492194514312329958136483167927779140961255207811839189820470375837252648461691595292956242830/925074316068870452161433873527116072307119740292690790299092917652885067794169703350227690920553576274634569375013642675842058704033125808623023976712267782523007 var=20718862017029595020662002414731531082518286243081994759224812305245554255064932182837437032815942250827538282555428165024817112333301765894070851922070308895642399285785392870964524751670344586043655946131733195951510581136480716132870603824937831155785951808853176457972387506807049224450521967023834390144621462442263408/855762490250288428856441463445575167786138203197198091359050210469536589996752212106007379102002224385560516156217895116257747983290848301941576515723145807545389034072575361327583622590783247793908039983148303659513894107808860121023811240124743689616433306068551533940560118404097232381110159125011659251905595994484322049\nuncertain verdict=HOLD reason=budget_exhausted reviews=5 p_above=17075796122172700253977051305990793098915347905645390397192990142777693225502402895162051137557145155620866614107486691112059656011741252124385378734339513647/27021720445927201828336468751411378413254230055740690145113218673443437010717691325425299538174216583432968084581200867690402665720917808880034606708048037018 mean=737756133972992129021331592110258311011008628641640669854752200295833102043672996141201093173145302306206660654930457851514386185196723441066195551130401158817/1310553441627469288674318734443451853042830157703423472037991105662006695019808029283127027601449504296498952102188242082984529287464513730681678425340329795373 var=40406931665265958506708930152829759845729363132217855424322511759070074897928073626805043401487096542117827359317231156296980890181564677887506351327280739111865930181021168055048738299276246161505286553075693858715150889655852987930214256407655083336772375160750493703026157844694819171014057152733825482921184909585/1717550323361604552181619199740717628673508143717137663101542840236112851145288444216796940950079532454860608791852633886272966889154416820839960154369300901758730613440915239934186179608026056634477842874391318704655641927474964999013563304746954926360740043801525700706301101234282879034169525476702224668628052209129\nrandom_lcg verdict=HOLD reason=budget_exhausted reviews=5 p_above=17075796122172700253977051305990793098915347905645390397192990142777693225502402895162051137557145155620866614107486691112059656011741252124385378734339513647/27021720445927201828336468751411378413254230055740690145113218673443437010717691325425299538174216583432968084581200867690402665720917808880034606708048037018 mean=737756133972992129021331592110258311011008628641640669854752200295833102043672996141201093173145302306206660654930457851514386185196723441066195551130401158817/1310553441627469288674318734443451853042830157703423472037991105662006695019808029283127027601449504296498952102188242082984529287464513730681678425340329795373 var=40406931665265958506708930152829759845729363132217855424322511759070074897928073626805043401487096542117827359317231156296980890181564677887506351327280739111865930181021168055048738299276246161505286553075693858715150889655852987930214256407655083336772375160750493703026157844694819171014057152733825482921184909585/1717550323361604552181619199740717628673508143717137663101542840236112851145288444216796940950079532454860608791852633886272966889154416820839960154369300901758730613440915239934186179608026056634477842874391318704655641927474964999013563304746954926360740043801525700706301101234282879034169525476702224668628052209129\nfirst_k verdict=HOLD reason=budget_exhausted reviews=5 p_above=17075796122172700253977051305990793098915347905645390397192990142777693225502402895162051137557145155620866614107486691112059656011741252124385378734339513647/27021720445927201828336468751411378413254230055740690145113218673443437010717691325425299538174216583432968084581200867690402665720917808880034606708048037018 mean=737756133972992129021331592110258311011008628641640669854752200295833102043672996141201093173145302306206660654930457851514386185196723441066195551130401158817/1310553441627469288674318734443451853042830157703423472037991105662006695019808029283127027601449504296498952102188242082984529287464513730681678425340329795373 var=40406931665265958506708930152829759845729363132217855424322511759070074897928073626805043401487096542117827359317231156296980890181564677887506351327280739111865930181021168055048738299276246161505286553075693858715150889655852987930214256407655083336772375160750493703026157844694819171014057152733825482921184909585/1717550323361604552181619199740717628673508143717137663101542840236112851145288444216796940950079532454860608791852633886272966889154416820839960154369300901758730613440915239934186179608026056634477842874391318704655641927474964999013563304746954926360740043801525700706301101234282879034169525476702224668628052209129\n",
+  "sub": "simulate"
+ },
+ "stop/decided_from_start.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "ESCALATE rate_above_threshold\ntarget_vr verdict=ESCALATE reason=rate_above_threshold reviews=0 p_above=1 mean=3525989/5479114 var=384000000000/7505172556249\ntheta_vr verdict=ESCALATE reason=rate_above_threshold reviews=2 p_above=1 mean=1/2 var=0\nmax_score verdict=ESCALATE reason=rate_above_threshold reviews=5 p_above=1 mean=1/2 var=0\nuncertain verdict=ESCALATE reason=rate_above_threshold reviews=5 p_above=1 mean=1/2 var=0\nrandom_lcg verdict=ESCALATE reason=rate_above_threshold reviews=5 p_above=1 mean=1/2 var=0\nfirst_k verdict=ESCALATE reason=rate_above_threshold reviews=5 p_above=1 mean=1/2 var=0\n",
+  "sub": "simulate"
+ },
+ "stop/revert_to_hold_false.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "HOLD budget_exhausted\ntarget_vr verdict=HOLD reason=budget_exhausted reviews=5 p_above=352339/404745 mean=2741/4906 var=23179218/752151125\ntheta_vr verdict=HOLD reason=budget_exhausted reviews=5 p_above=280087/380985 mean=2165/4618 var=20174562/666435125\nmax_score verdict=HOLD reason=budget_exhausted reviews=5 p_above=352339/404745 mean=2741/4906 var=23179218/752151125\nuncertain verdict=HOLD reason=budget_exhausted reviews=5 p_above=280087/380985 mean=2165/4618 var=20174562/666435125\nrandom_lcg verdict=HOLD reason=budget_exhausted reviews=5 p_above=385111/428505 mean=3029/5194 var=25316418/843051125\nfirst_k verdict=HOLD reason=budget_exhausted reviews=5 p_above=352339/404745 mean=2741/4906 var=23179218/752151125\n",
+  "sub": "simulate"
+ },
+ "stop/revert_true.json": {
+  "exit": 1,
+  "stderr": "",
+  "stdout": "ESCALATE rate_above_threshold\ntarget_vr verdict=ESCALATE reason=rate_above_threshold reviews=0 p_above=3307307831/3571612605 mean=32626297/43292274 var=3214156365276898/58569405877846125\ntheta_vr verdict=ESCALATE reason=rate_above_threshold reviews=0 p_above=3307307831/3571612605 mean=32626297/43292274 var=3214156365276898/58569405877846125\nmax_score verdict=ESCALATE reason=rate_above_threshold reviews=0 p_above=3307307831/3571612605 mean=32626297/43292274 var=3214156365276898/58569405877846125\nuncertain verdict=ESCALATE reason=rate_above_threshold reviews=0 p_above=3307307831/3571612605 mean=32626297/43292274 var=3214156365276898/58569405877846125\nrandom_lcg verdict=ESCALATE reason=rate_above_threshold reviews=0 p_above=3307307831/3571612605 mean=32626297/43292274 var=3214156365276898/58569405877846125\nfirst_k verdict=ESCALATE reason=rate_above_threshold reviews=0 p_above=3307307831/3571612605 mean=32626297/43292274 var=3214156365276898/58569405877846125\n",
+  "sub": "simulate"
+ }
+}

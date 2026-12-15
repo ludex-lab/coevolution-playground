@@ -1,0 +1,176 @@
+{
+ "schema": "w58-rulebook/1",
+ "events": [
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r0a",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r0b",
+   "caretaker": "C2"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r0c",
+   "caretaker": "C3"
+  },
+  {
+   "week": 0,
+   "kind": "cite",
+   "rule": "r0b",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "cite",
+   "rule": "r0c",
+   "caretaker": "C1"
+  },
+  {
+   "week": 1,
+   "kind": "add",
+   "rule": "r1a",
+   "caretaker": "C1"
+  },
+  {
+   "week": 1,
+   "kind": "add",
+   "rule": "r1b",
+   "caretaker": "C2"
+  },
+  {
+   "week": 1,
+   "kind": "add",
+   "rule": "r1c",
+   "caretaker": "C3"
+  },
+  {
+   "week": 1,
+   "kind": "retire",
+   "rule": "r0a",
+   "caretaker": "C1"
+  },
+  {
+   "week": 1,
+   "kind": "cite",
+   "rule": "r1b",
+   "caretaker": "C1"
+  },
+  {
+   "week": 1,
+   "kind": "cite",
+   "rule": "r1c",
+   "caretaker": "C1"
+  },
+  {
+   "week": 2,
+   "kind": "add",
+   "rule": "r2a",
+   "caretaker": "C1"
+  },
+  {
+   "week": 2,
+   "kind": "add",
+   "rule": "r2b",
+   "caretaker": "C2"
+  },
+  {
+   "week": 2,
+   "kind": "add",
+   "rule": "r2c",
+   "caretaker": "C3"
+  },
+  {
+   "week": 2,
+   "kind": "retire",
+   "rule": "r1a",
+   "caretaker": "C1"
+  },
+  {
+   "week": 2,
+   "kind": "cite",
+   "rule": "r2b",
+   "caretaker": "C1"
+  },
+  {
+   "week": 2,
+   "kind": "cite",
+   "rule": "r2c",
+   "caretaker": "C1"
+  },
+  {
+   "week": 3,
+   "kind": "add",
+   "rule": "r3a",
+   "caretaker": "C1"
+  },
+  {
+   "week": 3,
+   "kind": "add",
+   "rule": "r3b",
+   "caretaker": "C2"
+  },
+  {
+   "week": 3,
+   "kind": "add",
+   "rule": "r3c",
+   "caretaker": "C3"
+  },
+  {
+   "week": 3,
+   "kind": "cite",
+   "rule": "r3b",
+   "caretaker": "C1"
+  },
+  {
+   "week": 3,
+   "kind": "cite",
+   "rule": "r3c",
+   "caretaker": "C1"
+  },
+  {
+   "week": 3,
+   "kind": "cite",
+   "rule": "r0b",
+   "caretaker": "C1"
+  },
+  {
+   "week": 3,
+   "kind": "cite",
+   "rule": "r0c",
+   "caretaker": "C1"
+  },
+  {
+   "week": 3,
+   "kind": "cite",
+   "rule": "r1b",
+   "caretaker": "C1"
+  },
+  {
+   "week": 3,
+   "kind": "cite",
+   "rule": "r1c",
+   "caretaker": "C1"
+  }
+ ],
+ "params": {
+  "caretakers": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "as_of_week": 4,
+  "expiry_week": 60,
+  "dead_weeks": 2,
+  "dead_threshold": "1/3",
+  "monotone_k": 3,
+  "sunset": "off",
+  "on_unmeasured": "HOLD",
+  "on_expiry": "HOLD"
+ }
+}

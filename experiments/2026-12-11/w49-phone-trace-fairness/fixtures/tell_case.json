@@ -1,0 +1,72 @@
+{
+  "title": "One message gives it all away",
+  "slots": {
+    "q_a": [
+      "a1",
+      "a2",
+      "a3"
+    ],
+    "q_b": [
+      "b1",
+      "b2",
+      "b3"
+    ],
+    "q_c": [
+      "c1",
+      "c2",
+      "c3"
+    ]
+  },
+  "answer": {
+    "q_a": "a3",
+    "q_b": "b3",
+    "q_c": "c3"
+  },
+  "items": [
+    {
+      "id": "m1",
+      "channel": "msg",
+      "time": "09:00",
+      "text": "Message states all three.",
+      "facts": [
+        {
+          "require": {
+            "q_a": "a3",
+            "q_b": "b3",
+            "q_c": "c3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "channel": "photo",
+      "time": "09:30",
+      "text": "Photo rules out a1.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_a": [
+              "a1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "t1",
+      "channel": "txn",
+      "time": "10:00",
+      "text": "Receipt rules out b1.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_b": [
+              "b1"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

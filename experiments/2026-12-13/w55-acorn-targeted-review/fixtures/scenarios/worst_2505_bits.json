@@ -1,0 +1,238 @@
+{
+ "schema": "w55-simulate/1",
+ "grid": [
+  "18/97",
+  "28/97",
+  "32/97",
+  "33/97",
+  "36/97",
+  "37/97",
+  "41/97",
+  "49/97",
+  "51/97",
+  "53/97",
+  "56/97",
+  "58/97",
+  "61/97",
+  "66/97",
+  "69/97",
+  "70/97",
+  "71/97",
+  "75/97",
+  "83/97",
+  "91/97",
+  "95/97"
+ ],
+ "prior": [
+  "31/563",
+  "7/563",
+  "41/563",
+  "26/563",
+  "40/563",
+  "27/563",
+  "29/563",
+  "30/563",
+  "7/563",
+  "22/563",
+  "27/563",
+  "38/563",
+  "11/563",
+  "29/563",
+  "38/563",
+  "36/563",
+  "7/563",
+  "26/563",
+  "28/563",
+  "21/563",
+  "42/563"
+ ],
+ "bins": [
+  {
+   "id": "s0",
+   "l1": "852/941",
+   "l0": "911/937"
+  },
+  {
+   "id": "s1",
+   "l1": "89/941",
+   "l0": "26/937"
+  }
+ ],
+ "items": [
+  {
+   "id": "a00",
+   "ring": "r0",
+   "bin": "s0",
+   "review": "none",
+   "truth": "present"
+  },
+  {
+   "id": "a01",
+   "ring": "r1",
+   "bin": "s0",
+   "review": "none",
+   "truth": "absent"
+  },
+  {
+   "id": "a02",
+   "ring": "r2",
+   "bin": "s0",
+   "review": "none",
+   "truth": "present"
+  },
+  {
+   "id": "a03",
+   "ring": "r3",
+   "bin": "s0",
+   "review": "none",
+   "truth": "present"
+  },
+  {
+   "id": "a04",
+   "ring": "r4",
+   "bin": "s0",
+   "review": "none",
+   "truth": "absent"
+  },
+  {
+   "id": "a05",
+   "ring": "r5",
+   "bin": "s0",
+   "review": "none",
+   "truth": "absent"
+  },
+  {
+   "id": "a06",
+   "ring": "r6",
+   "bin": "s0",
+   "review": "none",
+   "truth": "absent"
+  },
+  {
+   "id": "a07",
+   "ring": "r7",
+   "bin": "s0",
+   "review": "none",
+   "truth": "absent"
+  },
+  {
+   "id": "a08",
+   "ring": "r0",
+   "bin": "s0",
+   "review": "none",
+   "truth": "present"
+  },
+  {
+   "id": "a09",
+   "ring": "r1",
+   "bin": "s0",
+   "review": "none",
+   "truth": "present"
+  },
+  {
+   "id": "a10",
+   "ring": "r2",
+   "bin": "s0",
+   "review": "none",
+   "truth": "present"
+  },
+  {
+   "id": "a11",
+   "ring": "r3",
+   "bin": "s0",
+   "review": "none",
+   "truth": "absent"
+  },
+  {
+   "id": "a12",
+   "ring": "r4",
+   "bin": "s0",
+   "review": "none",
+   "truth": "absent"
+  },
+  {
+   "id": "a13",
+   "ring": "r5",
+   "bin": "s0",
+   "review": "none",
+   "truth": "absent"
+  },
+  {
+   "id": "a14",
+   "ring": "r6",
+   "bin": "s0",
+   "review": "none",
+   "truth": "absent"
+  },
+  {
+   "id": "a15",
+   "ring": "r7",
+   "bin": "s0",
+   "review": "none",
+   "truth": "present"
+  },
+  {
+   "id": "a16",
+   "ring": "r0",
+   "bin": "s0",
+   "review": "none",
+   "truth": "present"
+  },
+  {
+   "id": "a17",
+   "ring": "r1",
+   "bin": "s0",
+   "review": "none",
+   "truth": "present"
+  },
+  {
+   "id": "a18",
+   "ring": "r2",
+   "bin": "s0",
+   "review": "none",
+   "truth": "absent"
+  },
+  {
+   "id": "a19",
+   "ring": "r3",
+   "bin": "s1",
+   "review": "none",
+   "truth": "absent"
+  },
+  {
+   "id": "a20",
+   "ring": "r4",
+   "bin": "s0",
+   "review": "none",
+   "truth": "absent"
+  },
+  {
+   "id": "a21",
+   "ring": "r5",
+   "bin": "s0",
+   "review": "none",
+   "truth": "present"
+  },
+  {
+   "id": "a22",
+   "ring": "r6",
+   "bin": "s0",
+   "review": "none",
+   "truth": "absent"
+  },
+  {
+   "id": "a23",
+   "ring": "r7",
+   "bin": "s0",
+   "review": "none",
+   "truth": "absent"
+  }
+ ],
+ "threshold": "51/100",
+ "alpha": "1/10",
+ "budget": 5,
+ "ring_cap": 3,
+ "seed": 1,
+ "stop_on_decision": false,
+ "on_unmeasured": "HOLD"
+}

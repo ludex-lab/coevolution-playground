@@ -1,0 +1,1 @@
+{"schema": "w53-select/1", "candidates": [{"id": "t9", "outputs": [[1, 0], [2, 1, 0], [2]]}, {"id": "t7", "outputs": [[2, 1], [2, 2, 2], [2]]}, {"id": "t5", "outputs": [[2, 1], [2, 2, 2], [2]]}, {"id": "t3", "outputs": [[1, 2], [1, 0, 1], [2]]}, {"id": "t1", "outputs": [[2, 1], [2, 1, 2], [2]]}], "on_unmeasured": "HOLD"}

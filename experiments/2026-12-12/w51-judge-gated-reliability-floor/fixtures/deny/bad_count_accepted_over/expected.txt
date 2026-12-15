@@ -1,0 +1,2 @@
+exit=2
+DENY bad_count: gated.accepted must be in 0..gated.n

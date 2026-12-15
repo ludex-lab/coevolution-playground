@@ -1,0 +1,16 @@
+exit=1
+case estimand=item_fixed K=1 K_cal=1 gold_design=class_stratified attested=true on_expiry=HOLD on_unmeasured=HOLD
+calibration judge_id=toy-judge-a gold_source=hand-labelled sample of the same gated items calibrated_on=2026-12-10
+thresholds j_floor=0.500000 exact=1/2 min_per_class=30 slip_tolerance=0.050000 exact=1/20 z2=3.8416
+gated accepted=2000 n=4000 r=0.500000 exact=1/2 (unit: rate)
+gold n_gold=400 n1=200 n0=200 x1=180 x0=76 classes=ok
+gate q1_hat=0.900000 q0_hat=0.380000 (unit: rate)
+J J_hat=+0.520000 exact=13/25 ci95=[+0.440886, +0.599114] (Agresti-Coull, unit: rate difference) J_lb_vs_floor=below
+gold_mean n/a (class_stratified gold; never used as a fallback)
+ppi_tuned n/a (class_stratified gold)
+ppi_classic n/a (class_stratified gold)
+rg suppressed (needs classes ok, K_cal=K and J lower 95% bound >= j_floor)
+slip n/a (no unclipped unbiased estimate)
+finding HOLD below_reliability_floor: J lower 95% bound < j_floor=1/2 (J_hat=+0.520000 exact=13/25)
+finding HOLD no_unbiased_fallback: class_stratified gold and no reported rg
+verdict HOLD below_reliability_floor

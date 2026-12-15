@@ -1,0 +1,88 @@
+== w50-rule-sunset-quota run_tests.sh ==
+-- unittest
+unittest test_gate: 38 tests
+unittest test_oracle: 9 tests
+unittest: ran 47, failures=0, errors=0, skipped=0
+-- fixtures (CLI)
+book_over_cap                        exit=1 ESCALATE book_over_cap findings=1
+boundary_caps                        exit=0 HEALTHY findings=0
+budget_breach                        exit=1 ESCALATE budget_breach findings=1
+conflict                             exit=1 ESCALATE conflict findings=1
+cost_short                           exit=1 ESCALATE cost_short findings=1
+creation_spike                       exit=1 ESCALATE creation_spike findings=1
+healthy                              exit=0 HEALTHY findings=0
+healthy_empty_book                   exit=0 HEALTHY findings=0
+late_renew_is_not_revival            exit=1 HOLD zombie_rule findings=2
+quota_breach                         exit=1 ESCALATE quota_breach findings=1
+retired_apply                        exit=1 HOLD zombie_rule findings=1
+unmeasured                           exit=1 HOLD unmeasured findings=1
+zombie_escalate                      exit=1 ESCALATE zombie_rule findings=1
+zombie_hold                          exit=1 HOLD zombie_rule findings=1
+deny/agents_empty                    exit=2 DENY bad_value: case.agents: count 0 not in 1..8
+deny/agents_over_cap                 exit=2 DENY bad_value: case.agents: count 9 not in 1..8
+deny/bad_day                         exit=2 DENY bad_day: case.as_of_day: 21 not in 0..20
+deny/bad_directive                   exit=2 DENY bad_directive: rules[0].directive: set:
+deny/bad_json                        exit=2 DENY bad_json: rules: unparseable JSON
+deny/bad_on_unmeasured               exit=2 DENY bad_on_unmeasured: case.on_unmeasured: must be HOLD
+deny/bad_on_zombie                   exit=2 DENY bad_on_zombie: case.on_zombie: must be HOLD or ESCALATE
+deny/bad_type                        exit=2 DENY bad_type: case.days: expected an integer
+deny/bad_value                       exit=2 DENY bad_value: case.sunset_days: must be >= 1
+deny/bom                             exit=2 DENY bad_json: case: UTF-8 byte order mark
+deny/bool_as_int                     exit=2 DENY bad_type: case.quota_per_agent: expected an integer
+deny/days_over_cap                   exit=2 DENY bad_value: case.days: 61 not in 1..60
+deny/days_zero                       exit=2 DENY bad_value: case.days: 0 not in 1..60
+deny/deep_list                       exit=2 DENY bad_json: case: unparseable JSON
+deny/deep_object                     exit=2 DENY bad_json: rules: unparseable JSON
+deny/duplicate_key                   exit=2 DENY bad_json: case: unparseable JSON
+deny/duplicate_rule_id               exit=2 DENY duplicate_rule_id: events[1].rule_id: r1
+deny/event_after_as_of               exit=2 DENY bad_day: events[0].day: 13 after as_of_day 12
+deny/events_out_of_order             exit=2 DENY events_out_of_order: events[1]: (day, seq) = (1, 1) not after (1, 1)
+deny/events_over_cap                 exit=2 DENY bad_value: events: 501 events over cap 500
+deny/float_as_int                    exit=2 DENY bad_type: case.days: expected an integer
+deny/huge_float                      exit=2 DENY bad_json: case: unparseable JSON
+deny/huge_int                        exit=2 DENY bad_json: case: unparseable JSON
+deny/infinity                        exit=2 DENY bad_json: case: unparseable JSON
+deny/missing_field                   exit=2 DENY missing_field: case: missing book_cap
+deny/missing_file                    exit=2 DENY missing_file: events: cannot read fixtures/deny/missing_file/events.json
+deny/nan                             exit=2 DENY bad_json: case: unparseable JSON
+deny/negative_spent                  exit=2 DENY bad_value: events[0].actions_spent: must be >= 0
+deny/newline_in_id                   exit=2 DENY duplicate_rule_id: rules[1].id: r\n1
+deny/non_utf8                        exit=2 DENY bad_json: rules: not UTF-8
+deny/not_object                      exit=2 DENY not_object: case: top level is not an object
+deny/not_owner                       exit=2 DENY not_owner: events[0]: a2 may not renew rule r1 owned by a1
+deny/null_as_int                     exit=2 DENY bad_type: case.book_cap: expected an integer
+deny/oversized                       exit=2 DENY oversized: events: more than 65536 bytes
+deny/recreate_after_expiry           exit=2 DENY duplicate_rule_id: events[0].rule_id: r1
+deny/rules_over_cap                  exit=2 DENY bad_value: rules: 65 rules over cap 64
+deny/rules_total_over_cap            exit=2 DENY bad_value: events[0]: rule total over cap 64
+deny/unknown_agent                   exit=2 DENY unknown_agent: events[0].agent: a9
+deny/unknown_key                     exit=2 DENY unknown_key: case: unknown key colour
+deny/unknown_op                      exit=2 DENY unknown_op: events[0].op: erase
+deny/unknown_rule_id                 exit=2 DENY unknown_rule_id: events[0].rule_id: r99
+-- mutants
+mutant sunset_strict_lt                 KILLED (mismatches=4)
+mutant quota_off_by_one                 KILLED (mismatches=5)
+mutant cap_off_by_one                   KILLED (mismatches=4)
+mutant renew_revives_zombie             KILLED (mismatches=2)
+mutant retired_treated_as_live          KILLED (mismatches=4)
+mutant spike_window_off_by_one          KILLED (mismatches=2)
+mutant on_zombie_fallback               KILLED (mismatches=2)
+mutant conflict_ignores_key             KILLED (mismatches=2)
+mutant same_day_order_bug               KILLED (mismatches=4)
+mutant budget_summed_across_days        KILLED (mismatches=4)
+mutant oversize_limit_is_inclusive      KILLED (mismatches=1)
+mutant deep_nesting_uncaught            KILLED (mismatches=2)
+mutant one_line_escape_removed          KILLED (mismatches=2)
+mutant unmeasured_treated_as_zero_cost  KILLED (mismatches=2)
+mutant not_owner_unchecked              KILLED (mismatches=1)
+mutant same_set_value_clashes           KILLED (mismatches=2)
+mutant duplicate_json_key_merged        KILLED (mismatches=1)
+mutant control (unmutated)              SURVIVED (mismatches=0)
+mutants: 17 total, killed=17, survived=0, crash=0, timeout=0, runner_error=0; control SURVIVED
+-- demo
+demo: 2 runs byte-identical=True, equal to transcript.md=True (8840 bytes)
+-- SHA256SUMS
+sha256sum -c SHA256SUMS: OK (232 files)
+-- bytecode
+__pycache__/.pyc entries: 0
+== all checks passed ==

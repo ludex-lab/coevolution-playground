@@ -1,0 +1,2 @@
+exit=2
+DENY bad_json: Expecting value at line 1 column 6

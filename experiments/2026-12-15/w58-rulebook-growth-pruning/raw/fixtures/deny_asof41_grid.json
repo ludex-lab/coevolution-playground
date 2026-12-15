@@ -1,0 +1,170 @@
+{
+ "schema": "w58-rulebook/1",
+ "events": [
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r0",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r1",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r2",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r3",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r4",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r5",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r6",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r7",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r8",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r9",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r10",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r11",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r12",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r13",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r14",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r15",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r16",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r17",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r18",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r19",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r20",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r21",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r22",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r23",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "r24",
+   "caretaker": "C1"
+  }
+ ],
+ "params": {
+  "caretakers": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "as_of_week": 41,
+  "expiry_week": 60,
+  "dead_weeks": 2,
+  "dead_threshold": "1/3",
+  "monotone_k": 3,
+  "sunset": "off",
+  "on_unmeasured": "HOLD",
+  "on_expiry": "HOLD"
+ }
+}

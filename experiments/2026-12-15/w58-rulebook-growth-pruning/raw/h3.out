@@ -1,0 +1,6 @@
+prereg: read H3-PREREG.md sha256=12a59f4e73b2ad06aa356623bcd1605d75cd24ec6ed7f985738b2a904153a589
+params: weeks=12 init_rules=6 p_cite=0.6 p_add=0.5 p_retire=0.1 seeds=1..200 n=200 bound=1/10
+main p_cite=0.6: ESCALATE retire_review=198, HOLD unmeasured=2
+main false ESCALATE rate = 198/200 = 99/100; bound 1/10; FAILED
+sens p_cite=0.5: ESCALATE retire_review=199, HEALTHY within_threshold=1
+sens false ESCALATE rate = 199/200 = 199/200; bound 1/10; FAILED

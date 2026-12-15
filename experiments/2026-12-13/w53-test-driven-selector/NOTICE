@@ -1,0 +1,9 @@
+w53-test-driven-selector - attribution
+
+Idea source: Nicolas Menet, Michael Hersche, Andreas Krause, Abbas Rahimi,
+"A Theoretical Analysis of Test-Driven Code Generation", arXiv 2602.06098 (v4),
+licence CC BY 4.0; NeurIPS 2026 poster 149483, a spotlight (per arXiv Comments).
+Author code: https://github.com/IBM/theory-of-coding-agents (Apache-2.0), cited read-only.
+
+This folder is an independent clean-room toy. Zero code was copied from the author
+repository. Schemas, verdicts, DENY codes, fixtures and tests are original to this folder.

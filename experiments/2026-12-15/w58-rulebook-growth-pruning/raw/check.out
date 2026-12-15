@@ -1,0 +1,256 @@
+== pinned scenarios (python3 -B proto.py fixtures/<name>.json; stdout in pinned/<name>.out)
+-- s1_healthy_balanced exit=0
+   HEALTHY within_threshold
+   sunset=off weeks=6 as_of_week=6 dead_weeks=2 threshold=1/3 monotone_k=3
+   week 0 adds=2 retires=0 sunset_retires=0 net=2 active=2 dead=0 dead_share=0
+   week 1 adds=0 retires=0 sunset_retires=0 net=0 active=2 dead=0 dead_share=0
+   week 2 adds=1 retires=0 sunset_retires=0 net=1 active=3 dead=1 dead_share=1/3
+   week 3 adds=0 retires=1 sunset_retires=0 net=-1 active=2 dead=0 dead_share=0
+   week 4 adds=1 retires=0 sunset_retires=0 net=1 active=3 dead=0 dead_share=0
+   week 5 adds=0 retires=0 sunset_retires=0 net=0 active=3 dead=0 dead_share=0
+   caretaker C1 adds=1 retires=0 active_added=1
+   caretaker C2 adds=2 retires=1 active_added=1
+   caretaker C3 adds=1 retires=0 active_added=1
+-- s2_growth_no_sunset exit=1
+   ESCALATE pruning_review
+   sunset=off weeks=6 as_of_week=6 dead_weeks=2 threshold=1/3 monotone_k=3
+   week 0 adds=2 retires=0 sunset_retires=0 net=2 active=2 dead=0 dead_share=0
+   week 1 adds=2 retires=0 sunset_retires=0 net=2 active=4 dead=0 dead_share=0
+   week 2 adds=2 retires=0 sunset_retires=0 net=2 active=6 dead=2 dead_share=1/3
+   week 3 adds=2 retires=0 sunset_retires=0 net=2 active=8 dead=4 dead_share=1/2
+   week 4 adds=2 retires=0 sunset_retires=0 net=2 active=10 dead=6 dead_share=3/5
+   week 5 adds=2 retires=0 sunset_retires=0 net=2 active=12 dead=8 dead_share=2/3
+   caretaker C1 adds=4 retires=0 active_added=4
+   caretaker C2 adds=4 retires=0 active_added=4
+   caretaker C3 adds=4 retires=0 active_added=4
+-- s3_growth_with_sunset exit=0
+   HEALTHY within_threshold
+   sunset=on weeks=6 as_of_week=6 dead_weeks=2 threshold=1/3 monotone_k=3
+   week 0 adds=2 retires=0 sunset_retires=0 net=2 active=2 dead=0 dead_share=0
+   week 1 adds=2 retires=0 sunset_retires=0 net=2 active=4 dead=0 dead_share=0
+   week 2 adds=2 retires=0 sunset_retires=2 net=0 active=4 dead=0 dead_share=0
+   week 3 adds=2 retires=0 sunset_retires=2 net=0 active=4 dead=0 dead_share=0
+   week 4 adds=2 retires=0 sunset_retires=2 net=0 active=4 dead=0 dead_share=0
+   week 5 adds=2 retires=0 sunset_retires=2 net=0 active=4 dead=0 dead_share=0
+   caretaker C1 adds=4 retires=0 active_added=1
+   caretaker C2 adds=4 retires=0 active_added=2
+   caretaker C3 adds=4 retires=0 active_added=1
+-- s4_hold_window_open exit=1
+   HOLD window_open
+   sunset=off weeks=5 as_of_week=5 dead_weeks=2 threshold=1/3 monotone_k=3
+   week 0 adds=2 retires=0 sunset_retires=0 net=2 active=2 dead=0 dead_share=0
+   week 1 adds=0 retires=0 sunset_retires=0 net=0 active=2 dead=0 dead_share=0
+   week 2 adds=1 retires=0 sunset_retires=0 net=1 active=3 dead=1 dead_share=1/3
+   week 3 adds=0 retires=1 sunset_retires=0 net=-1 active=2 dead=0 dead_share=0
+   week 4 adds=1 retires=0 sunset_retires=0 net=1 active=3 dead=0 dead_share=0
+   caretaker C1 adds=1 retires=0 active_added=1
+   caretaker C2 adds=2 retires=1 active_added=1
+   caretaker C3 adds=1 retires=0 active_added=1
+-- s5_hold_unmeasured exit=1
+   HOLD unmeasured
+   sunset=off weeks=2 as_of_week=2 dead_weeks=2 threshold=1/3 monotone_k=3
+   week 0 adds=1 retires=0 sunset_retires=0 net=1 active=1 dead=0 dead_share=0
+   week 1 adds=0 retires=1 sunset_retires=0 net=-1 active=0 dead=0 dead_share=n/a
+   caretaker C1 adds=1 retires=1 active_added=0
+   caretaker C2 adds=0 retires=0 active_added=0
+   caretaker C3 adds=0 retires=0 active_added=0
+-- s6_expired_on_expiry_escalate exit=1
+   ESCALATE expired
+   sunset=off weeks=5 as_of_week=5 dead_weeks=2 threshold=1/3 monotone_k=3
+   week 0 adds=2 retires=0 sunset_retires=0 net=2 active=2 dead=0 dead_share=0
+   week 1 adds=0 retires=0 sunset_retires=0 net=0 active=2 dead=0 dead_share=0
+   week 2 adds=1 retires=0 sunset_retires=0 net=1 active=3 dead=1 dead_share=1/3
+   week 3 adds=0 retires=1 sunset_retires=0 net=-1 active=2 dead=0 dead_share=0
+   week 4 adds=1 retires=0 sunset_retires=0 net=1 active=3 dead=0 dead_share=0
+   caretaker C1 adds=1 retires=0 active_added=1
+   caretaker C2 adds=2 retires=1 active_added=1
+   caretaker C3 adds=1 retires=0 active_added=1
+-- s7_label_order exit=1
+   ESCALATE pruning_review
+   sunset=off weeks=4 as_of_week=4 dead_weeks=2 threshold=1/3 monotone_k=3
+   week 0 adds=3 retires=0 sunset_retires=0 net=3 active=3 dead=0 dead_share=0
+   week 1 adds=1 retires=0 sunset_retires=0 net=1 active=4 dead=0 dead_share=0
+   week 2 adds=2 retires=0 sunset_retires=0 net=2 active=6 dead=3 dead_share=1/2
+   week 3 adds=0 retires=1 sunset_retires=0 net=-1 active=5 dead=2 dead_share=2/5
+   caretaker C1 adds=3 retires=0 active_added=3
+   caretaker C2 adds=1 retires=0 active_added=1
+   caretaker C3 adds=2 retires=1 active_added=1
+-- b0_no_cites exit=1
+   ESCALATE pruning_review
+   sunset=off weeks=6 as_of_week=6 dead_weeks=2 threshold=1/3 monotone_k=3
+   week 0 adds=8 retires=0 sunset_retires=0 net=8 active=8 dead=0 dead_share=0
+   week 1 adds=0 retires=0 sunset_retires=0 net=0 active=8 dead=0 dead_share=0
+   week 2 adds=0 retires=0 sunset_retires=0 net=0 active=8 dead=8 dead_share=1
+   week 3 adds=0 retires=0 sunset_retires=0 net=0 active=8 dead=8 dead_share=1
+   week 4 adds=0 retires=0 sunset_retires=0 net=0 active=8 dead=8 dead_share=1
+   week 5 adds=0 retires=0 sunset_retires=0 net=0 active=8 dead=8 dead_share=1
+   caretaker C1 adds=0 retires=0 active_added=0
+   caretaker C2 adds=8 retires=0 active_added=8
+   caretaker C3 adds=0 retires=0 active_added=0
+-- s8_retire_live_review exit=1
+   ESCALATE retire_review
+   sunset=off weeks=6 as_of_week=6 dead_weeks=2 threshold=1/3 monotone_k=3
+   week 0 adds=2 retires=1 sunset_retires=0 net=1 active=1 dead=0 dead_share=0
+   week 1 adds=2 retires=1 sunset_retires=0 net=1 active=2 dead=0 dead_share=0
+   week 2 adds=2 retires=1 sunset_retires=0 net=1 active=3 dead=0 dead_share=0
+   week 3 adds=2 retires=1 sunset_retires=0 net=1 active=4 dead=0 dead_share=0
+   week 4 adds=2 retires=1 sunset_retires=0 net=1 active=5 dead=0 dead_share=0
+   week 5 adds=2 retires=1 sunset_retires=0 net=1 active=6 dead=0 dead_share=0
+   caretaker C1 adds=12 retires=6 active_added=6
+   caretaker C2 adds=0 retires=0 active_added=0
+   caretaker C3 adds=0 retires=0 active_added=0
+-- s9_proforma_cites exit=0
+   HEALTHY within_threshold
+   sunset=off weeks=6 as_of_week=6 dead_weeks=2 threshold=1/3 monotone_k=3
+   week 0 adds=8 retires=0 sunset_retires=0 net=8 active=8 dead=0 dead_share=0
+   week 1 adds=0 retires=0 sunset_retires=0 net=0 active=8 dead=0 dead_share=0
+   week 2 adds=0 retires=0 sunset_retires=0 net=0 active=8 dead=0 dead_share=0
+   week 3 adds=0 retires=0 sunset_retires=0 net=0 active=8 dead=0 dead_share=0
+   week 4 adds=0 retires=0 sunset_retires=0 net=0 active=8 dead=0 dead_share=0
+   week 5 adds=0 retires=0 sunset_retires=0 net=0 active=8 dead=0 dead_share=0
+   caretaker C1 adds=0 retires=0 active_added=0
+   caretaker C2 adds=8 retires=0 active_added=8
+   caretaker C3 adds=0 retires=0 active_added=0
+-- s1_original_pattern exit=0
+   HEALTHY within_threshold
+   sunset=off weeks=6 as_of_week=6 dead_weeks=2 threshold=1/3 monotone_k=3
+   week 0 adds=2 retires=0 sunset_retires=0 net=2 active=2 dead=0 dead_share=0
+   week 1 adds=0 retires=0 sunset_retires=0 net=0 active=2 dead=0 dead_share=0
+   week 2 adds=1 retires=0 sunset_retires=0 net=1 active=3 dead=1 dead_share=1/3
+   week 3 adds=0 retires=1 sunset_retires=0 net=-1 active=2 dead=0 dead_share=0
+   week 4 adds=1 retires=0 sunset_retires=0 net=1 active=3 dead=0 dead_share=0
+   week 5 adds=0 retires=0 sunset_retires=0 net=0 active=3 dead=0 dead_share=0
+   caretaker C1 adds=1 retires=1 active_added=0
+   caretaker C2 adds=2 retires=0 active_added=2
+   caretaker C3 adds=1 retires=0 active_added=1
+-- lb_age0 exit=1
+   ESCALATE retire_review
+   sunset=off weeks=6 as_of_week=6 dead_weeks=2 threshold=1/3 monotone_k=3
+   week 0 adds=2 retires=0 sunset_retires=0 net=2 active=2 dead=0 dead_share=0
+   week 1 adds=0 retires=0 sunset_retires=0 net=0 active=2 dead=0 dead_share=0
+   week 2 adds=0 retires=0 sunset_retires=0 net=0 active=2 dead=1 dead_share=1/2
+   week 3 adds=0 retires=0 sunset_retires=0 net=0 active=2 dead=1 dead_share=1/2
+   week 4 adds=0 retires=1 sunset_retires=0 net=-1 active=1 dead=0 dead_share=0
+   week 5 adds=0 retires=0 sunset_retires=0 net=0 active=1 dead=0 dead_share=0
+   caretaker C1 adds=1 retires=1 active_added=0
+   caretaker C2 adds=1 retires=0 active_added=1
+   caretaker C3 adds=0 retires=0 active_added=0
+-- lb_age1 exit=1
+   ESCALATE retire_review
+   sunset=off weeks=6 as_of_week=6 dead_weeks=2 threshold=1/3 monotone_k=3
+   week 0 adds=2 retires=0 sunset_retires=0 net=2 active=2 dead=0 dead_share=0
+   week 1 adds=0 retires=0 sunset_retires=0 net=0 active=2 dead=0 dead_share=0
+   week 2 adds=0 retires=0 sunset_retires=0 net=0 active=2 dead=1 dead_share=1/2
+   week 3 adds=0 retires=0 sunset_retires=0 net=0 active=2 dead=0 dead_share=0
+   week 4 adds=0 retires=1 sunset_retires=0 net=-1 active=1 dead=0 dead_share=0
+   week 5 adds=0 retires=0 sunset_retires=0 net=0 active=1 dead=0 dead_share=0
+   caretaker C1 adds=1 retires=1 active_added=0
+   caretaker C2 adds=1 retires=0 active_added=1
+   caretaker C3 adds=0 retires=0 active_added=0
+-- lb_age2 exit=0
+   HEALTHY within_threshold
+   sunset=off weeks=6 as_of_week=6 dead_weeks=2 threshold=1/3 monotone_k=3
+   week 0 adds=2 retires=0 sunset_retires=0 net=2 active=2 dead=0 dead_share=0
+   week 1 adds=0 retires=0 sunset_retires=0 net=0 active=2 dead=0 dead_share=0
+   week 2 adds=0 retires=0 sunset_retires=0 net=0 active=2 dead=0 dead_share=0
+   week 3 adds=0 retires=0 sunset_retires=0 net=0 active=2 dead=0 dead_share=0
+   week 4 adds=0 retires=1 sunset_retires=0 net=-1 active=1 dead=0 dead_share=0
+   week 5 adds=0 retires=0 sunset_retires=0 net=0 active=1 dead=0 dead_share=0
+   caretaker C1 adds=1 retires=1 active_added=0
+   caretaker C2 adds=1 retires=0 active_added=1
+   caretaker C3 adds=0 retires=0 active_added=0
+-- lb_age3 exit=0
+   HEALTHY within_threshold
+   sunset=off weeks=6 as_of_week=6 dead_weeks=2 threshold=1/3 monotone_k=3
+   week 0 adds=2 retires=0 sunset_retires=0 net=2 active=2 dead=0 dead_share=0
+   week 1 adds=0 retires=0 sunset_retires=0 net=0 active=2 dead=0 dead_share=0
+   week 2 adds=0 retires=0 sunset_retires=0 net=0 active=2 dead=0 dead_share=0
+   week 3 adds=0 retires=0 sunset_retires=0 net=0 active=2 dead=1 dead_share=1/2
+   week 4 adds=0 retires=1 sunset_retires=0 net=-1 active=1 dead=0 dead_share=0
+   week 5 adds=0 retires=0 sunset_retires=0 net=0 active=1 dead=0 dead_share=0
+   caretaker C1 adds=1 retires=1 active_added=0
+   caretaker C2 adds=1 retires=0 active_added=1
+   caretaker C3 adds=0 retires=0 active_added=0
+-- lb_age4 exit=0
+   HEALTHY within_threshold
+   sunset=off weeks=6 as_of_week=6 dead_weeks=2 threshold=1/3 monotone_k=3
+   week 0 adds=2 retires=0 sunset_retires=0 net=2 active=2 dead=0 dead_share=0
+   week 1 adds=0 retires=0 sunset_retires=0 net=0 active=2 dead=0 dead_share=0
+   week 2 adds=0 retires=0 sunset_retires=0 net=0 active=2 dead=1 dead_share=1/2
+   week 3 adds=0 retires=0 sunset_retires=0 net=0 active=2 dead=1 dead_share=1/2
+   week 4 adds=0 retires=1 sunset_retires=0 net=-1 active=1 dead=0 dead_share=0
+   week 5 adds=0 retires=0 sunset_retires=0 net=0 active=1 dead=0 dead_share=0
+   caretaker C1 adds=1 retires=1 active_added=0
+   caretaker C2 adds=1 retires=0 active_added=1
+   caretaker C3 adds=0 retires=0 active_added=0
+== H1: logs without retire events have non-decreasing active counts
+   s2 active series [2, 4, 6, 8, 10, 12]: non-decreasing=True; s1 (has a retire) series [2, 2, 3, 2, 3, 3]: non-decreasing=False
+== H2: same growth log without and with sunset, final week
+   without: week 5 adds=2 retires=0 sunset_retires=0 net=2 active=12 dead=8 dead_share=2/3
+   with:    week 5 adds=2 retires=0 sunset_retires=2 net=0 active=4 dead=0 dead_share=0
+== independent oracle vs prototype weekly rows: 88 week rows, mismatches: 0
+== DENY map: expected -> got | exit | stdout bytes | stderr lines | fixture
+   bad_argv             -> bad_argv             | 2 | 0 | 1 | (no args)
+   io_error             -> io_error             | 2 | 0 | 1 | missing.json
+   input_too_large      -> input_too_large      | 2 | 0 | 1 | deny_big.json
+   bom_rejected         -> bom_rejected         | 2 | 0 | 1 | deny_bom.json
+   bad_utf8             -> bad_utf8             | 2 | 0 | 1 | deny_utf8.json
+   too_deep             -> too_deep             | 2 | 0 | 1 | deny_deep4.json
+   bad_json             -> bad_json             | 2 | 0 | 1 | deny_brackets_in_string.json
+   non_finite           -> non_finite           | 2 | 0 | 1 | deny_dup_then_nan.json
+   bad_number           -> bad_number           | 2 | 0 | 1 | deny_dup_then_negative.json
+   duplicate_key        -> duplicate_key        | 2 | 0 | 1 | deny_dup_closes_before_nan.json
+   duplicate_key        -> duplicate_key        | 2 | 0 | 1 | deny_float_then_dup.json
+   bad_schema           -> bad_schema           | 2 | 0 | 1 | deny_schema.json
+   unknown_key          -> unknown_key          | 2 | 0 | 1 | deny_unk.json
+   missing_field        -> missing_field        | 2 | 0 | 1 | deny_miss.json
+   bad_type             -> bad_type             | 2 | 0 | 1 | deny_bool_week.json
+   bad_type             -> bad_type             | 2 | 0 | 1 | deny_int_sunset.json
+   bad_type             -> bad_type             | 2 | 0 | 1 | deny_float_week.json
+   bad_id               -> bad_id               | 2 | 0 | 1 | deny_bad_rule_id.json
+   bad_id               -> bad_id               | 2 | 0 | 1 | deny_caretaker_label.json
+   bad_rational         -> bad_rational         | 2 | 0 | 1 | deny_unicode_digit.json
+   empty_input          -> empty_input          | 2 | 0 | 1 | deny_empty.json
+   count_cap            -> count_cap            | 2 | 0 | 1 | deny_weeks53.json
+   grid_too_large       -> grid_too_large       | 2 | 0 | 1 | deny_grid_1025.json
+   duplicate_id         -> duplicate_id         | 2 | 0 | 1 | deny_registry_dup.json
+   unknown_caretaker    -> unknown_caretaker    | 2 | 0 | 1 | deny_unknown_caretaker.json
+   bad_enum             -> bad_enum             | 2 | 0 | 1 | deny_bad_kind.json
+   bad_enum             -> bad_enum             | 2 | 0 | 1 | deny_bad_sunset.json
+   bad_on_unmeasured    -> bad_on_unmeasured    | 2 | 0 | 1 | deny_onu.json
+   bad_on_expiry        -> bad_on_expiry        | 2 | 0 | 1 | deny_on_expiry.json
+   week_order           -> week_order           | 2 | 0 | 1 | deny_week_order.json
+   domain_error         -> domain_error         | 2 | 0 | 1 | deny_retire_inactive.json
+   grid_too_large       -> grid_too_large       | 2 | 0 | 1 | deny_asof41_grid.json
+   count_cap            -> count_cap            | 2 | 0 | 1 | deny_asof53_weeks.json
+   id_reused            -> id_reused            | 2 | 0 | 1 | deny_id_reused.json
+   domain_error         -> domain_error         | 2 | 0 | 1 | deny_dual_add_active_and_id_reused.json
+   week_order           -> week_order           | 2 | 0 | 1 | deny_dual_week_order_and_add_active.json
+   duplicate_id         -> duplicate_id         | 2 | 0 | 1 | deny_dual_registry_dup_and_unknown_caretaker.json
+   unknown_caretaker    -> unknown_caretaker    | 2 | 0 | 1 | deny_dual_unknown_caretaker_and_bad_kind.json
+   unknown_key          -> unknown_key          | 2 | 0 | 1 | deny_dual_unk_and_miss.json
+   missing_field        -> missing_field        | 2 | 0 | 1 | deny_dual_miss_and_type.json
+   not_regular_file (l.json) -> exit 2 DENY not_regular_file: symlink
+   not_regular_file (f.json) -> exit 2 DENY not_regular_file: mode
+   bit_budget_exceeded (BIT_BUDGET lowered to 0) -> bit_budget_exceeded
+DENY codes exercised (29): bad_argv bad_enum bad_id bad_json bad_number bad_on_expiry bad_on_unmeasured bad_rational bad_schema bad_type bad_utf8 bit_budget_exceeded bom_rejected count_cap domain_error duplicate_id duplicate_key empty_input grid_too_large id_reused input_too_large io_error missing_field non_finite not_regular_file too_deep unknown_caretaker unknown_key week_order
+DENY map all as expected: True
+== cap fixtures: at cap -> accepted (exit 0/1); the one cap+1 mutant -> DENY
+   bytes                  at=65536      -> exit 0 HEALTHY  | over=65537 -> exit 2 input_too_large | cap_bytes_at.json / cap_bytes_over.json | ok=True
+   depth                  at=3          -> exit 0 HEALTHY  | over=4 -> exit 2 too_deep | cap_depth_at.json / cap_depth_over.json | ok=True
+   events                 at=512        -> exit 0 HEALTHY  | over=513 -> exit 2 count_cap | cap_events_at.json / cap_events_over.json | ok=True
+   weeks                  at=52         -> exit 0 HEALTHY  | over=53 -> exit 2 count_cap | cap_weeks_at.json / cap_weeks_over.json | ok=True
+   rules                  at=64         -> exit 0 HEALTHY  | over=65 -> exit 2 count_cap | cap_rules_at.json / cap_rules_over.json | ok=True
+   caretakers (registry)  at=3          -> exit 0 HEALTHY  | over=4 -> exit 2 count_cap | cap_caretakers_at.json / cap_caretakers_over.json | ok=True
+   grid weeks x rules     at=16x64=1024 -> exit 1 ESCALATE | over=25x41=1025 (cap+1) -> exit 2 grid_too_large | cap_grid_at.json / deny_grid_1025.json | ok=True
+   int digits             at=9999       -> exit 0 HEALTHY  | over=10000 -> exit 2 bad_number | cap_int_at.json / cap_int_over.json | ok=True
+   rational part          at=999        -> exit 0 HEALTHY  | over=1000 -> exit 2 bad_rational | cap_rat_at.json / cap_rat_over.json | ok=True
+   id length              at=32         -> exit 0 HEALTHY  | over=33 -> exit 2 bad_id | cap_id_at.json / cap_id_over.json | ok=True
+   grid weeks x rules     cap-1=33x31=1023 -> exit 1 ESCALATE | cap_grid_under.json | ok=True
+   rational denominator 1/1000 -> exit 2 DENY bad_rational: params.dead_threshold | ok=True
+cap table all as expected: True
+== bit growth (enforcement off): max bits over dead shares (dead/active, active <= 64)
+   corner 16 rules, 52 weeks: max_bits=5
+   corner s2: max_bits=3
+   analytic bound: every chk'd value is a dead share dead/active in lowest terms with active <= 64, so <= 7 bits (64 itself is 7 bits)
+   measured worst case = 5 bits; BIT_BUDGET = 7; equal to analytic bound: True; measured <= budget: True

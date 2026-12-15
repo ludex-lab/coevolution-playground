@@ -1,0 +1,2 @@
+exit=2
+DENY bad_on_unmeasured: on_unmeasured must be HOLD

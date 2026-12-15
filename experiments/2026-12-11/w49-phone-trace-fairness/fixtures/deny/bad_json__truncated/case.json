@@ -1,0 +1,13 @@
+{
+  "title": "The phone left on the ferry bench",
+  "slots": {
+    "q_person": [
+      "Ansel",
+      "Brin",
+      "Corra",
+      "Dovik"
+    ],
+    "q_place": [
+      "pier",
+      "bakery",
+      "

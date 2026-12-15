@@ -1,0 +1,62 @@
+{
+ "schema": "w58-rulebook/1",
+ "events": [
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "q",
+   "caretaker": "C1"
+  },
+  {
+   "week": 0,
+   "kind": "add",
+   "rule": "p",
+   "caretaker": "C2"
+  },
+  {
+   "week": 0,
+   "kind": "cite",
+   "rule": "q",
+   "caretaker": "C1"
+  },
+  {
+   "week": 1,
+   "kind": "cite",
+   "rule": "p",
+   "caretaker": "C2"
+  },
+  {
+   "week": 2,
+   "kind": "cite",
+   "rule": "p",
+   "caretaker": "C2"
+  },
+  {
+   "week": 3,
+   "kind": "retire",
+   "rule": "q",
+   "caretaker": "C1"
+  },
+  {
+   "week": 3,
+   "kind": "cite",
+   "rule": "p",
+   "caretaker": "C2"
+  }
+ ],
+ "params": {
+  "caretakers": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "as_of_week": 4,
+  "expiry_week": 60,
+  "dead_weeks": 2,
+  "dead_threshold": "1/3",
+  "monotone_k": 3,
+  "sunset": "off",
+  "on_unmeasured": "HOLD",
+  "on_expiry": "HOLD"
+ }
+}

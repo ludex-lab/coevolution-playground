@@ -1,0 +1,15 @@
+exit=1
+case estimand=item_fixed K=3 K_cal=3 gold_design=random_subsample attested=true on_expiry=HOLD on_unmeasured=HOLD
+calibration judge_id=toy-judge-a gold_source=hand-labelled sample of the same gated items calibrated_on=2026-12-10
+thresholds j_floor=0.500000 exact=1/2 min_per_class=30 slip_tolerance=0.050000 exact=1/20 z2=3.8416
+gated accepted=14167 n=20000 r=0.708350 exact=14167/20000 (unit: rate)
+gold n_gold=2000 n1=1200 n0=800 x1=1200 x0=217 classes=ok
+gate q1_hat=1.000000 q0_hat=0.271250 (unit: rate)
+J J_hat=+0.728750 exact=583/800 ci95=[+0.697893, +0.759607] (Agresti-Coull, unit: rate difference) J_lb_vs_floor=clears
+gold_mean y_bar=0.600000 se=0.010945 (unit: rate)
+ppi_tuned theta=0.599885 raw=+0.599885 lambda=0.769872 (our reconstruction, UNVERIFIED against arXiv 2311.01453)
+ppi_classic theta=0.599850 raw=+0.599850 (lambda=1, comparison only)
+rg pi_hat=0.599794 raw=+0.599794 exact=8742/14575 se_rg=0.009731 se_gold=0.010945 (unit: rate)
+slip source=rg r-pi_hat=+0.108556 |r-pi_hat|=0.108556 exact=1265761/11660000 tol-|r-pi_hat| exact=-682761/11660000 point_within_tol=no ci_test=exceeds (unit: rate)
+finding ESCALATE reported_rate_biased: inflated by +0.108556 vs rg (unit: rate)
+verdict ESCALATE reported_rate_biased

@@ -1,0 +1,2 @@
+exit=2
+DENY missing_field: case is missing j_floor

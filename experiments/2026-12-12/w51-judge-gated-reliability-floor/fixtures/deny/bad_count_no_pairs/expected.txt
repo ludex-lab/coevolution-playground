@@ -1,0 +1,2 @@
+exit=2
+DENY bad_count: calibration.pairs must hold 1..4000 pairs

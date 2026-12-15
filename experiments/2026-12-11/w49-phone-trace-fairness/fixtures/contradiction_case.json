@@ -1,0 +1,66 @@
+{
+  "title": "Two traces that cannot both be true",
+  "slots": {
+    "q_a": [
+      "a1",
+      "a2",
+      "a3"
+    ],
+    "q_b": [
+      "b1",
+      "b2",
+      "b3"
+    ]
+  },
+  "answer": {
+    "q_a": "a3",
+    "q_b": "b3"
+  },
+  "items": [
+    {
+      "id": "m1",
+      "channel": "msg",
+      "time": "09:00",
+      "text": "Message rules out a1 and a2.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_a": [
+              "a1",
+              "a2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "p1",
+      "channel": "photo",
+      "time": "09:30",
+      "text": "Photo shows a1 only.",
+      "facts": [
+        {
+          "require": {
+            "q_a": "a1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "t1",
+      "channel": "txn",
+      "time": "10:00",
+      "text": "Receipt rules out b1 and b2.",
+      "facts": [
+        {
+          "eliminate": {
+            "q_b": [
+              "b1",
+              "b2"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

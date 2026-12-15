@@ -1,0 +1,20 @@
+{
+ "events": [
+  {
+   "day": 10,
+   "seq": 1,
+   "agent": "a1",
+   "op": "renew",
+   "rule_id": "r1",
+   "actions_spent": 1
+  },
+  {
+   "day": 11,
+   "seq": 2,
+   "agent": "a2",
+   "op": "apply",
+   "rule_id": "r1",
+   "actions_spent": 1
+  }
+ ]
+}

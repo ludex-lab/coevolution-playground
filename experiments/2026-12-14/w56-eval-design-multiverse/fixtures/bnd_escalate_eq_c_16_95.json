@@ -1,0 +1,187 @@
+{
+ "schema": "w56-multiverse/1",
+ "formats": [
+  "f1",
+  "f2"
+ ],
+ "items": [
+  {
+   "id": "a00",
+   "arm": "a",
+   "scores": [
+    56,
+    51
+   ]
+  },
+  {
+   "id": "a01",
+   "arm": "a",
+   "scores": [
+    52,
+    60
+   ]
+  },
+  {
+   "id": "a02",
+   "arm": "a",
+   "scores": [
+    71,
+    53
+   ]
+  },
+  {
+   "id": "a03",
+   "arm": "a",
+   "scores": [
+    67,
+    60
+   ]
+  },
+  {
+   "id": "a04",
+   "arm": "a",
+   "scores": [
+    56,
+    63
+   ]
+  },
+  {
+   "id": "a05",
+   "arm": "a",
+   "scores": [
+    55,
+    52
+   ]
+  },
+  {
+   "id": "a06",
+   "arm": "a",
+   "scores": [
+    62,
+    73
+   ]
+  },
+  {
+   "id": "a07",
+   "arm": "a",
+   "scores": [
+    51,
+    36
+   ]
+  },
+  {
+   "id": "b00",
+   "arm": "b",
+   "scores": [
+    48,
+    56
+   ]
+  },
+  {
+   "id": "b01",
+   "arm": "b",
+   "scores": [
+    36,
+    40
+   ]
+  },
+  {
+   "id": "b02",
+   "arm": "b",
+   "scores": [
+    53,
+    55
+   ]
+  },
+  {
+   "id": "b03",
+   "arm": "b",
+   "scores": [
+    48,
+    50
+   ]
+  },
+  {
+   "id": "b04",
+   "arm": "b",
+   "scores": [
+    42,
+    57
+   ]
+  },
+  {
+   "id": "b05",
+   "arm": "b",
+   "scores": [
+    51,
+    49
+   ]
+  },
+  {
+   "id": "b06",
+   "arm": "b",
+   "scores": [
+    49,
+    58
+   ]
+  },
+  {
+   "id": "b07",
+   "arm": "b",
+   "scores": [
+    51,
+    34
+   ]
+  }
+ ],
+ "dims": {
+  "format": {
+   "levels": [
+    "f1",
+    "f2"
+   ],
+   "base": "f1"
+  },
+  "scale": {
+   "levels": [
+    100,
+    10,
+    4
+   ],
+   "base": 100
+  },
+  "threshold": {
+   "levels": [
+    "1/2",
+    "3/5"
+   ],
+   "base": "1/2"
+  },
+  "order": {
+   "levels": [
+    "asc",
+    "desc"
+   ],
+   "base": "asc"
+  },
+  "sample_n": {
+   "levels": [
+    8,
+    6
+   ],
+   "base": 8
+  },
+  "rule": {
+   "levels": [
+    "rate_gap",
+    "mean_gap"
+   ],
+   "base": "rate_gap"
+  }
+ },
+ "band": "1/10",
+ "ratio_floor": "4/5",
+ "healthy_max": "1/10",
+ "escalate_min": "16/95",
+ "on_unmeasured": "HOLD"
+}
