@@ -22,7 +22,7 @@ experiments/
 
 원본 루트 README는 [`experiments/SOURCE_README.md`](experiments/SOURCE_README.md)에 있습니다.
 
-## 실험 인덱스 (200개)
+## 실험 인덱스 (204개)
 
 | Date | Folder | Summary |
 |------|--------|----------|
@@ -85,16 +85,16 @@ experiments/
 | 2026-11-04 | [`45-hier-memo-agents-soft-design-note`](experiments/2026-11-04/45-hier-memo-agents-soft-design-note.md) | hier-memo-agents **DAG planner–executor**, shared **blackboard**, topic reuse, citation **`verify()`** → Ork→Smith→Checker provenance analogy (markdown only; **Soft KEEP** Apache-2.0; **GH Soft UNV... |
 | 2026-11-04 | [`46-maestro-supervisor-soft-design-note`](experiments/2026-11-04/46-maestro-supervisor-soft-design-note.md) | **maestro-supervisor** Soft KEEP — Maestro fleet stuck radar, fake-done verdict, handover/rescue skim; vitest **Soft UNVERIFIED**; Ork→Smith→Checker; light analogy to 36-watchdog (PR #47) + 43-stal... |
 | 2026-11-04 | [`47-handraiser-capa-soft-design-note`](experiments/2026-11-04/47-handraiser-capa-soft-design-note.md) | wave10 **Soft** HANDRAISER + CAPA — listener interrupt & floor-taking (arXiv 2604.06452 + 2609.03923; Soft KEEP; Soft→Top forbidden) |
+| 2026-11-04 | [`48-append-only-claim-board`](experiments/2026-11-04/48-append-only-claim-board/) | **Top KEEP** — victorkwak/baton append-only claim board; sketch `48-append-only-claim-board/` (`cargo test` 4/4 @ rustc 1.83) |
 | 2026-11-04 | [`48-append-only-claim-board-design-note`](experiments/2026-11-04/48-append-only-claim-board-design-note.md) | **Top KEEP** — victorkwak/baton append-only claim board; sketch `48-append-only-claim-board/` (`cargo test` 4/4 @ rustc 1.83) |
+| 2026-11-04 | [`49-handback-directive`](experiments/2026-11-04/49-handback-directive/) | **Top KEEP-with-caveats** — agent-bridge-mcp directive-only @ `7ffe3577…`; sketch `49-handback-directive/` (`python -m pytest`) |
 | 2026-11-04 | [`49-handback-directive-design-note`](experiments/2026-11-04/49-handback-directive-design-note.md) | **Top KEEP-with-caveats** — agent-bridge-mcp directive-only @ `7ffe3577…`; sketch `49-handback-directive/` (`python -m pytest`) |
+| 2026-11-04 | [`50-claim-vs-verified-ledger`](experiments/2026-11-04/50-claim-vs-verified-ledger/) | surlymochan/swrm pin `7a565c05…` — Team OS **self-claim vs host-verified vs accepted** lanes + `adjust_status_for_verify` (Top KEEP-with-caveats; Python sketch + unittest) |
 | 2026-11-04 | [`50-claim-vs-verified-ledger-design-note`](experiments/2026-11-04/50-claim-vs-verified-ledger-design-note.md) | surlymochan/swrm pin `7a565c05…` — Team OS **self-claim vs host-verified vs accepted** lanes + `adjust_status_for_verify` (Top KEEP-with-caveats; Python sketch + unittest) |
 | 2026-11-04 | [`51-fael-memory-pointers-soft-design-note`](experiments/2026-11-04/51-fael-memory-pointers-soft-design-note.md) | fael **Soft KEEP** — memory **pointers scoped to opened/edited file** (Ork→Smith→Checker analogy; pin `7e9044220fcca5c371cb743fd9df4fabae99e20d`; markdown only; **Soft UNVERIFIED**) |
 | 2026-11-04 | [`52-ontrack-unreliable-progress-bar-soft-design-note`](experiments/2026-11-04/52-ontrack-unreliable-progress-bar-soft-design-note.md) | **Soft KEEP** — OnTrack + Unreliable Progress Bar (arXiv cite ID + title only; Soft→Top forbidden; code NONE) |
-| 2026-11-04 | [`53-shut-up-budget-cooldown-soft-design-note`](experiments/2026-11-04/53-shut-up-budget-cooldown-soft-design-note.md) | **Soft KEEP** — Shut-Up **budget_max + cooldown** (NO LICENSE → playground-original sketch + unittest; Soft→Top forbidden; beside Hush **#39** / Boba **#44**) |
-| 2026-11-04 | [`48-append-only-claim-board`](experiments/2026-11-04/48-append-only-claim-board/) | **Top KEEP** — victorkwak/baton append-only claim board; sketch `48-append-only-claim-board/` (`cargo test` 4/4 @ rustc 1.83) |
-| 2026-11-04 | [`49-handback-directive`](experiments/2026-11-04/49-handback-directive/) | **Top KEEP-with-caveats** — agent-bridge-mcp directive-only @ `7ffe3577…`; sketch `49-handback-directive/` (`python -m pytest`) |
-| 2026-11-04 | [`50-claim-vs-verified-ledger`](experiments/2026-11-04/50-claim-vs-verified-ledger/) | surlymochan/swrm pin `7a565c05…` — Team OS **self-claim vs host-verified vs accepted** lanes + `adjust_status_for_verify` (Top KEEP-with-caveats; Python sketch + unittest) |
 | 2026-11-04 | [`53-shut-up-budget-cooldown`](experiments/2026-11-04/53-shut-up-budget-cooldown/) | **Soft KEEP** — Shut-Up **budget_max + cooldown** (NO LICENSE → playground-original sketch + unittest; Soft→Top forbidden; beside Hush **#39** / Boba **#44**) |
+| 2026-11-04 | [`53-shut-up-budget-cooldown-soft-design-note`](experiments/2026-11-04/53-shut-up-budget-cooldown-soft-design-note.md) | **Soft KEEP** — Shut-Up **budget_max + cooldown** (NO LICENSE → playground-original sketch + unittest; Soft→Top forbidden; beside Hush **#39** / Boba **#44**) |
 | 2026-11-04 | [`54-nunchi-look-again`](experiments/2026-11-04/54-nunchi-look-again/) | GO sketch + unittest (no `turn.py` port) |
 | 2026-11-04 | [`55-pairl-extractive-rpt`](experiments/2026-11-04/55-pairl-extractive-rpt/) | PAIRL extractive **`#rpt`** + columnar **`#evid`** handoff — Top KEEP-with-caveats design note + V15 quote-substring pure sketch + unittest (no LLM encoder; no `#cost`/`#quota`) |
 | 2026-11-04 | [`56-dala-round-arbiter`](experiments/2026-11-04/56-dala-round-arbiter/) | DALA auction + BudgetTracker vendored @ pin — KEEP-with-caveats design note + MIT headers + **13** unittest (helpers only beyond mechanism/budget) |
@@ -187,7 +187,7 @@ experiments/
 | 2026-11-23 | [`mb-occupancy-cap-per-bucket`](experiments/2026-11-23/mb-occupancy-cap-per-bucket/) | a burst should not take over a bounded memory: on synthetic village fixtures, a fixed-slot memory takes in timestamped items with salience scores; score-only eviction lets a fireworks burst fill 6... |
 | 2026-11-23 | [`w32-record-manifest-presence`](experiments/2026-11-23/w32-record-manifest-presence/) | does a record folder hold every file its cover names: on small hand-made fixtures that mirror the E1 and E2 measurement covers, a stdlib tool reads the cover's `## Files` table, a folder listing... |
 | 2026-11-24 | [`mb-zero-reference-pass`](experiments/2026-11-24/mb-zero-reference-pass/) | an equivalence pass shows a response only if a zero reference would fail the same check: on hand-made synthetic contrasts, each candidate effect is checked against a human 90 percent interval with ... |
-| 2026-11-24 | [`w33-fold-160-paper-strict-threshold`](experiments/2026-11-24/w33-fold-160-paper-strict-threshold/) | a fold of mb-zero-reference-pass, not a new experiment: beside #160's inclusive zero-reference reading (zero passes when the critical value T = max(|human_lo|, |human_hi|) is at most the margin) it... |
+| 2026-11-24 | [`w33-fold-160-paper-strict-threshold`](experiments/2026-11-24/w33-fold-160-paper-strict-threshold/) | a fold of mb-zero-reference-pass, not a new experiment: beside #160's inclusive zero-reference reading (zero passes when the critical value T = max( |
 | 2026-11-25 | [`mb-error-propagation-trace`](experiments/2026-11-25/mb-error-propagation-trace/) | a green final answer can hide an error that passed from one agent to the next: on synthetic chains of deterministic agents with a known reference value at every hop, an outcome-only arm scores just... |
 | 2026-11-25 | [`w34-mixed-index-crowds-unseen-tools`](experiments/2026-11-25/w34-mixed-index-crowds-unseen-tools/) | shared tool experience mixed into the same index as tool descriptions crowds a held-out tool out of an equal budget of k = 3 distinct candidates, while a separate description index still offers it;... |
 | 2026-11-26 | [`mb-intervention-voucher`](experiments/2026-11-26/mb-intervention-voucher/) | a simulator that replays recorded history perfectly can still apply a what-if change to the wrong named record or with the wrong operator; replay-only passes it, a per-question intervention voucher... |
@@ -229,6 +229,7 @@ experiments/
 | 2026-12-15 | [`mb-debate-free-rider-deposit`](experiments/2026-12-15/mb-debate-free-rider-deposit/) | Toy debate with per-agent check: baseline unique NE is all free-rider; deposit gives unique all-honest above a grid threshold; collective-refund variant differs (arXiv 2612.18151; toy only, not a reproduction). |
 | 2026-12-15 | [`w57-batang-intervention-predictions`](experiments/2026-12-15/w57-batang-intervention-predictions/) | Pre-registered caretaker predictions on a sha256 prev-hash chain, judged HELD/FAILED/UNDECIDABLE with exact fractions; 32 DENY codes, mutants killed, DONE-WHEN 78/78 (clean room, synthetic fixtures). |
 | 2026-12-15 | [`w58-rulebook-growth-pruning`](experiments/2026-12-15/w58-rulebook-growth-pruning/) | Synthetic rulebook event log with weekly growth/pruning metrics, HEALTHY/HOLD/ESCALATE/DENY; preregistered H3 FAILED on false ESCALATE rate; DONE-WHEN 78/78 (clean room, synthetic fixtures). |
+| 2026-12-16 | [`mb-instruction-drift`](experiments/2026-12-16/mb-instruction-drift/) | Stdlib toy: synthetic specs of typed constraints go through scripted 3-4 hop handoff chains; exposure (how often each change type occurs) vs impact (matched repair minus control repair). Hypothesis... |
 
 ## 미러 안내
 
@@ -251,7 +252,7 @@ This repository is a **read-only daily mirror** of merged experiments from the *
 
 See the Korean section above; structure is the same.
 
-## Experiment index (200 entries)
+## Experiment index ({n} entries)
 
 | Date | Folder | Summary |
 |------|--------|----------|
@@ -314,16 +315,16 @@ See the Korean section above; structure is the same.
 | 2026-11-04 | [`45-hier-memo-agents-soft-design-note`](experiments/2026-11-04/45-hier-memo-agents-soft-design-note.md) | hier-memo-agents **DAG planner–executor**, shared **blackboard**, topic reuse, citation **`verify()`** → Ork→Smith→Checker provenance analogy (markdown only; **Soft KEEP** Apache-2.0; **GH Soft UNV... |
 | 2026-11-04 | [`46-maestro-supervisor-soft-design-note`](experiments/2026-11-04/46-maestro-supervisor-soft-design-note.md) | **maestro-supervisor** Soft KEEP — Maestro fleet stuck radar, fake-done verdict, handover/rescue skim; vitest **Soft UNVERIFIED**; Ork→Smith→Checker; light analogy to 36-watchdog (PR #47) + 43-stal... |
 | 2026-11-04 | [`47-handraiser-capa-soft-design-note`](experiments/2026-11-04/47-handraiser-capa-soft-design-note.md) | wave10 **Soft** HANDRAISER + CAPA — listener interrupt & floor-taking (arXiv 2604.06452 + 2609.03923; Soft KEEP; Soft→Top forbidden) |
+| 2026-11-04 | [`48-append-only-claim-board`](experiments/2026-11-04/48-append-only-claim-board/) | **Top KEEP** — victorkwak/baton append-only claim board; sketch `48-append-only-claim-board/` (`cargo test` 4/4 @ rustc 1.83) |
 | 2026-11-04 | [`48-append-only-claim-board-design-note`](experiments/2026-11-04/48-append-only-claim-board-design-note.md) | **Top KEEP** — victorkwak/baton append-only claim board; sketch `48-append-only-claim-board/` (`cargo test` 4/4 @ rustc 1.83) |
+| 2026-11-04 | [`49-handback-directive`](experiments/2026-11-04/49-handback-directive/) | **Top KEEP-with-caveats** — agent-bridge-mcp directive-only @ `7ffe3577…`; sketch `49-handback-directive/` (`python -m pytest`) |
 | 2026-11-04 | [`49-handback-directive-design-note`](experiments/2026-11-04/49-handback-directive-design-note.md) | **Top KEEP-with-caveats** — agent-bridge-mcp directive-only @ `7ffe3577…`; sketch `49-handback-directive/` (`python -m pytest`) |
+| 2026-11-04 | [`50-claim-vs-verified-ledger`](experiments/2026-11-04/50-claim-vs-verified-ledger/) | surlymochan/swrm pin `7a565c05…` — Team OS **self-claim vs host-verified vs accepted** lanes + `adjust_status_for_verify` (Top KEEP-with-caveats; Python sketch + unittest) |
 | 2026-11-04 | [`50-claim-vs-verified-ledger-design-note`](experiments/2026-11-04/50-claim-vs-verified-ledger-design-note.md) | surlymochan/swrm pin `7a565c05…` — Team OS **self-claim vs host-verified vs accepted** lanes + `adjust_status_for_verify` (Top KEEP-with-caveats; Python sketch + unittest) |
 | 2026-11-04 | [`51-fael-memory-pointers-soft-design-note`](experiments/2026-11-04/51-fael-memory-pointers-soft-design-note.md) | fael **Soft KEEP** — memory **pointers scoped to opened/edited file** (Ork→Smith→Checker analogy; pin `7e9044220fcca5c371cb743fd9df4fabae99e20d`; markdown only; **Soft UNVERIFIED**) |
 | 2026-11-04 | [`52-ontrack-unreliable-progress-bar-soft-design-note`](experiments/2026-11-04/52-ontrack-unreliable-progress-bar-soft-design-note.md) | **Soft KEEP** — OnTrack + Unreliable Progress Bar (arXiv cite ID + title only; Soft→Top forbidden; code NONE) |
-| 2026-11-04 | [`53-shut-up-budget-cooldown-soft-design-note`](experiments/2026-11-04/53-shut-up-budget-cooldown-soft-design-note.md) | **Soft KEEP** — Shut-Up **budget_max + cooldown** (NO LICENSE → playground-original sketch + unittest; Soft→Top forbidden; beside Hush **#39** / Boba **#44**) |
-| 2026-11-04 | [`48-append-only-claim-board`](experiments/2026-11-04/48-append-only-claim-board/) | **Top KEEP** — victorkwak/baton append-only claim board; sketch `48-append-only-claim-board/` (`cargo test` 4/4 @ rustc 1.83) |
-| 2026-11-04 | [`49-handback-directive`](experiments/2026-11-04/49-handback-directive/) | **Top KEEP-with-caveats** — agent-bridge-mcp directive-only @ `7ffe3577…`; sketch `49-handback-directive/` (`python -m pytest`) |
-| 2026-11-04 | [`50-claim-vs-verified-ledger`](experiments/2026-11-04/50-claim-vs-verified-ledger/) | surlymochan/swrm pin `7a565c05…` — Team OS **self-claim vs host-verified vs accepted** lanes + `adjust_status_for_verify` (Top KEEP-with-caveats; Python sketch + unittest) |
 | 2026-11-04 | [`53-shut-up-budget-cooldown`](experiments/2026-11-04/53-shut-up-budget-cooldown/) | **Soft KEEP** — Shut-Up **budget_max + cooldown** (NO LICENSE → playground-original sketch + unittest; Soft→Top forbidden; beside Hush **#39** / Boba **#44**) |
+| 2026-11-04 | [`53-shut-up-budget-cooldown-soft-design-note`](experiments/2026-11-04/53-shut-up-budget-cooldown-soft-design-note.md) | **Soft KEEP** — Shut-Up **budget_max + cooldown** (NO LICENSE → playground-original sketch + unittest; Soft→Top forbidden; beside Hush **#39** / Boba **#44**) |
 | 2026-11-04 | [`54-nunchi-look-again`](experiments/2026-11-04/54-nunchi-look-again/) | GO sketch + unittest (no `turn.py` port) |
 | 2026-11-04 | [`55-pairl-extractive-rpt`](experiments/2026-11-04/55-pairl-extractive-rpt/) | PAIRL extractive **`#rpt`** + columnar **`#evid`** handoff — Top KEEP-with-caveats design note + V15 quote-substring pure sketch + unittest (no LLM encoder; no `#cost`/`#quota`) |
 | 2026-11-04 | [`56-dala-round-arbiter`](experiments/2026-11-04/56-dala-round-arbiter/) | DALA auction + BudgetTracker vendored @ pin — KEEP-with-caveats design note + MIT headers + **13** unittest (helpers only beyond mechanism/budget) |
@@ -416,7 +417,7 @@ See the Korean section above; structure is the same.
 | 2026-11-23 | [`mb-occupancy-cap-per-bucket`](experiments/2026-11-23/mb-occupancy-cap-per-bucket/) | a burst should not take over a bounded memory: on synthetic village fixtures, a fixed-slot memory takes in timestamped items with salience scores; score-only eviction lets a fireworks burst fill 6... |
 | 2026-11-23 | [`w32-record-manifest-presence`](experiments/2026-11-23/w32-record-manifest-presence/) | does a record folder hold every file its cover names: on small hand-made fixtures that mirror the E1 and E2 measurement covers, a stdlib tool reads the cover's `## Files` table, a folder listing... |
 | 2026-11-24 | [`mb-zero-reference-pass`](experiments/2026-11-24/mb-zero-reference-pass/) | an equivalence pass shows a response only if a zero reference would fail the same check: on hand-made synthetic contrasts, each candidate effect is checked against a human 90 percent interval with ... |
-| 2026-11-24 | [`w33-fold-160-paper-strict-threshold`](experiments/2026-11-24/w33-fold-160-paper-strict-threshold/) | a fold of mb-zero-reference-pass, not a new experiment: beside #160's inclusive zero-reference reading (zero passes when the critical value T = max(|human_lo|, |human_hi|) is at most the margin) it... |
+| 2026-11-24 | [`w33-fold-160-paper-strict-threshold`](experiments/2026-11-24/w33-fold-160-paper-strict-threshold/) | a fold of mb-zero-reference-pass, not a new experiment: beside #160's inclusive zero-reference reading (zero passes when the critical value T = max( |
 | 2026-11-25 | [`mb-error-propagation-trace`](experiments/2026-11-25/mb-error-propagation-trace/) | a green final answer can hide an error that passed from one agent to the next: on synthetic chains of deterministic agents with a known reference value at every hop, an outcome-only arm scores just... |
 | 2026-11-25 | [`w34-mixed-index-crowds-unseen-tools`](experiments/2026-11-25/w34-mixed-index-crowds-unseen-tools/) | shared tool experience mixed into the same index as tool descriptions crowds a held-out tool out of an equal budget of k = 3 distinct candidates, while a separate description index still offers it;... |
 | 2026-11-26 | [`mb-intervention-voucher`](experiments/2026-11-26/mb-intervention-voucher/) | a simulator that replays recorded history perfectly can still apply a what-if change to the wrong named record or with the wrong operator; replay-only passes it, a per-question intervention voucher... |
@@ -458,6 +459,7 @@ See the Korean section above; structure is the same.
 | 2026-12-15 | [`mb-debate-free-rider-deposit`](experiments/2026-12-15/mb-debate-free-rider-deposit/) | Toy debate with per-agent check: baseline unique NE is all free-rider; deposit gives unique all-honest above a grid threshold; collective-refund variant differs (arXiv 2612.18151; toy only, not a reproduction). |
 | 2026-12-15 | [`w57-batang-intervention-predictions`](experiments/2026-12-15/w57-batang-intervention-predictions/) | Pre-registered caretaker predictions on a sha256 prev-hash chain, judged HELD/FAILED/UNDECIDABLE with exact fractions; 32 DENY codes, mutants killed, DONE-WHEN 78/78 (clean room, synthetic fixtures). |
 | 2026-12-15 | [`w58-rulebook-growth-pruning`](experiments/2026-12-15/w58-rulebook-growth-pruning/) | Synthetic rulebook event log with weekly growth/pruning metrics, HEALTHY/HOLD/ESCALATE/DENY; preregistered H3 FAILED on false ESCALATE rate; DONE-WHEN 78/78 (clean room, synthetic fixtures). |
+| 2026-12-16 | [`mb-instruction-drift`](experiments/2026-12-16/mb-instruction-drift/) | Stdlib toy: synthetic specs of typed constraints go through scripted 3-4 hop handoff chains; exposure (how often each change type occurs) vs impact (matched repair minus control repair). Hypothesis... |
 
 ## Mirror notice
 

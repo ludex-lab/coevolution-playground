@@ -1,0 +1,327 @@
+{
+  "change_types": [
+    "drop",
+    "paraphrase_weaken",
+    "number_change",
+    "scope_widen"
+  ],
+  "experiment": "mb-instruction-drift",
+  "hypothesis_result": "supported",
+  "hypothesis_rule": "supported if exposure_top != impact_top in at least one preset setting",
+  "n_settings": 5,
+  "n_specs_per_setting": 300,
+  "seed": 20261216,
+  "settings": [
+    {
+      "control_gain_mean": {
+        "drop": 11.1866,
+        "number_change": 8.9505,
+        "paraphrase_weaken": 12.5068,
+        "scope_widen": 11.1319
+      },
+      "exposure_events": {
+        "drop": 418,
+        "number_change": 232,
+        "paraphrase_weaken": 232,
+        "scope_widen": 153
+      },
+      "exposure_rank": {
+        "drop": 1,
+        "number_change": 2,
+        "paraphrase_weaken": 2,
+        "scope_widen": 4
+      },
+      "exposure_top": [
+        "drop"
+      ],
+      "hops": 3,
+      "impact_mean": {
+        "drop": 2.8947,
+        "number_change": 10.0946,
+        "paraphrase_weaken": -11.5068,
+        "scope_widen": -3.1319
+      },
+      "impact_rank": {
+        "drop": 2,
+        "number_change": 1,
+        "paraphrase_weaken": 4,
+        "scope_widen": 3
+      },
+      "impact_top": [
+        "number_change"
+      ],
+      "matched_gain_mean": {
+        "drop": 14.0813,
+        "number_change": 19.045,
+        "paraphrase_weaken": 1.0,
+        "scope_widen": 8.0
+      },
+      "mean_drifted_score": 61.7167,
+      "mean_original_score": 100.0,
+      "measured_constraints": {
+        "drop": 418,
+        "number_change": 222,
+        "paraphrase_weaken": 219,
+        "scope_widen": 144
+      },
+      "n_specs": 300,
+      "rates": {
+        "drop": 0.06,
+        "number_change": 0.08,
+        "paraphrase_weaken": 0.1,
+        "scope_widen": 0.1
+      },
+      "setting": "S1_balanced_3hop",
+      "tops_differ": true
+    },
+    {
+      "control_gain_mean": {
+        "drop": 7.4545,
+        "number_change": 5.8558,
+        "paraphrase_weaken": 8.4428,
+        "scope_widen": 7.1883
+      },
+      "exposure_events": {
+        "drop": 297,
+        "number_change": 219,
+        "paraphrase_weaken": 654,
+        "scope_widen": 162
+      },
+      "exposure_rank": {
+        "drop": 2,
+        "number_change": 3,
+        "paraphrase_weaken": 1,
+        "scope_widen": 4
+      },
+      "exposure_top": [
+        "paraphrase_weaken"
+      ],
+      "hops": 4,
+      "impact_mean": {
+        "drop": 6.0303,
+        "number_change": 13.4808,
+        "paraphrase_weaken": -7.4428,
+        "scope_widen": 0.8117
+      },
+      "impact_rank": {
+        "drop": 2,
+        "number_change": 1,
+        "paraphrase_weaken": 4,
+        "scope_widen": 3
+      },
+      "impact_top": [
+        "number_change"
+      ],
+      "matched_gain_mean": {
+        "drop": 13.4848,
+        "number_change": 19.3365,
+        "paraphrase_weaken": 1.0,
+        "scope_widen": 8.0
+      },
+      "mean_drifted_score": 67.0967,
+      "mean_original_score": 100.0,
+      "measured_constraints": {
+        "drop": 297,
+        "number_change": 208,
+        "paraphrase_weaken": 612,
+        "scope_widen": 154
+      },
+      "n_specs": 300,
+      "rates": {
+        "drop": 0.03,
+        "number_change": 0.05,
+        "paraphrase_weaken": 0.3,
+        "scope_widen": 0.08
+      },
+      "setting": "S2_paraphrase_heavy_4hop",
+      "tops_differ": true
+    },
+    {
+      "control_gain_mean": {
+        "drop": 13.1036,
+        "number_change": 11.625,
+        "paraphrase_weaken": 13.7016,
+        "scope_widen": 13.4231
+      },
+      "exposure_events": {
+        "drop": 1052,
+        "number_change": 158,
+        "paraphrase_weaken": 155,
+        "scope_widen": 90
+      },
+      "exposure_rank": {
+        "drop": 1,
+        "number_change": 2,
+        "paraphrase_weaken": 3,
+        "scope_widen": 4
+      },
+      "exposure_top": [
+        "drop"
+      ],
+      "hops": 3,
+      "impact_mean": {
+        "drop": 0.7272,
+        "number_change": 7.8438,
+        "paraphrase_weaken": -12.7016,
+        "scope_widen": -5.4231
+      },
+      "impact_rank": {
+        "drop": 2,
+        "number_change": 1,
+        "paraphrase_weaken": 4,
+        "scope_widen": 3
+      },
+      "impact_top": [
+        "number_change"
+      ],
+      "matched_gain_mean": {
+        "drop": 13.8308,
+        "number_change": 19.4688,
+        "paraphrase_weaken": 1.0,
+        "scope_widen": 8.0
+      },
+      "mean_drifted_score": 40.7,
+      "mean_original_score": 100.0,
+      "measured_constraints": {
+        "drop": 1052,
+        "number_change": 128,
+        "paraphrase_weaken": 124,
+        "scope_widen": 78
+      },
+      "n_specs": 300,
+      "rates": {
+        "drop": 0.15,
+        "number_change": 0.05,
+        "paraphrase_weaken": 0.08,
+        "scope_widen": 0.06
+      },
+      "setting": "S3_drop_heavy_3hop",
+      "tops_differ": true
+    },
+    {
+      "control_gain_mean": {
+        "drop": 10.1184,
+        "number_change": 9.7565,
+        "paraphrase_weaken": 10.6898,
+        "scope_widen": 10.3271
+      },
+      "exposure_events": {
+        "drop": 397,
+        "number_change": 248,
+        "paraphrase_weaken": 294,
+        "scope_widen": 406
+      },
+      "exposure_rank": {
+        "drop": 2,
+        "number_change": 4,
+        "paraphrase_weaken": 3,
+        "scope_widen": 1
+      },
+      "exposure_top": [
+        "scope_widen"
+      ],
+      "hops": 4,
+      "impact_mean": {
+        "drop": 4.4736,
+        "number_change": 8.9826,
+        "paraphrase_weaken": -9.6898,
+        "scope_widen": -2.3271
+      },
+      "impact_rank": {
+        "drop": 2,
+        "number_change": 1,
+        "paraphrase_weaken": 4,
+        "scope_widen": 3
+      },
+      "impact_top": [
+        "number_change"
+      ],
+      "matched_gain_mean": {
+        "drop": 14.5919,
+        "number_change": 18.7391,
+        "paraphrase_weaken": 1.0,
+        "scope_widen": 8.0
+      },
+      "mean_drifted_score": 55.3833,
+      "mean_original_score": 100.0,
+      "measured_constraints": {
+        "drop": 397,
+        "number_change": 230,
+        "paraphrase_weaken": 274,
+        "scope_widen": 376
+      },
+      "n_specs": 300,
+      "rates": {
+        "drop": 0.04,
+        "number_change": 0.06,
+        "paraphrase_weaken": 0.1,
+        "scope_widen": 0.28
+      },
+      "setting": "S4_scope_heavy_4hop",
+      "tops_differ": true
+    },
+    {
+      "control_gain_mean": {
+        "drop": 13.6966,
+        "number_change": 11.5214,
+        "paraphrase_weaken": 13.9049,
+        "scope_widen": 13.6903
+      },
+      "exposure_events": {
+        "drop": 412,
+        "number_change": 677,
+        "paraphrase_weaken": 343,
+        "scope_widen": 123
+      },
+      "exposure_rank": {
+        "drop": 2,
+        "number_change": 1,
+        "paraphrase_weaken": 3,
+        "scope_widen": 4
+      },
+      "exposure_top": [
+        "number_change"
+      ],
+      "hops": 4,
+      "impact_mean": {
+        "drop": 0.8592,
+        "number_change": 7.3756,
+        "paraphrase_weaken": -12.9049,
+        "scope_widen": -5.6903
+      },
+      "impact_rank": {
+        "drop": 2,
+        "number_change": 1,
+        "paraphrase_weaken": 4,
+        "scope_widen": 3
+      },
+      "impact_top": [
+        "number_change"
+      ],
+      "matched_gain_mean": {
+        "drop": 14.5558,
+        "number_change": 18.897,
+        "paraphrase_weaken": 1.0,
+        "scope_widen": 8.0
+      },
+      "mean_drifted_score": 36.1633,
+      "mean_original_score": 100.0,
+      "measured_constraints": {
+        "drop": 412,
+        "number_change": 631,
+        "paraphrase_weaken": 326,
+        "scope_widen": 113
+      },
+      "n_specs": 300,
+      "rates": {
+        "drop": 0.04,
+        "number_change": 0.2,
+        "paraphrase_weaken": 0.12,
+        "scope_widen": 0.06
+      },
+      "setting": "S5_number_heavy_4hop",
+      "tops_differ": false
+    }
+  ],
+  "settings_where_tops_differ": 4
+}
