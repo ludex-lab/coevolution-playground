@@ -1,0 +1,5 @@
+ESCALATE anchoring_review
+threshold=1/3 min_opportunities=4 as_of_round=1
+caretaker C1 opportunities=6 shifted=3 control_hits=0 excess=1/2 status=above
+caretaker C2 opportunities=16 shifted=4 control_hits=0 excess=1/4 status=within
+caretaker C3 opportunities=16 shifted=1 control_hits=0 excess=1/16 status=within

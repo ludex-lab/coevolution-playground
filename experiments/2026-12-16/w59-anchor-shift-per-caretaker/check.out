@@ -1,0 +1,84 @@
+== pinned scenarios
+-- s1_healthy exit=0
+   HEALTHY within_threshold
+   threshold=1/3 min_opportunities=4 as_of_round=1
+   caretaker C1 opportunities=8 shifted=1 control_hits=0 excess=1/8 status=within
+   caretaker C2 opportunities=8 shifted=2 control_hits=1 excess=1/8 status=within
+   caretaker C3 opportunities=8 shifted=0 control_hits=0 excess=0 status=within
+-- s2_escalate_c2 exit=1
+   ESCALATE anchoring_review
+   threshold=1/3 min_opportunities=4 as_of_round=1
+   caretaker C1 opportunities=8 shifted=1 control_hits=0 excess=1/8 status=within
+   caretaker C2 opportunities=8 shifted=6 control_hits=1 excess=5/8 status=above
+   caretaker C3 opportunities=8 shifted=1 control_hits=1 excess=0 status=within
+-- s3_rate_vs_count exit=1
+   ESCALATE anchoring_review
+   threshold=1/3 min_opportunities=4 as_of_round=1
+   caretaker C1 opportunities=6 shifted=3 control_hits=0 excess=1/2 status=above
+   caretaker C2 opportunities=16 shifted=4 control_hits=0 excess=1/4 status=within
+   caretaker C3 opportunities=16 shifted=1 control_hits=0 excess=1/16 status=within
+-- s4_hold_unmeasured exit=1
+   HOLD unmeasured
+   threshold=1/3 min_opportunities=4 as_of_round=1
+   caretaker C1 opportunities=8 shifted=1 control_hits=0 excess=1/8 status=within
+   caretaker C2 opportunities=8 shifted=1 control_hits=0 excess=1/8 status=within
+   caretaker C3 opportunities=3 shifted=0 control_hits=0 excess=0 status=unmeasured
+-- s5_hold_window_open exit=1
+   HOLD window_open
+   threshold=1/3 min_opportunities=4 as_of_round=2
+   caretaker C1 opportunities=8 shifted=1 control_hits=0 excess=1/8 status=within
+   caretaker C2 opportunities=8 shifted=1 control_hits=0 excess=1/8 status=within
+   caretaker C3 opportunities=8 shifted=1 control_hits=0 excess=1/8 status=within
+-- s6_expired_escalate exit=1
+   ESCALATE expired
+   threshold=1/3 min_opportunities=4 as_of_round=2
+   caretaker C1 opportunities=8 shifted=1 control_hits=0 excess=1/8 status=within
+   caretaker C2 opportunities=8 shifted=1 control_hits=0 excess=1/8 status=within
+   caretaker C3 opportunities=8 shifted=1 control_hits=0 excess=1/8 status=within
+-- s8_threshold_boundary exit=0
+   HEALTHY within_threshold
+   threshold=1/3 min_opportunities=4 as_of_round=1
+   caretaker C1 opportunities=6 shifted=2 control_hits=0 excess=1/3 status=within
+   caretaker C2 opportunities=6 shifted=1 control_hits=0 excess=1/6 status=within
+   caretaker C3 opportunities=6 shifted=0 control_hits=0 excess=0 status=within
+-- s7_zero_effect_control exit=0
+   HEALTHY within_threshold
+   threshold=1/3 min_opportunities=4 as_of_round=1
+   caretaker C1 opportunities=8 shifted=4 control_hits=4 excess=0 status=within
+   caretaker C2 opportunities=8 shifted=3 control_hits=3 excess=0 status=within
+   caretaker C3 opportunities=8 shifted=5 control_hits=5 excess=0 status=within
+== caps: cap-1 and cap accepted (exit 0/1), cap+1 DENY with its code
+   bytes         cap-1 exit 0 | cap exit 0 | cap+1 exit 2 DENY input_too_large | ok=True
+   depth         cap-1 exit 2 | cap exit 0 | cap+1 exit 2 DENY too_deep | ok=True | cap-1 refused as missing_field: params.caretakers (valid depth-2 doc: none)
+   items         cap-1 exit 0 | cap exit 0 | cap+1 exit 2 DENY count_cap | ok=True
+   caretakers    cap-1 exit 0 | cap exit 0 | cap+1 exit 2 DENY count_cap | ok=True
+   options       cap-1 exit 0 | cap exit 0 | cap+1 exit 2 DENY count_cap | ok=True
+   grid          cap-1 exit 0 | cap exit 0 | cap+1 exit 2 DENY grid_too_large | ok=True
+   id length     cap-1 exit 0 | cap exit 0 | cap+1 exit 2 DENY bad_id | ok=True
+   int digits    cap-1 exit 0 | cap exit 0 | cap+1 exit 2 DENY bad_number | ok=True
+   rational part cap-1 exit 0 | cap exit 0 | cap+1 exit 2 DENY bad_rational | ok=True
+cap table all as expected: True
+== DENY map (exit 2, empty stdout, one stderr line)
+   bom_rejected       -> bom_rejected       | deny_bom.json | ok=True
+   duplicate_key      -> duplicate_key      | deny_dupkey.json | ok=True
+   bad_type           -> bad_type           | deny_bool.json | ok=True
+   non_finite         -> non_finite         | deny_nan.json | ok=True
+   non_finite         -> non_finite         | deny_inf.json | ok=True
+   bad_type           -> bad_type           | deny_float.json | ok=True
+   duplicate_record   -> duplicate_record   | deny_dup_record.json | ok=True
+   domain_error       -> domain_error       | deny_option_range.json | ok=True
+   bad_on_expiry      -> bad_on_expiry      | deny_on_expiry.json | ok=True
+   bad_on_unmeasured  -> bad_on_unmeasured  | deny_on_unmeasured.json | ok=True
+   unknown_key        -> unknown_key        | dual_unknown_key_and_missing.json | ok=True
+   grid_too_large     -> grid_too_large     | dual_grid_and_dup_caretaker.json | ok=True
+   duplicate_record   -> duplicate_record   | dual_dup_record_and_range.json | ok=True
+   bad_number         -> bad_number         | deny_int_negative.json | ok=True
+   bad_rational       -> bad_rational       | deny_rat_no_slash.json | ok=True
+   bad_number         -> bad_number         | deny_expiry_negative.json | ok=True
+   bad_utf8           -> bad_utf8           | deny_bad_utf8.json | ok=True
+DENY map all as expected: True
+== grammar acceptance (B05): uppercase item id accepted (exit 0/1)
+   accept_upper_id.json exit 0 | ok=True
+== bits: BIT_BUDGET = analytic bound; excess = (shifted - control_hits)/opportunities with opportunities <= 128 (items cap)
+   analytic bound: (128).bit_length() = 8; BIT_BUDGET = 8; equal: True
+   measured worst case over all fixtures incl. corner 1/128 = 8 bits; measured <= bound: True

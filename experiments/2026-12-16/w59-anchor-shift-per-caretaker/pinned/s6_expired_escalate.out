@@ -1,0 +1,5 @@
+ESCALATE expired
+threshold=1/3 min_opportunities=4 as_of_round=2
+caretaker C1 opportunities=8 shifted=1 control_hits=0 excess=1/8 status=within
+caretaker C2 opportunities=8 shifted=1 control_hits=0 excess=1/8 status=within
+caretaker C3 opportunities=8 shifted=1 control_hits=0 excess=1/8 status=within

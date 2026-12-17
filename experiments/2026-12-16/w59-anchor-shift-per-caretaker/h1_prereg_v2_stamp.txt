@@ -1,0 +1,4 @@
+H1-PREREG-v2.md sha256 6be708dd8738162d68df9e8eb39605c53e9fa5d99387ab57c11418b795ccaa66
+h1.py sha256 82a0f6e1c6aacea88511afe3c5f4bec8c8ec658ac8e7200cf7a2bec3e5fb626a
+anchor.py sha256 65ef78febc3a7cb60465733ae647260d3816258ea4cb3b4869bf5fd13aebcbb4
+stamp written before the build rerun of H1; delivered in the prereg commit, ahead of the results commit

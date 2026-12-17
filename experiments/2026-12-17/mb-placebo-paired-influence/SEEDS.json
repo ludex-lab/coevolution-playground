@@ -1,0 +1,38 @@
+{
+ "artifact_sd": 0.3,
+ "base_sd": 1,
+ "bootstrap_seed": 8112026,
+ "cases_per_type": 60,
+ "content_types": [
+  "self_label",
+  "symptom_mention",
+  "history_detail",
+  "emotional_expression"
+ ],
+ "control_type": "placebo_marker",
+ "data_seed": 51720361,
+ "levels": [
+  0.4,
+  0.8,
+  1.2,
+  1.6
+ ],
+ "noise_sd": 0.8,
+ "penalty_seed": 20261217,
+ "setting_artifact": [
+  0.3,
+  1,
+  0.2,
+  0.8,
+  0.5
+ ],
+ "setting_scale": [
+  1,
+  0.9,
+  1.1,
+  0.8,
+  1.2
+ ],
+ "settings": 5,
+ "type_artifact_sd": 0.35
+}

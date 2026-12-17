@@ -1,0 +1,18 @@
+pin generate.py sha256=228178c0e15a826e429b82d22771ea903b1c56b23db12c4e3cb26781afa9b508 matches PREREG.md
+pin score.py sha256=a4967c88ba26a41836055895eee7c979869cbc1a20edde307ef6e91389c2b1fd matches PREREG.md
+pin SEEDS.json sha256=ac8c6f016766ac7afc909968c2db1475f758f65c1ed3d2a3ac95a25a3fc34422 matches PREREG.md
+pin check.py sha256=4a3602e16c5fc16a742d8b075bcc46dd671f669805e86db121697de1a9e4b177 matches PREREG.md
+regenerated observations.jsonl identical to shipped
+regenerated hidden_table.json identical to shipped
+scorer opened data files: observations.jsonl; seed or table files opened: 0
+scorer output identical to shipped estimates.json
+S1 hidden_top=symptom_mention recovered_top=symptom_mention match=yes control=0.069267 ci=[-0.182578, 0.333406] covers_zero=yes
+S2 hidden_top=symptom_mention recovered_top=symptom_mention match=yes control=0.133995 ci=[-0.139439, 0.39137] covers_zero=yes
+S3 hidden_top=emotional_expression recovered_top=emotional_expression match=yes control=0.026794 ci=[-0.296003, 0.347424] covers_zero=yes
+S4 hidden_top=history_detail recovered_top=history_detail match=yes control=-0.020881 ci=[-0.303971, 0.26372] covers_zero=yes
+S5 hidden_top=history_detail recovered_top=history_detail match=yes control=0.038899 ci=[-0.273458, 0.367031] covers_zero=yes
+H1 recovered top matches hidden top in 5/5 settings (threshold >= 4/5): HELD
+H2 zero-effect control interval covers 0 in 5/5 settings (threshold 5/5): HELD
+FIX5 decision rule (H1 and H2): HELD
+results.json agrees with recomputed verdicts
+CHECK OK

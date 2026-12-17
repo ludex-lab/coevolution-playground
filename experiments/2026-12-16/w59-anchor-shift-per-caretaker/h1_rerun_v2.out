@@ -1,0 +1,11 @@
+prereg: read H1-PREREG-v2.md sha256=6be708dd8738162d68df9e8eb39605c53e9fa5d99387ab57c11418b795ccaa66 (matches stamp)
+code: h1.py sha256=82a0f6e1c6aacea88511afe3c5f4bec8c8ec658ac8e7200cf7a2bec3e5fb626a anchor.py sha256=65ef78febc3a7cb60465733ae647260d3816258ea4cb3b4869bf5fd13aebcbb4 (both match prereg)
+params from prereg: seeds=1..200 items=40 options=4 anchor C1=0 C2=1/5 C3=2/5 p_shown_same=1/2 threshold=1/5 min_opportunities=8 bounds H1a <= 1/10, H1b >= 9/10
+main q=1/10: runs_denied=0 status=above per caretaker (label order): C1=1/200 C2=90/200 C3=189/200
+main H1a false flag rate C1 (anchor 0) = 1/200 bound <= 1/10: HELD
+main H1b detection rate C3 (anchor 2/5) = 189/200 bound >= 9/10: HELD
+main H1 HELD
+sens q=1/5: runs_denied=0 status=above per caretaker (label order): C1=2/200 C2=89/200 C3=174/200
+sens H1a false flag rate C1 (anchor 0) = 1/100 bound <= 1/10: HELD
+sens H1b detection rate C3 (anchor 2/5) = 87/100 bound >= 9/10: FAILED
+sens H1 FAILED

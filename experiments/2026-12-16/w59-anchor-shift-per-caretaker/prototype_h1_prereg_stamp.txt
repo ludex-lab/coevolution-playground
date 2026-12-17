@@ -1,0 +1,5 @@
+H1-PREREG.md sha256 52d965009aed343d644c2ae517a79f10919f16ea80821602761d34b59fa6cdc8
+H1-PREREG.md mtime 2026-12-16 15:02:11 KST
+h1.py sha256 ade1f67bd244bc167d6fadc32f3ff130f12f545d8292680e669b07deaa02f2b3
+anchor.py sha256 f9d753b89b5343ccac679dce36b6ea9439d36b9d06fa9dbd954df3601abdc86c
+stamp written 2026-12-16 15:02:11 KST, before any H1 run

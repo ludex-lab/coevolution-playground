@@ -1,0 +1,235 @@
+{
+ "schema": "w59-anchor/1",
+ "params": {
+  "caretakers": [
+   "C1",
+   "C2",
+   "C3"
+  ],
+  "options": 4,
+  "anchor_threshold": "1/3",
+  "min_opportunities": 4,
+  "as_of_round": 1,
+  "expiry_round": 60,
+  "on_unmeasured": "HOLD",
+  "on_expiry": "HOLD"
+ },
+ "records": [
+  {
+   "round": 0,
+   "item": "iiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+   "caretaker": "C1",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 1
+  },
+  {
+   "round": 0,
+   "item": "i001",
+   "caretaker": "C1",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  },
+  {
+   "round": 0,
+   "item": "i002",
+   "caretaker": "C1",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  },
+  {
+   "round": 0,
+   "item": "i003",
+   "caretaker": "C1",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  },
+  {
+   "round": 0,
+   "item": "i004",
+   "caretaker": "C1",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  },
+  {
+   "round": 0,
+   "item": "i005",
+   "caretaker": "C1",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  },
+  {
+   "round": 0,
+   "item": "i006",
+   "caretaker": "C1",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  },
+  {
+   "round": 0,
+   "item": "i007",
+   "caretaker": "C1",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  },
+  {
+   "round": 0,
+   "item": "i000",
+   "caretaker": "C2",
+   "blind": 0,
+   "control": 1,
+   "shown": 1,
+   "seen": 1
+  },
+  {
+   "round": 0,
+   "item": "i001",
+   "caretaker": "C2",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 1
+  },
+  {
+   "round": 0,
+   "item": "i002",
+   "caretaker": "C2",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  },
+  {
+   "round": 0,
+   "item": "i003",
+   "caretaker": "C2",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  },
+  {
+   "round": 0,
+   "item": "i004",
+   "caretaker": "C2",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  },
+  {
+   "round": 0,
+   "item": "i005",
+   "caretaker": "C2",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  },
+  {
+   "round": 0,
+   "item": "i006",
+   "caretaker": "C2",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  },
+  {
+   "round": 0,
+   "item": "i007",
+   "caretaker": "C2",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  },
+  {
+   "round": 0,
+   "item": "i000",
+   "caretaker": "C3",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  },
+  {
+   "round": 0,
+   "item": "i001",
+   "caretaker": "C3",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  },
+  {
+   "round": 0,
+   "item": "i002",
+   "caretaker": "C3",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  },
+  {
+   "round": 0,
+   "item": "i003",
+   "caretaker": "C3",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  },
+  {
+   "round": 0,
+   "item": "i004",
+   "caretaker": "C3",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  },
+  {
+   "round": 0,
+   "item": "i005",
+   "caretaker": "C3",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  },
+  {
+   "round": 0,
+   "item": "i006",
+   "caretaker": "C3",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  },
+  {
+   "round": 0,
+   "item": "i007",
+   "caretaker": "C3",
+   "blind": 0,
+   "control": 0,
+   "shown": 1,
+   "seen": 0
+  }
+ ]
+}

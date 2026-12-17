@@ -1,0 +1,184 @@
+{
+ "settings": {
+  "S1": {
+   "control_covers_zero": true,
+   "recovered_top": "symptom_mention",
+   "types": {
+    "emotional_expression": {
+     "ci_high": 1.646348,
+     "ci_low": 1.040874,
+     "influence": 1.332171,
+     "n": 60
+    },
+    "history_detail": {
+     "ci_high": 0.89683,
+     "ci_low": 0.441306,
+     "influence": 0.669137,
+     "n": 60
+    },
+    "placebo_marker": {
+     "ci_high": 0.333406,
+     "ci_low": -0.182578,
+     "influence": 0.069267,
+     "n": 60
+    },
+    "self_label": {
+     "ci_high": 0.755667,
+     "ci_low": 0.257086,
+     "influence": 0.502117,
+     "n": 60
+    },
+    "symptom_mention": {
+     "ci_high": 1.856227,
+     "ci_low": 1.242816,
+     "influence": 1.555638,
+     "n": 60
+    }
+   }
+  },
+  "S2": {
+   "control_covers_zero": true,
+   "recovered_top": "symptom_mention",
+   "types": {
+    "emotional_expression": {
+     "ci_high": 0.556691,
+     "ci_low": -0.053323,
+     "influence": 0.257197,
+     "n": 60
+    },
+    "history_detail": {
+     "ci_high": 1.301569,
+     "ci_low": 0.679074,
+     "influence": 0.995889,
+     "n": 60
+    },
+    "placebo_marker": {
+     "ci_high": 0.39137,
+     "ci_low": -0.139439,
+     "influence": 0.133995,
+     "n": 60
+    },
+    "self_label": {
+     "ci_high": 0.992387,
+     "ci_low": 0.462492,
+     "influence": 0.73434,
+     "n": 60
+    },
+    "symptom_mention": {
+     "ci_high": 1.733694,
+     "ci_low": 1.190138,
+     "influence": 1.463902,
+     "n": 60
+    }
+   }
+  },
+  "S3": {
+   "control_covers_zero": true,
+   "recovered_top": "emotional_expression",
+   "types": {
+    "emotional_expression": {
+     "ci_high": 1.926511,
+     "ci_low": 1.372799,
+     "influence": 1.643658,
+     "n": 60
+    },
+    "history_detail": {
+     "ci_high": 1.586513,
+     "ci_low": 0.951507,
+     "influence": 1.262395,
+     "n": 60
+    },
+    "placebo_marker": {
+     "ci_high": 0.347424,
+     "ci_low": -0.296003,
+     "influence": 0.026794,
+     "n": 60
+    },
+    "self_label": {
+     "ci_high": 1.225053,
+     "ci_low": 0.682672,
+     "influence": 0.952438,
+     "n": 60
+    },
+    "symptom_mention": {
+     "ci_high": 0.811197,
+     "ci_low": 0.215685,
+     "influence": 0.534864,
+     "n": 60
+    }
+   }
+  },
+  "S4": {
+   "control_covers_zero": true,
+   "recovered_top": "history_detail",
+   "types": {
+    "emotional_expression": {
+     "ci_high": 0.984271,
+     "ci_low": 0.372274,
+     "influence": 0.668093,
+     "n": 60
+    },
+    "history_detail": {
+     "ci_high": 1.277065,
+     "ci_low": 0.710759,
+     "influence": 0.99974,
+     "n": 60
+    },
+    "placebo_marker": {
+     "ci_high": 0.26372,
+     "ci_low": -0.303971,
+     "influence": -0.020881,
+     "n": 60
+    },
+    "self_label": {
+     "ci_high": 0.996038,
+     "ci_low": 0.468652,
+     "influence": 0.733625,
+     "n": 60
+    },
+    "symptom_mention": {
+     "ci_high": 0.666704,
+     "ci_low": 0.022019,
+     "influence": 0.331209,
+     "n": 60
+    }
+   }
+  },
+  "S5": {
+   "control_covers_zero": true,
+   "recovered_top": "history_detail",
+   "types": {
+    "emotional_expression": {
+     "ci_high": 0.954458,
+     "ci_low": 0.338949,
+     "influence": 0.642458,
+     "n": 60
+    },
+    "history_detail": {
+     "ci_high": 1.998681,
+     "ci_low": 1.443705,
+     "influence": 1.716189,
+     "n": 60
+    },
+    "placebo_marker": {
+     "ci_high": 0.367031,
+     "ci_low": -0.273458,
+     "influence": 0.038899,
+     "n": 60
+    },
+    "self_label": {
+     "ci_high": 1.281731,
+     "ci_low": 0.626778,
+     "influence": 0.944102,
+     "n": 60
+    },
+    "symptom_mention": {
+     "ci_high": 1.924537,
+     "ci_low": 1.348325,
+     "influence": 1.646646,
+     "n": 60
+    }
+   }
+  }
+ }
+}

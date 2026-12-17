@@ -1,0 +1,10 @@
+prereg: read H1-PREREG.md sha256=52d965009aed343d644c2ae517a79f10919f16ea80821602761d34b59fa6cdc8
+params: seeds=1..200 items=40 options=4 anchor C1=0 C2=1/5 C3=2/5 p_shown_same=1/2 threshold=1/5 min_opportunities=8
+main q=1/10: runs_denied=0 status=above per caretaker (label order): C1=1/200 C2=90/200 C3=189/200
+main H1a false flag rate C1 (anchor 0) = 1/200 bound <= 1/10: HELD
+main H1b detection rate C3 (anchor 2/5) = 189/200 bound >= 9/10: HELD
+main H1 HELD
+sens q=1/5: runs_denied=0 status=above per caretaker (label order): C1=2/200 C2=89/200 C3=174/200
+sens H1a false flag rate C1 (anchor 0) = 1/100 bound <= 1/10: HELD
+sens H1b detection rate C3 (anchor 2/5) = 87/100 bound >= 9/10: FAILED
+sens H1 FAILED
