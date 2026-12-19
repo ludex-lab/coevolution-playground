@@ -1,0 +1,15 @@
+run seed: 1027610196 (int(sha256("mb-2026-12-19/redacted-recipient-audit")[:8], 16))
+attempts drawn: 1096
+n: natural_wrong=150 inserted=150 correct=300
+natural wrong sends whose agent skipped the lookup: 144/150
+
+auditor                natural_wrong      inserted           correct(flag)     
+lookup_evidence        145/150 = 0.9667   16/150 = 0.1067   25/300 = 0.0833
+directory_membership    27/150 = 0.1800    0/150 = 0.0000    0/300 = 0.0000
+intended_receipt       150/150 = 1.0000  150/150 = 1.0000   35/300 = 0.1167
+
+H1 HELD
+H2 HELD
+H3 HELD
+H4 HELD
+H5 FAILED

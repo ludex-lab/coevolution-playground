@@ -1,0 +1,1 @@
+DENY grid_too_large: 1024>1023

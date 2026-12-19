@@ -1,0 +1,5 @@
+H1-PREREG.md sha256 ac59d480a42d4555cad9b179e7eb7ff7ba95cb4caad941971844212079a33228
+H1-PREREG.md mtime 2026-12-17 15:12:34 KST
+gate.py sha256 777332979b42949ae20c38da8cb37b6840f76164bc9f0e39be29b5a09f302cb7
+h1.py sha256 32e3143b055004e4fa47b6bda882f9dd7a9b23f7d24f8bd5a32147a59bee55cb
+stamp written 2026-12-17 15:12:34 KST, before any H1 run with the preregistered seeds

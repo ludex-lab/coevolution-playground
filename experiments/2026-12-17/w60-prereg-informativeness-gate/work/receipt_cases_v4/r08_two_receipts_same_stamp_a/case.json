@@ -1,0 +1,31 @@
+{
+ "prereg_id": "P1",
+ "stamp_a_sha256": "48de192de9d186a2becca06848e198c5c5e25017033ceacda2507953b44445e5",
+ "receipt_dir": ".",
+ "receipts": [
+  "ORK-RECEIPT-001.txt",
+  "ORK-RECEIPT-002.txt"
+ ],
+ "ork_log": [
+  {
+   "prereg_id": "P1",
+   "stamp_a_sha256": "48de192de9d186a2becca06848e198c5c5e25017033ceacda2507953b44445e5",
+   "receipt": "ORK-RECEIPT-001.txt"
+  },
+  {
+   "prereg_id": "P1",
+   "stamp_a_sha256": "48de192de9d186a2becca06848e198c5c5e25017033ceacda2507953b44445e5",
+   "receipt": "ORK-RECEIPT-002.txt"
+  },
+  {
+   "prereg_id": "OTHER",
+   "stamp_a_sha256": "38927eba6ad5d1992a6773eebbc6e260254dbdaee967da2b0e14872c1772a116",
+   "receipt": "ORK-RECEIPT-900.txt"
+  }
+ ],
+ "stamp_b": {
+  "stamp_a_sha256": "48de192de9d186a2becca06848e198c5c5e25017033ceacda2507953b44445e5",
+  "seed": 922006164
+ },
+ "used_seeds": []
+}

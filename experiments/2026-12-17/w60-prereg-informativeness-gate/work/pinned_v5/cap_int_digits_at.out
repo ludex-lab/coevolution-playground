@@ -1,0 +1,7 @@
+HEALTHY informative
+mode=two_stage pilot_size=100 reps=100 tol=1/20
+scenario half_delta=1/20 chance_pilot=1/4
+lab_bounds certain_ceiling=19/20 power_floor=1/2 chance_ceiling=1/20 separation_floor=1/5
+seed=123456789 fresh=yes as_of_step=0 expiry_step=1 independence=assumed
+hyp T1 working=~0.689010 half=~0.430497 chance=~0.000000 status=ok
+rule ALL working=~0.689010 half=~0.430497 chance=~0.000000 status=ok

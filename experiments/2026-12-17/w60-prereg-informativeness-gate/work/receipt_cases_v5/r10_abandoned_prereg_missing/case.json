@@ -1,0 +1,38 @@
+{
+ "prereg_id": "P2",
+ "stamp_a_sha256": "48de192de9d186a2becca06848e198c5c5e25017033ceacda2507953b44445e5",
+ "receipt_dir": ".",
+ "receipts": [
+  "ORK-RECEIPT-002.txt"
+ ],
+ "ork_log": [
+  {
+   "prereg_id": "P1",
+   "stamp_a_sha256": "48de192de9d186a2becca06848e198c5c5e25017033ceacda2507953b44445e5",
+   "receipt": "ORK-RECEIPT-001.txt"
+  },
+  {
+   "prereg_id": "P2",
+   "stamp_a_sha256": "48de192de9d186a2becca06848e198c5c5e25017033ceacda2507953b44445e5",
+   "receipt": "ORK-RECEIPT-002.txt"
+  }
+ ],
+ "stamp_b": {
+  "stamp_a_sha256": "48de192de9d186a2becca06848e198c5c5e25017033ceacda2507953b44445e5",
+  "seed": 922006164
+ },
+ "used_seeds": [],
+ "experiment": {
+  "readme_preregs": [
+   {
+    "prereg_id": "P2",
+    "status": "active"
+   }
+  ],
+  "ork_experiment_preregs": [
+   "P1",
+   "P2"
+  ],
+  "stamp_a_prereg_id": "P2"
+ }
+}

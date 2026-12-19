@@ -1,0 +1,12 @@
+== W60 v2 independent oracle (Pascal rows, no math.comb, no import of twostage.py or gate.py)
+== A: two-stage values agreeing with pinned_v2: 57/57
+== B: W60 H1 toy true unit recovery rates (exact noise convolution)
+   full (gap 18) = 8134252931080425727/9731759797564526043 ~0.835846; half (gap 9) = 5992490377348966588/9731759797564526043 ~0.615766
+   regression fixture uses these rates (working), half main = true + 1/20, chance pilot = 1/4: True
+   two-stage P(H1a HELD | working) ~0.733069; P(H1b HELD | working) ~0.635912; rule (product) ~0.466167; rule ~0.47
+   Checker c03 (float sum): 0.733069 / 0.635912 / 0.466167; equal at 6 decimals: True
+== C: v1 B12 predictive mean (Checker c08) and exact two-arm Fisher power
+   full: point ~0.782600; predictive mean ~0.781885; |point-mean| ~0.000714; obs 159/200; |obs-mean| ~0.013115
+   half: point ~0.418846; predictive mean ~0.419840; |point-mean| ~0.000994; obs 64/200; |obs-mean| ~0.099840
+   exact Fisher two-sided power, 21/100 vs 7/100, 64 per arm, alpha 1/20 = ~0.548498 (~0.5485); Checker c06: 0.5485
+== D: v1 one-stage values agreeing with v1 pinned/: 105/105

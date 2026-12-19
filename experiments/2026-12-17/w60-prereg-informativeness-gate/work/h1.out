@@ -1,0 +1,7 @@
+prereg: read H1-PREREG.md sha256=ac59d480a42d4555cad9b179e7eb7ff7ba95cb4caad941971844212079a33228
+params: seed_pilot=762603805 seed_main=567537668 gap_full=18 gap_half=9 noise=sum of 4 uniform ints in [-10,10] settings=5 rule=at least 4 of 5 pilot=400 per arm reps=200 per arm tol=1/20
+pilot: full 329/400 half 258/400 (unit recovery rates)
+gate on pilot rates: HEALTHY informative | hyp Hrec held_if=4..5/5 working=2003455507851/2560000000000~0.782600 half=33507668601/80000000000~0.418846 chance=1/64~0.015625 status=ok
+main H1a arm=full observed HELD frequency=159/200 predicted=2003455507851/2560000000000 (~0.782600) |diff|=31744492149/2560000000000 (~0.012400) bound <= 1/20: HELD
+main H1b arm=half observed HELD frequency=64/200 predicted=33507668601/80000000000 (~0.418846) |diff|=7907668601/80000000000 (~0.098846) bound <= 1/20: FAILED
+H1 FAILED

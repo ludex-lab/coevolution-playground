@@ -1,0 +1,5 @@
+HEALTHY informative
+bounds certain_ceiling=19/20 power_floor=1/2 chance_ceiling=1/20 separation_floor=1/5
+seed=762603805 fresh=yes as_of_step=0 expiry_step=1 independence=assumed
+hyp S1 held_if=7..10/10 working=709383484704721975209/931322574615478515625~0.761695 half=382667043714740094951/59604644775390625000000~0.006420 chance=0/1~0.000000 status=ok
+rule ALL held_if=every_hypothesis_HELD working=709383484704721975209/931322574615478515625~0.761695 half=382667043714740094951/59604644775390625000000~0.006420 chance=0/1~0.000000 status=ok

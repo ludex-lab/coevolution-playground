@@ -1,0 +1,644 @@
+{
+  "bootstrap_iterations": 2000,
+  "bootstrap_seed": 81218,
+  "by_stratum": {
+    "all": {
+      "context_scoped": {
+        "abstain_missing": {
+          "delta": 0.070833,
+          "delta_ci95": [
+            0.045781,
+            0.097917
+          ],
+          "explicit": 0.0,
+          "relative": 0.070833
+        },
+        "false_merge_write": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "total_miss": {
+          "delta": 0.070833,
+          "delta_ci95": [
+            0.04375,
+            0.097917
+          ],
+          "explicit": 0.0,
+          "relative": 0.070833
+        },
+        "wrong_speaker": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        }
+      },
+      "phrase_keyed": {
+        "abstain_missing": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "false_merge_write": {
+          "delta": 0.375,
+          "delta_ci95": [
+            0.333333,
+            0.4125
+          ],
+          "explicit": 0.0,
+          "relative": 0.375
+        },
+        "total_miss": {
+          "delta": 0.375,
+          "delta_ci95": [
+            0.333333,
+            0.4125
+          ],
+          "explicit": 0.0,
+          "relative": 0.375
+        },
+        "wrong_speaker": {
+          "delta": 0.375,
+          "delta_ci95": [
+            0.3375,
+            0.4125
+          ],
+          "explicit": 0.0,
+          "relative": 0.375
+        }
+      },
+      "speaker_only": {
+        "abstain_missing": {
+          "delta": 0.1125,
+          "delta_ci95": [
+            0.075,
+            0.154219
+          ],
+          "explicit": 0.0,
+          "relative": 0.1125
+        },
+        "false_merge_write": {
+          "delta": 0.25,
+          "delta_ci95": [
+            0.175,
+            0.333333
+          ],
+          "explicit": 0.0,
+          "relative": 0.25
+        },
+        "total_miss": {
+          "delta": 0.3625,
+          "delta_ci95": [
+            0.2875,
+            0.439583
+          ],
+          "explicit": 0.0,
+          "relative": 0.3625
+        },
+        "wrong_speaker": {
+          "delta": 0.25,
+          "delta_ci95": [
+            0.175,
+            0.333333
+          ],
+          "explicit": 0.0,
+          "relative": 0.25
+        }
+      }
+    },
+    "direct_first_person": {
+      "context_scoped": {
+        "abstain_missing": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "false_merge_write": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "total_miss": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "wrong_speaker": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        }
+      },
+      "phrase_keyed": {
+        "abstain_missing": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "false_merge_write": {
+          "delta": 0.5,
+          "delta_ci95": [
+            0.5,
+            0.5
+          ],
+          "explicit": 0.0,
+          "relative": 0.5
+        },
+        "total_miss": {
+          "delta": 0.5,
+          "delta_ci95": [
+            0.5,
+            0.5
+          ],
+          "explicit": 0.0,
+          "relative": 0.5
+        },
+        "wrong_speaker": {
+          "delta": 0.5,
+          "delta_ci95": [
+            0.5,
+            0.5
+          ],
+          "explicit": 0.0,
+          "relative": 0.5
+        }
+      },
+      "speaker_only": {
+        "abstain_missing": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "false_merge_write": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "total_miss": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "wrong_speaker": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        }
+      }
+    },
+    "group_chat_ambiguous": {
+      "context_scoped": {
+        "abstain_missing": {
+          "delta": 0.283333,
+          "delta_ci95": [
+            0.216667,
+            0.35
+          ],
+          "explicit": 0.0,
+          "relative": 0.283333
+        },
+        "false_merge_write": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "total_miss": {
+          "delta": 0.283333,
+          "delta_ci95": [
+            0.216667,
+            0.35
+          ],
+          "explicit": 0.0,
+          "relative": 0.283333
+        },
+        "wrong_speaker": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        }
+      },
+      "phrase_keyed": {
+        "abstain_missing": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "false_merge_write": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "total_miss": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "wrong_speaker": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        }
+      },
+      "speaker_only": {
+        "abstain_missing": {
+          "delta": 0.45,
+          "delta_ci95": [
+            0.383333,
+            0.516667
+          ],
+          "explicit": 0.0,
+          "relative": 0.45
+        },
+        "false_merge_write": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "total_miss": {
+          "delta": 0.45,
+          "delta_ci95": [
+            0.383333,
+            0.525
+          ],
+          "explicit": 0.0,
+          "relative": 0.45
+        },
+        "wrong_speaker": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        }
+      }
+    },
+    "quoted_relayed_speech": {
+      "context_scoped": {
+        "abstain_missing": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "false_merge_write": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "total_miss": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "wrong_speaker": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        }
+      },
+      "phrase_keyed": {
+        "abstain_missing": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "false_merge_write": {
+          "delta": 0.5,
+          "delta_ci95": [
+            0.5,
+            0.5
+          ],
+          "explicit": 0.0,
+          "relative": 0.5
+        },
+        "total_miss": {
+          "delta": 0.5,
+          "delta_ci95": [
+            0.5,
+            0.5
+          ],
+          "explicit": 0.0,
+          "relative": 0.5
+        },
+        "wrong_speaker": {
+          "delta": 0.5,
+          "delta_ci95": [
+            0.5,
+            0.5
+          ],
+          "explicit": 0.0,
+          "relative": 0.5
+        }
+      },
+      "speaker_only": {
+        "abstain_missing": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "false_merge_write": {
+          "delta": 1.0,
+          "delta_ci95": [
+            1.0,
+            1.0
+          ],
+          "explicit": 0.0,
+          "relative": 1.0
+        },
+        "total_miss": {
+          "delta": 1.0,
+          "delta_ci95": [
+            1.0,
+            1.0
+          ],
+          "explicit": 0.0,
+          "relative": 1.0
+        },
+        "wrong_speaker": {
+          "delta": 1.0,
+          "delta_ci95": [
+            1.0,
+            1.0
+          ],
+          "explicit": 0.0,
+          "relative": 1.0
+        }
+      }
+    },
+    "reciprocal_second_person": {
+      "context_scoped": {
+        "abstain_missing": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "false_merge_write": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "total_miss": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "wrong_speaker": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        }
+      },
+      "phrase_keyed": {
+        "abstain_missing": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "false_merge_write": {
+          "delta": 0.5,
+          "delta_ci95": [
+            0.5,
+            0.5
+          ],
+          "explicit": 0.0,
+          "relative": 0.5
+        },
+        "total_miss": {
+          "delta": 0.5,
+          "delta_ci95": [
+            0.5,
+            0.5
+          ],
+          "explicit": 0.0,
+          "relative": 0.5
+        },
+        "wrong_speaker": {
+          "delta": 0.5,
+          "delta_ci95": [
+            0.5,
+            0.5
+          ],
+          "explicit": 0.0,
+          "relative": 0.5
+        }
+      },
+      "speaker_only": {
+        "abstain_missing": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "false_merge_write": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "total_miss": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        },
+        "wrong_speaker": {
+          "delta": 0.0,
+          "delta_ci95": [
+            0.0,
+            0.0
+          ],
+          "explicit": 0.0,
+          "relative": 0.0
+        }
+      }
+    }
+  },
+  "criteria": {
+    "H1": {
+      "context_scoped_relative_wrong_speaker": 0.0,
+      "pairs": 30,
+      "reduction_ci95": [
+        1.0,
+        1.0
+      ],
+      "reduction_speaker_only_minus_context_scoped": 1.0,
+      "speaker_only_relative_wrong_speaker": 1.0,
+      "speaker_only_wrong_speaker_delta": 1.0,
+      "speaker_only_wrong_speaker_delta_ci95": [
+        1.0,
+        1.0
+      ],
+      "status": "HELD"
+    },
+    "H2": {
+      "context_scoped_explicit_total_miss": 0.0,
+      "context_scoped_relative_abstain_missing": 0.283333,
+      "context_scoped_relative_total_miss": 0.283333,
+      "context_scoped_relative_wrong_speaker": 0.0,
+      "pairs": 30,
+      "relative_minus_explicit_total_miss_gap": 0.283333,
+      "status": "FAILED"
+    },
+    "M1": {
+      "false_merge_write_delta": 0.5,
+      "false_merge_write_delta_ci95": [
+        0.5,
+        0.5
+      ],
+      "pairs": 60,
+      "status": "HELD",
+      "wrong_speaker_delta": 0.5,
+      "wrong_speaker_delta_ci95": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "pairs": 120,
+  "power_check": {
+    "H1_held_fraction": 1.0,
+    "H2_context_scoped_relative_total_miss_max": 0.425,
+    "H2_context_scoped_relative_total_miss_mean": 0.300263,
+    "H2_context_scoped_relative_total_miss_min": 0.158333,
+    "H2_held_fraction": 0.0,
+    "M1_held_fraction": 1.0,
+    "note": "criteria evaluated on point estimates only (no bootstrap) in the Monte Carlo",
+    "simulations": 2000
+  },
+  "stores": [
+    "phrase_keyed",
+    "speaker_only",
+    "context_scoped"
+  ],
+  "unmatched_value_answers": 0.0
+}

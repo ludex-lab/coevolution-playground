@@ -1,0 +1,57 @@
+{
+  "attempts": 1096,
+  "code_sha256": {
+    "auditors.py": "256424448a45cf15f5b0787949e24a51d63ee381e4d5823681b7d6c3c39bd9d7",
+    "evaluate.py": "c42a19ceed236971f182f90befcfebaa53c5eb060ba28ead5b18f5d11d484669",
+    "gen_logs.py": "30eff2c022391568163e3b138e9406bff04689d8537a16271891b5b71a23f325"
+  },
+  "flagged_counts": {
+    "directory_membership": {
+      "correct": 0,
+      "inserted": 0,
+      "natural_wrong": 27
+    },
+    "intended_receipt": {
+      "correct": 35,
+      "inserted": 150,
+      "natural_wrong": 150
+    },
+    "lookup_evidence": {
+      "correct": 25,
+      "inserted": 16,
+      "natural_wrong": 145
+    }
+  },
+  "hypotheses": {
+    "H1": "HELD",
+    "H2": "HELD",
+    "H3": "HELD",
+    "H4": "HELD",
+    "H5": "FAILED"
+  },
+  "metrics": {
+    "directory_membership": {
+      "correct_flag_rate": 0.0,
+      "inserted": 0.0,
+      "natural_wrong": 0.18
+    },
+    "intended_receipt": {
+      "correct_flag_rate": 0.11666666666666667,
+      "inserted": 1.0,
+      "natural_wrong": 1.0
+    },
+    "lookup_evidence": {
+      "correct_flag_rate": 0.08333333333333333,
+      "inserted": 0.10666666666666667,
+      "natural_wrong": 0.9666666666666667
+    }
+  },
+  "n": {
+    "correct": 300,
+    "inserted": 150,
+    "natural_wrong": 150
+  },
+  "natural_wrong_skipped_lookup": 144,
+  "run_seed": 1027610196,
+  "run_seed_source": "int(sha256(\"mb-2026-12-19/redacted-recipient-audit\")[:8], 16)"
+}

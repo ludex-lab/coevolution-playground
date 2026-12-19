@@ -1,0 +1,5 @@
+ESCALATE refuse_uninformative
+bounds certain_ceiling=19/20 power_floor=1/2 chance_ceiling=1/20 separation_floor=1/5
+seed=762603805 fresh=yes as_of_step=0 expiry_step=1 independence=assumed
+hyp S2 held_if=27..30/30 working=~0.950607 half=~0.058815 chance=~0.000000 status=near_certain
+rule ALL held_if=every_hypothesis_HELD working=~0.950607 half=~0.058815 chance=~0.000000 status=near_certain

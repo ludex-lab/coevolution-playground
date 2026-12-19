@@ -1,0 +1,66 @@
+{
+ "schema": "w60-gate/1",
+ "params": {
+  "seed": 762603805,
+  "used_seeds": [
+   20261217,
+   51720361,
+   8112026
+  ],
+  "certain_ceiling": "19/20",
+  "power_floor": "1/2",
+  "chance_ceiling": "1/20",
+  "separation_floor": "1/5",
+  "as_of_step": 0,
+  "expiry_step": 1,
+  "on_unmeasured": "HOLD",
+  "on_expiry": "ESCALATE"
+ },
+ "hypotheses": [
+  {
+   "id": "H1",
+   "units": 1,
+   "lo": 0,
+   "hi": 1,
+   "working": "1/2",
+   "half": "1/2",
+   "chance": "1/2"
+  },
+  {
+   "id": "H2",
+   "units": 1,
+   "lo": 0,
+   "hi": 1,
+   "working": "1/2",
+   "half": "1/2",
+   "chance": "1/2"
+  },
+  {
+   "id": "H3",
+   "units": 1,
+   "lo": 0,
+   "hi": 1,
+   "working": "1/2",
+   "half": "1/2",
+   "chance": "1/2"
+  },
+  {
+   "id": "H4",
+   "units": 1,
+   "lo": 0,
+   "hi": 1,
+   "working": "1/2",
+   "half": "1/2",
+   "chance": "1/2"
+  },
+  {
+   "id": "H5",
+   "units": 1,
+   "lo": 0,
+   "hi": 1,
+   "working": "1/2",
+   "half": "1/2",
+   "chance": "1/2"
+  }
+ ]
+}

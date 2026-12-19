@@ -1,0 +1,10 @@
+== W60 independent oracle
+== A: every P(HELD) in pinned scenario outputs
+   values agreeing with gate.py pinned output: 105/105
+== B: oracle lines from papers (exact arithmetic; float-only claims are not checked here)
+   2612.15554 odds ratio (4/60)/(5/59) = 59/75 ~ 0.786667; rounds to 0.79: True
+   2612.15554 Fisher two-sided p (5/64 vs 0/64) = 183/3175 ~ 0.057638; rounds to .058: True
+   2608.15286 first k with P(zero damage in k runs) < 1/20 at p=0.156: 18 (claim: roughly 18): True
+   2608.15286 last k with P(clean audit) > 1/2: 4 (claim: better than even odds through k=4): True
+   #208 chance P(>=4 of 5 | 1/4) = 1/64 ~ 0.015625 (README: about 0.016): True
+   #208 reconstruction (our choice of unit rates, not from #208 code): working 77/80 -> 0.986963 (README ~0.987): True; half 7/9 -> 0.691239 (README ~0.69): True

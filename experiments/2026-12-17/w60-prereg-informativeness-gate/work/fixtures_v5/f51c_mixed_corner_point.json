@@ -1,0 +1,52 @@
+{
+ "schema": "w60-twostage/1",
+ "params": {
+  "pilot_size": 100,
+  "reps": 100,
+  "tol": "1/20",
+  "seed": 424243,
+  "used_seeds": [],
+  "as_of_step": 0,
+  "expiry_step": 1,
+  "on_unmeasured": "HOLD",
+  "on_expiry": "ESCALATE"
+ },
+ "hypotheses": [
+  {
+   "id": "A",
+   "units": 5,
+   "lo": 4,
+   "hi": 5,
+   "working": {
+    "pilot": "91/100",
+    "main": "91/100"
+   },
+   "half": {
+    "pilot": "91/100",
+    "main": "24/25"
+   },
+   "chance": {
+    "pilot": "1/4",
+    "main": "91/100"
+   }
+  },
+  {
+   "id": "B",
+   "units": 5,
+   "lo": 5,
+   "hi": 5,
+   "working": {
+    "pilot": "65/100",
+    "main": "65/100"
+   },
+   "half": {
+    "pilot": "65/100",
+    "main": "7/10"
+   },
+   "chance": {
+    "pilot": "1/4",
+    "main": "65/100"
+   }
+  }
+ ]
+}

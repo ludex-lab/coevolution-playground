@@ -1,0 +1,65 @@
+== W60 v2 two-stage checks (python3 -I -B, stdlib)
+== scenarios (pinned_v2)
+   v2s01_regress_w60_h1       exit 1 | ESCALATE refuse_uninformative | rule ALL working=~0.466167 half=~0.036799 chance=~0.000000 status=underpowered
+   v2s02_healthy_small        exit 0 | HEALTHY informative | rule ALL working=~0.796700 half=~0.206441 chance=~0.000000 status=ok
+   v2s03_hold_unmeasured      exit 1 | HOLD unmeasured | rule ALL working=~0.796700 half=n/a chance=~0.000000 status=unmeasured
+   v2s04_expired              exit 1 | ESCALATE expired | rule ALL working=~0.796700 half=~0.206441 chance=~0.000000 status=ok
+   v2s05_seed_lab_w59         exit 1 | ESCALATE seed_not_fresh | rule ALL working=~0.796700 half=~0.206441 chance=~0.000000 status=ok
+   v2s06_seed_lab_w60         exit 1 | ESCALATE seed_not_fresh | rule ALL working=~0.796700 half=~0.206441 chance=~0.000000 status=ok
+   v2s07_seed_lab_208         exit 1 | ESCALATE seed_not_fresh | rule ALL working=~0.796700 half=~0.206441 chance=~0.000000 status=ok
+   v2s08_near_certain         exit 1 | ESCALATE refuse_uninformative | rule ALL working=~0.971676 half=~0.820272 chance=~0.000000 status=near_certain+no_separation
+   v2s09_power_boundary       exit 1 | ESCALATE refuse_uninformative | rule ALL working=1/2~0.500000 half=1/2~0.500000 chance=1/2~0.500000 status=near_uninformative+no_separation
+   regression: W60 H1 design refused as underpowered (rule working ~0.466167 < 1/2): True
+== caps
+   bytes            cap-1 exit 0 | cap exit 0 | cap+1 exit 2 DENY input_too_large | ok=True
+   depth            cap-1 exit 2 DENY missing_field | cap exit 0 | cap+1 exit 2 DENY too_deep | ok=True (cap-1 is a depth-2 doc: no valid doc has depth 2 or 3, so it is DENY missing_field, not too_deep)
+   hypotheses       cap-1 exit 1 | cap exit 1 | cap+1 exit 2 DENY count_cap | ok=True
+   units            cap-1 exit 1 | cap exit 1 | cap+1 exit 2 DENY count_cap | ok=True
+   pilot            cap-1 exit 1 | cap exit 1 | cap+1 exit 2 DENY count_cap | ok=True
+   reps             cap-1 exit 0 | cap exit 0 | cap+1 exit 2 DENY count_cap | ok=True
+   grid             cap-1 exit 1 | cap exit 1 | cap+1 exit 2 DENY grid_too_large | ok=True
+   used_seeds       cap-1 exit 0 | cap exit 0 | cap+1 exit 2 DENY count_cap | ok=True
+   id_length        cap-1 exit 0 | cap exit 0 | cap+1 exit 2 DENY bad_id | ok=True
+   int_digits       cap-1 exit 0 | cap exit 0 | cap+1 exit 2 DENY bad_number | ok=True
+   rational_digits  cap-1 exit 1 | cap exit 1 | cap+1 exit 2 DENY bad_rational | ok=True
+cap table all as expected: True
+== DENY map (exit 2, empty stdout, exactly one stderr line)
+   bom_rejected         -> bom_rejected         | deny_bom.json | ok=True
+   bad_utf8             -> bad_utf8             | deny_utf8.json | ok=True
+   duplicate_key        -> duplicate_key        | deny_dupkey.json | ok=True
+   bad_type             -> bad_type             | deny_bool.json | ok=True
+   bad_type             -> bad_type             | deny_float.json | ok=True
+   non_finite           -> non_finite           | deny_nan.json | ok=True
+   non_finite           -> non_finite           | deny_inf.json | ok=True
+   bad_number           -> bad_number           | deny_negative.json | ok=True
+   bad_json             -> bad_json             | deny_json.json | ok=True
+   bad_schema           -> bad_schema           | deny_schema.json | ok=True
+   missing_field        -> missing_field        | deny_missing.json | ok=True
+   bad_rational         -> bad_rational         | deny_rational_float_text.json | ok=True
+   empty_input          -> empty_input          | deny_empty.json | ok=True
+   duplicate_id         -> duplicate_id         | deny_dup_id.json | ok=True
+   bad_on_unmeasured    -> bad_on_unmeasured    | deny_on_unmeasured.json | ok=True
+   bad_on_expiry        -> bad_on_expiry        | deny_on_expiry.json | ok=True
+   domain_error         -> domain_error         | deny_lo_gt_hi.json | ok=True
+   domain_error         -> domain_error         | deny_rate_gt_1.json | ok=True
+   unknown_key          -> unknown_key          | dual_unknown_key_and_missing.json | ok=True
+   grid_too_large       -> grid_too_large       | dual_grid_and_dup_id.json | ok=True
+   count_cap            -> count_cap            | dual_count_cap_and_grid.json | ok=True
+   bad_id               -> bad_id               | dual_bad_id_and_rational.json | ok=True
+   bad_on_unmeasured    -> bad_on_unmeasured    | dual_on_unmeasured_and_domain.json | ok=True
+   bad_argv             -> bad_argv             | no argument | ok=True
+   not_regular_file     -> not_regular_file     | symlink | ok=True
+   not_regular_file     -> not_regular_file     | fifo (no hang) | ok=True
+   not_regular_file     -> not_regular_file     | directory | ok=True
+   io_error             -> io_error             | missing file | ok=True
+DENY map all as expected: True
+== closed DENY set: codes raised in twostage.py = priority table: True (25 codes)
+== bits (two-stage): unreduced denominator <= D^(n*m + n*units*R), D = 10^24-1, n*m <= grid cap 1023, m <= 512, n <= 4
+   analytic bound: 1387557; BIT_BUDGET = 1387557; equal: True
+   measured worst case (unreduced bits) over all fixtures_v2 incl. bits_corner_v2 = 1387557; measured <= bound: True; corner reaches bound: True
+   (reduced denominators are smaller: max reduced denominator bits = 1387194)
+== evasion tests (prototype level, FIX-5)
+   fractions/json/re shadow beside the script, regression fixture: defeated
+   PYTHONPATH injection of fractions.py: defeated
+   case-renamed copy Twostage.py gives the same verdict: defeated
+evasion tests all defeated: True

@@ -1,0 +1,5 @@
+ork-receipt/1
+stamp-a-sha256:38927eba6ad5d1992a6773eebbc6e260254dbdaee967da2b0e14872c1772a116
+token:z9y8x7w6v5u4t3s2r1q0P9o8N7m6L5k4J3i2H1g0f9e
+received-utc:2026-12-17T10:00:00Z
+ork-ack:ork-1

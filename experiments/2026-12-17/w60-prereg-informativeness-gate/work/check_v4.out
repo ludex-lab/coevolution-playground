@@ -1,0 +1,26 @@
+== W60 v4 two-stage checks (python3 -I -B, stdlib)
+== fixtures_v4: 76 byte copies of fixtures_v3
+== v3 parity: twostage_v4.py and twostage_v3.py agree (exit, stdout, stderr) on 76/76 fixtures_v3
+== FIX-R3-1 single-clause fixtures (c1..c6) and FIX-R3-5 null fixtures (n1..n3)
+   c1_working_pilot_ne_main             B1 working.pilot = working.main broken only (working.pilot 17/20, half.pilot 17/20): exit 2 DENY scenario_mismatch: T | traceback=False | ok=True
+   c2_half_pilot_ne_working_pilot       B4 half.pilot = working.pilot broken only (half.pilot 17/20): exit 2 DENY scenario_mismatch: T | traceback=False | ok=True
+   c3_chance_main_ne_working_main       B2 chance.main = working.main broken only (chance.main 17/20): exit 2 DENY scenario_mismatch: T | traceback=False | ok=True
+   c4_half_main_ne_working_plus_delta   B5 half.main = working.main + 1/20 broken only (half.main 9/10): exit 2 DENY scenario_mismatch: T | traceback=False | ok=True
+   c5_chance_pilot_ne_quarter           B3 chance.pilot = 1/4 broken only (chance.pilot 1/5): exit 2 DENY scenario_mismatch: T | traceback=False | ok=True
+   c6_half_null_chance_pilot_break      B9 half null, chance.pilot 1/5: the chance clause must still be checked: exit 2 DENY scenario_mismatch: T | traceback=False | ok=True
+   n1_working_null                      working null: exit 2 DENY scenario_mismatch: T | traceback=False | ok=True
+   n2_chance_null                       chance null: exit 2 DENY scenario_mismatch: T | traceback=False | ok=True
+   n3_working_and_chance_null           working and chance null: exit 2 DENY scenario_mismatch: T | traceback=False | ok=True
+== FIX-R3-4 interval fixtures (iv1..iv8)
+   iv1_point_as_interval                every rate written as [x,x]: same verdict as the point base: exit 0 HEALTHY informative | interval lo_end=HEALTHY informative hi_end=HEALTHY informative | traceback=False | ok=True
+   iv2_wide_unstable                    working [9/10,19/20] etc.: low end HEALTHY, high end refuse_uninformative: exit 1 ESCALATE rounding_unstable | interval lo_end=HEALTHY informative hi_end=ESCALATE refuse_uninformative | traceback=False | ok=True
+   iv3_high_end_half_break              half.main high end 19/20 instead of 1: only the high end breaks: exit 2 DENY scenario_mismatch: T | traceback=False | ok=True
+   iv4_low_end_working_break            working.pilot low end 17/20: only the low end breaks: exit 2 DENY scenario_mismatch: T | traceback=False | ok=True
+   iv5_reversed                         interval with lo > hi: exit 2 DENY domain_error: T | traceback=False | ok=True
+   iv6_chance_pilot_interval            chance.pilot [1/5,1/4] is not the point 1/4 at both ends: exit 2 DENY scenario_mismatch: T | traceback=False | ok=True
+   iv7_half_not_shifted                 half.main = working.main, not working.main + 1/20, at both ends: exit 2 DENY scenario_mismatch: T | traceback=False | ok=True
+   iv8_bad_syntax                       malformed interval: exit 2 DENY bad_rational: hypotheses[0].working.pilot | traceback=False | ok=True
+   iv1_point_as_interval interval line: interval lo_end=HEALTHY informative hi_end=HEALTHY informative
+   iv2_wide_unstable interval line: interval lo_end=HEALTHY informative hi_end=ESCALATE refuse_uninformative
+fixtures_v4 total: 93
+all v4 checks ok: True

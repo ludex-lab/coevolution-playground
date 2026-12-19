@@ -1,0 +1,7 @@
+ESCALATE refuse_uninformative
+mode=two_stage pilot_size=400 reps=200 tol=1/20
+lab_bounds certain_ceiling=19/20 power_floor=1/2 chance_ceiling=1/20 separation_floor=1/5
+seed=424243 fresh=yes as_of_step=0 expiry_step=1 independence=assumed
+hyp H1a working=~0.733069 half=~0.173540 chance=~0.000000 status=ok
+hyp H1b working=~0.635912 half=~0.212048 chance=~0.000000 status=ok
+rule ALL working=~0.466167 half=~0.036799 chance=~0.000000 status=underpowered

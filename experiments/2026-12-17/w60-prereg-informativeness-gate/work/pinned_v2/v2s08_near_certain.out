@@ -1,0 +1,6 @@
+ESCALATE refuse_uninformative
+mode=two_stage pilot_size=40 reps=40 tol=1/10
+lab_bounds certain_ceiling=19/20 power_floor=1/2 chance_ceiling=1/20 separation_floor=1/5
+seed=424243 fresh=yes as_of_step=0 expiry_step=1 independence=assumed
+hyp T working=~0.971676 half=~0.820272 chance=~0.000000 status=near_certain+no_separation
+rule ALL working=~0.971676 half=~0.820272 chance=~0.000000 status=near_certain+no_separation

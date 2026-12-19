@@ -1,0 +1,45 @@
+== W60 v4 receipt reference checks (receipt_check_v4.py, python3 -I -B)
+== r01_valid: exit 0 
+   prereg P1: receipts listed 1, receipts in Ork log 1
+      ORK-RECEIPT-001.txt: ok
+   distinct Stamp A hashes among receipts: 1
+   seed derived from the first receipt ORK-RECEIPT-001.txt: 922006164
+   Stamp B matches the Stamp A hash and the derived seed
+   ACCEPT
+== r02_trailing_blank_line: exit 2 DENY: receipt_invalid ORK-RECEIPT-001.txt
+   prereg P1: receipts listed 1, receipts in Ork log 1
+      ORK-RECEIPT-001.txt: grammar
+   DENY: receipt_invalid ORK-RECEIPT-001.txt
+== r03_bad_date: exit 2 DENY: receipt_invalid ORK-RECEIPT-001.txt
+   prereg P1: receipts listed 1, receipts in Ork log 1
+      ORK-RECEIPT-001.txt: received-utc is not a real date-time
+   DENY: receipt_invalid ORK-RECEIPT-001.txt
+== r04_resubmitted_stamp_a: exit 2 DENY: stamp_a_resubmitted
+   prereg P1: receipts listed 2, receipts in Ork log 2
+      ORK-RECEIPT-001.txt: ok
+      ORK-RECEIPT-002.txt: ok
+   distinct Stamp A hashes among receipts: 2
+   DENY: stamp_a_resubmitted
+== r05_receipt_missing_from_list: exit 2 DENY: receipt_inventory_mismatch
+   prereg P1: receipts listed 1, receipts in Ork log 2
+   DENY: receipt_inventory_mismatch
+== r06_seed_collision: exit 2 DENY: seed_collision 922006164 (receipt kept)
+   prereg P1: receipts listed 1, receipts in Ork log 1
+      ORK-RECEIPT-001.txt: ok
+   distinct Stamp A hashes among receipts: 1
+   seed derived from the first receipt ORK-RECEIPT-001.txt: 922006164
+   DENY: seed_collision 922006164 (receipt kept)
+== r07_stamp_b_wrong_seed: exit 2 DENY: stamp_b_mismatch
+   prereg P1: receipts listed 1, receipts in Ork log 1
+      ORK-RECEIPT-001.txt: ok
+   distinct Stamp A hashes among receipts: 1
+   seed derived from the first receipt ORK-RECEIPT-001.txt: 922006164
+   DENY: stamp_b_mismatch
+== r08_two_receipts_same_stamp_a: exit 0 
+   prereg P1: receipts listed 2, receipts in Ork log 2
+      ORK-RECEIPT-001.txt: ok
+      ORK-RECEIPT-002.txt: ok
+   distinct Stamp A hashes among receipts: 1
+   seed derived from the first receipt ORK-RECEIPT-001.txt: 922006164
+   Stamp B matches the Stamp A hash and the derived seed
+   ACCEPT

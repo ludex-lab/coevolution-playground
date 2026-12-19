@@ -1,0 +1,20 @@
+== W60 v5 two-stage checks (python3 -I -B, stdlib)
+== fixtures_v5: 93 byte copies of fixtures_v4
+== v4 parity on non-interval fixtures: twostage_v5.py and twostage_v4.py agree (exit, stdout, stderr) on 85/85
+== v4 interval fixtures (iv1..iv8): v5 must give DENY interval_unsupported (8 files)
+   iv1_point_as_interval                v4: HEALTHY informative | v5: exit 2 DENY interval_unsupported: hypotheses[0].working.pilot | ok=True
+   iv2_wide_unstable                    v4: ESCALATE rounding_unstable | v5: exit 2 DENY interval_unsupported: hypotheses[0].working.pilot | ok=True
+   iv3_high_end_half_break              v4: DENY scenario_mismatch: T | v5: exit 2 DENY interval_unsupported: hypotheses[0].working.pilot | ok=True
+   iv4_low_end_working_break            v4: DENY scenario_mismatch: T | v5: exit 2 DENY interval_unsupported: hypotheses[0].working.pilot | ok=True
+   iv5_reversed                         v4: DENY domain_error: T | v5: exit 2 DENY interval_unsupported: hypotheses[0].working.pilot | ok=True
+   iv6_chance_pilot_interval            v4: DENY scenario_mismatch: T | v5: exit 2 DENY interval_unsupported: hypotheses[0].working.pilot | ok=True
+   iv7_half_not_shifted                 v4: DENY scenario_mismatch: T | v5: exit 2 DENY interval_unsupported: hypotheses[0].working.pilot | ok=True
+   iv8_bad_syntax                       v4: DENY bad_rational: hypotheses[0].working.pilot | v5: exit 2 DENY interval_unsupported: hypotheses[0].working.pilot | ok=True
+== FIX-R4-1(a) F51 fixtures and point controls
+   f51a_mixed_corner                    F51 (a) mixed corner: v4 gave HEALTHY: v4: exit 0 HEALTHY informative | v5: exit 2 DENY interval_unsupported: hypotheses[0].working.pilot | traceback=False | ok=True
+   f51b_nonmonotone                     F51 (b) non-monotone window 2..3: v4 gave HEALTHY: v4: exit 0 HEALTHY informative | v5: exit 2 DENY interval_unsupported: hypotheses[0].working.pilot | traceback=False | ok=True
+   f51c_mixed_corner_point              mixed corner (A lo, B hi) written as points: point path, same as v4: v4: exit 1 ESCALATE refuse_uninformative | v5: exit 1 ESCALATE refuse_uninformative | traceback=False | ok=True
+   f51d_nonmonotone_interior_point      interior point 1/2 of f51b written as a point: point path, same as v4: v4: exit 1 ESCALATE refuse_uninformative | v5: exit 1 ESCALATE refuse_uninformative | traceback=False | ok=True
+   f51e_one_field_interval              point design with one field [9/10,9/10]: any interval input is refused: v4: exit 0 HEALTHY informative | v5: exit 2 DENY interval_unsupported: hypotheses[0].chance.main | traceback=False | ok=True
+fixtures_v5 total: 98; pinned_v5 files: 98
+all v5 checks ok: True

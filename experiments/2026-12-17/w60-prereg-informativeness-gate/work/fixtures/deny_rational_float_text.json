@@ -1,0 +1,30 @@
+{
+ "schema": "w60-gate/1",
+ "params": {
+  "seed": 762603805,
+  "used_seeds": [
+   20261217,
+   51720361,
+   8112026
+  ],
+  "certain_ceiling": "19/20",
+  "power_floor": "1/2",
+  "chance_ceiling": "1/20",
+  "separation_floor": "1/5",
+  "as_of_step": 0,
+  "expiry_step": 1,
+  "on_unmeasured": "HOLD",
+  "on_expiry": "ESCALATE"
+ },
+ "hypotheses": [
+  {
+   "id": "H1",
+   "units": 5,
+   "lo": 4,
+   "hi": 5,
+   "working": "0.83",
+   "half": "31/50",
+   "chance": "1/4"
+  }
+ ]
+}

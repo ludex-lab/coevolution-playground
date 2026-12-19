@@ -1,0 +1,18 @@
+{
+  "data_seed": 20261218,
+  "bootstrap_seed": 81218,
+  "power_seed": 51218,
+  "strata": [
+    "direct_first_person",
+    "reciprocal_second_person",
+    "quoted_relayed_speech",
+    "group_chat_ambiguous"
+  ],
+  "pairs_per_stratum": 30,
+  "facts_per_pair": 4,
+  "bootstrap_iterations": 2000,
+  "power_simulations": 2000,
+  "stratum4_unaddressed_probability": 0.4,
+  "relations": ["mom", "brother", "sister", "dad", "cousin", "aunt", "uncle", "grandma"],
+  "name_pool": ["Kira", "Lena", "Marco", "Nadia", "Omar", "Pia", "Quinn", "Rosa", "Sven", "Tara", "Umar", "Vera"]
+}
