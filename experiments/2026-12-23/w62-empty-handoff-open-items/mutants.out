@@ -1,0 +1,18 @@
+== W62 mutants; probes: main run, small run, DENY boundaries, hand-built fixtures
+   M01 carry treats empty hops as wipes       KILLED | differs on f1_back1,f1_back2,f2_back1,f2_back2,f3_back1,f3_back2,main,small
+   M02 overwrite retains list on empty hops   KILLED | differs on f1_back1,f1_back2,f2_back1,f2_back2,f3_back1,f3_back2,main,small
+   M03 drop removes highest id                KILLED | differs on f5_back1,f5_back2,main,small
+   M04 drop ignored                           KILLED | differs on f5_back1,f5_back2,main,small
+   M05 replay never walks back                KILLED | differs on f2_back1,f2_back2,main,small
+   M06 replay ignores back bound              KILLED | differs on f3_back1,f3_back2,main,small
+   M07 replay off by one (back+1)             KILLED | differs on f3_back2,main,small
+   M08 fold ignores resolve                   KILLED | differs on f6_back1,f6_back2,main,small
+   M09 village label shift                    KILLED | differs on main,small
+   M10 hidden counted when listed             KILLED | differs on main,small
+   M11 seed cap off by one                    KILLED | differs on seed_cap_p1
+   M12 chains cap off by one                  KILLED | differs on chains_cap_p1
+   M13 unicode digits accepted in ints        KILLED | differs on unicode
+   M14 probability above 1 accepted           KILLED | differs on prob_gt1
+   M15 out guard removed                      KILLED | differs on out_guard
+   M16 back cap off by one                    KILLED | differs on back_cap_p1
+mutants killed: 16/16

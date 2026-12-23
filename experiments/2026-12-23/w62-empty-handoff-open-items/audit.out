@@ -1,0 +1,6 @@
+== W62 pre-run audit, seeds 20001..21000 (1000 seeds), chains=300 each
+chance model: each reader lists each still-open item independently with probability 1/2
+H1 overwrite hidden >= 79/100 | P(HELD|working)=505/1000=101/200 | P(HELD|chance)=0/1000=0
+H2 carry hidden <= 9/50 | P(HELD|working)=470/1000=47/100 | P(HELD|chance)=0/1000=0
+H3 overwrite hidden - carry hidden >= 61/100 | P(HELD|working)=476/1000=119/250 | P(HELD|chance)=0/1000=0
+H4 replay hidden - carry hidden >= 9/20 | P(HELD|working)=713/1000=713/1000 | P(HELD|chance)=0/1000=0

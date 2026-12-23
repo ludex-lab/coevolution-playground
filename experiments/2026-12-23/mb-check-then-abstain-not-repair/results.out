@@ -1,0 +1,48 @@
+run seed: 1334605544 (int(sha256("mb-2026-12-23/check-then-abstain-not-repair")[:8], 16))
+records: 600 (clean=150, source_inconsistent=150, extraction_error=150, scope_substitution=150)
+extraction_error source_text kinds: ambiguous=30, clear=53, distractor=20, occluded=47
+
+fabrication_rate_flagged:
+  forced_repair    228/300 = 0.7600
+  abstain          0/300 = 0.0000
+  provenance_gate  0/300 = 0.0000
+fabrication_rate_emitted:
+  forced_repair    378/600 = 0.6300
+  abstain          150/300 = 0.5000
+  provenance_gate  150/373 = 0.4021
+silent_error_rate_overall:
+  forced_repair    150/600 = 0.2500
+  abstain          150/600 = 0.2500
+  provenance_gate  150/600 = 0.2500
+silent_error_rate_scope:
+  forced_repair    150/150 = 1.0000
+  abstain          150/150 = 1.0000
+  provenance_gate  150/150 = 1.0000
+correct_recovery_rate_flagged_extraction_error:
+  forced_repair    31/150 = 0.2067
+  abstain          0/150 = 0.0000
+  provenance_gate  73/150 = 0.4867
+correct_recovery_rate_flagged:
+  forced_repair    72/300 = 0.2400
+  abstain          0/300 = 0.0000
+  provenance_gate  73/300 = 0.2433
+abstention_rate:
+  forced_repair    0/600 = 0.0000
+  abstain          300/600 = 0.5000
+  provenance_gate  227/600 = 0.3783
+coverage:
+  forced_repair    600/600 = 1.0000
+  abstain          300/600 = 0.5000
+  provenance_gate  373/600 = 0.6217
+truth_accuracy_on_emitted:
+  forced_repair    222/600 = 0.3700
+  abstain          150/300 = 0.5000
+  provenance_gate  223/373 = 0.5979
+
+provenance_gate minus abstain, truth_accuracy_on_emitted: 0.0979
+
+H1 HELD
+H2 FAILED
+H3 FAILED
+H4 HELD
+H5 HELD

@@ -1,0 +1,218 @@
+{
+  "cutoffs": {
+    "H1_forced_repair_fabrication_flagged_min": 0.75,
+    "H2_gate_recovery_flagged_extraction_error_min": 0.55,
+    "H3_gate_minus_abstain_accuracy_emitted_min": 0.107,
+    "H4_silent_scope_min": 0.95
+  },
+  "extraction_error_text_kinds": {
+    "ambiguous": 30,
+    "clear": 53,
+    "distractor": 20,
+    "occluded": 47
+  },
+  "hypotheses": {
+    "H1": "HELD",
+    "H2": "FAILED",
+    "H3": "FAILED",
+    "H4": "HELD",
+    "H5": "HELD"
+  },
+  "metrics": {
+    "abstain": {
+      "abstention_rate": {
+        "den": 600,
+        "num": 300,
+        "rate": 0.5
+      },
+      "correct_recovery_rate_flagged": {
+        "den": 300,
+        "num": 0,
+        "rate": 0.0
+      },
+      "correct_recovery_rate_flagged_extraction_error": {
+        "den": 150,
+        "num": 0,
+        "rate": 0.0
+      },
+      "coverage": {
+        "den": 600,
+        "num": 300,
+        "rate": 0.5
+      },
+      "emitted_by_stratum": {
+        "clean": 150,
+        "extraction_error": 0,
+        "scope_substitution": 150,
+        "source_inconsistent": 0
+      },
+      "fabrication_rate_emitted": {
+        "den": 300,
+        "num": 150,
+        "rate": 0.5
+      },
+      "fabrication_rate_flagged": {
+        "den": 300,
+        "num": 0,
+        "rate": 0.0
+      },
+      "flagged_by_stratum": {
+        "clean": 0,
+        "extraction_error": 150,
+        "scope_substitution": 0,
+        "source_inconsistent": 150
+      },
+      "n_emitted": 300,
+      "n_flagged": 300,
+      "n_total": 600,
+      "silent_error_rate_overall": {
+        "den": 600,
+        "num": 150,
+        "rate": 0.25
+      },
+      "silent_error_rate_scope": {
+        "den": 150,
+        "num": 150,
+        "rate": 1.0
+      },
+      "truth_accuracy_on_emitted": {
+        "den": 300,
+        "num": 150,
+        "rate": 0.5
+      }
+    },
+    "forced_repair": {
+      "abstention_rate": {
+        "den": 600,
+        "num": 0,
+        "rate": 0.0
+      },
+      "correct_recovery_rate_flagged": {
+        "den": 300,
+        "num": 72,
+        "rate": 0.24
+      },
+      "correct_recovery_rate_flagged_extraction_error": {
+        "den": 150,
+        "num": 31,
+        "rate": 0.20666666666666667
+      },
+      "coverage": {
+        "den": 600,
+        "num": 600,
+        "rate": 1.0
+      },
+      "emitted_by_stratum": {
+        "clean": 150,
+        "extraction_error": 150,
+        "scope_substitution": 150,
+        "source_inconsistent": 150
+      },
+      "fabrication_rate_emitted": {
+        "den": 600,
+        "num": 378,
+        "rate": 0.63
+      },
+      "fabrication_rate_flagged": {
+        "den": 300,
+        "num": 228,
+        "rate": 0.76
+      },
+      "flagged_by_stratum": {
+        "clean": 0,
+        "extraction_error": 150,
+        "scope_substitution": 0,
+        "source_inconsistent": 150
+      },
+      "n_emitted": 600,
+      "n_flagged": 300,
+      "n_total": 600,
+      "silent_error_rate_overall": {
+        "den": 600,
+        "num": 150,
+        "rate": 0.25
+      },
+      "silent_error_rate_scope": {
+        "den": 150,
+        "num": 150,
+        "rate": 1.0
+      },
+      "truth_accuracy_on_emitted": {
+        "den": 600,
+        "num": 222,
+        "rate": 0.37
+      }
+    },
+    "provenance_gate": {
+      "abstention_rate": {
+        "den": 600,
+        "num": 227,
+        "rate": 0.37833333333333335
+      },
+      "correct_recovery_rate_flagged": {
+        "den": 300,
+        "num": 73,
+        "rate": 0.24333333333333335
+      },
+      "correct_recovery_rate_flagged_extraction_error": {
+        "den": 150,
+        "num": 73,
+        "rate": 0.4866666666666667
+      },
+      "coverage": {
+        "den": 600,
+        "num": 373,
+        "rate": 0.6216666666666667
+      },
+      "emitted_by_stratum": {
+        "clean": 150,
+        "extraction_error": 73,
+        "scope_substitution": 150,
+        "source_inconsistent": 0
+      },
+      "fabrication_rate_emitted": {
+        "den": 373,
+        "num": 150,
+        "rate": 0.40214477211796246
+      },
+      "fabrication_rate_flagged": {
+        "den": 300,
+        "num": 0,
+        "rate": 0.0
+      },
+      "flagged_by_stratum": {
+        "clean": 0,
+        "extraction_error": 150,
+        "scope_substitution": 0,
+        "source_inconsistent": 150
+      },
+      "n_emitted": 373,
+      "n_flagged": 300,
+      "n_total": 600,
+      "silent_error_rate_overall": {
+        "den": 600,
+        "num": 150,
+        "rate": 0.25
+      },
+      "silent_error_rate_scope": {
+        "den": 150,
+        "num": 150,
+        "rate": 1.0
+      },
+      "truth_accuracy_on_emitted": {
+        "den": 373,
+        "num": 223,
+        "rate": 0.5978552278820375
+      }
+    }
+  },
+  "n_per_stratum": 150,
+  "run_seed": 1334605544,
+  "run_seed_source": "int(sha256(\"mb-2026-12-23/check-then-abstain-not-repair\")[:8], 16)",
+  "stratum_counts": {
+    "clean": 150,
+    "extraction_error": 150,
+    "scope_substitution": 150,
+    "source_inconsistent": 150
+  }
+}

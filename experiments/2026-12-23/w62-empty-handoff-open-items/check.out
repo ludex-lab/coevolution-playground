@@ -1,0 +1,71 @@
+== W62 checks (python3 -I -B, stdlib)
+   main_run                           exit 0 | ok=True
+   determinism_same_seed              exit 0 identical=True | ok=True
+   pinned_results_match               results_main.out == rerun stdout | ok=True
+   hypothesis H1                      HELD | want HELD | ok=True
+   hypothesis H2                      FAILED | want FAILED | ok=True
+   hypothesis H3                      HELD | want HELD | ok=True
+   hypothesis H4                      HELD | want HELD | ok=True
+   f1_empty_middle                    overwrite=[] carry=[0] replay=[] fold=[0] | ok=True
+   f2_empty_final                     overwrite=[] carry=[0] replay=[0] fold=[0] | ok=True
+   f3_three_trailing_empty            overwrite=[] carry=[0] replay=[] fold=[0] | ok=True
+   f4_resolve_in_empty                overwrite=[] carry=[] replay=[] fold=[] | ok=True
+   f5_drop_lowest                     overwrite=[1] carry=[1] replay=[1] fold=[0, 1] | ok=True
+== v2 boundary fixtures
+   f7_nonempty_hop_empty_packet       back=2 overwrite_packets=[[0], [0], [0], [], []] overwrite=[] carry=[0] replay=[] fold=[0] | ok=True
+   f8_final_drop_empties_packet       back=2 overwrite_packets=[[0], [0], [0], [0], []] overwrite=[] carry=[] replay=[] fold=[0] | ok=True
+   f9_carry_empty_hop_drop            back=2 overwrite_packets=[[0, 1], [], [], [], []] overwrite=[] carry=[1] replay=[] fold=[0, 1] | ok=True
+   f10_drop_on_trailing_empty         back=2 overwrite_packets=[[0, 1], [0, 1], [0, 1], [0, 1], []] overwrite=[] carry=[1] replay=[0, 1] fold=[0, 1] | ok=True
+   f6_fold_resolve                    back=2 overwrite_packets=[[2], [], [], [], []] overwrite=[] carry=[] replay=[] fold=[] | ok=True
+   f11_all_empty_back12               back=12 overwrite_packets=[[], [], [], [], []] overwrite=[] carry=[1] replay=[1] fold=[1] | ok=True
+   f13_hop0_empty_open_back12         back=12 overwrite_packets=[[], [], [], [], []] overwrite=[] carry=[0, 1] replay=[0, 1] fold=[0, 1] | ok=True
+   f12_all_empty_back2                back=2 overwrite_packets=[[], [], [], [], []] overwrite=[] carry=[1] replay=[] fold=[1] | ok=True
+   f9_carry_packet_after_empty_drop   carry packets=[[0, 1], [1], [1], [1], [1]] | ok=True
+== build additions: same-hop event+drop order (N2) and cap-1 boundary runs (R15)
+   n2a_open_and_drop_same_hop         overwrite_packets=[[1], [1], [1], [1], [1]] overwrite=[1] carry=[1] replay=[1] fold=[0, 1] | ok=True
+   n2b_two_opens_and_drop_hop0        overwrite_packets=[[1], [1], [1], [1], [1]] overwrite=[1] carry=[1] replay=[1] fold=[0, 1] | ok=True
+   n2c_resolve_and_drop_same_hop      overwrite_packets=[[0, 1], [], [], [], []] overwrite=[] carry=[] replay=[] fold=[0] | ok=True
+== DENY cases
+   d01_no_out                         exit 2 DENY bad_args: --out is required | want DENY bad_args: --out is required | ok=True
+   d02_no_seed                        exit 2 DENY bad_args: --seed is required | want DENY bad_args: --seed is required | ok=True
+   d03_unknown_option                 exit 2 DENY bad_args: unknown option | want DENY bad_args: unknown option | ok=True
+   d04_seed_negative                  exit 2 DENY bad_int: seed | want DENY bad_int: seed | ok=True
+   d05_seed_leading_zero              exit 2 DENY bad_int: seed | want DENY bad_int: seed | ok=True
+   d06_seed_unicode_digit             exit 2 DENY bad_int: seed | want DENY bad_int: seed | ok=True
+   d07_seed_cap_p1                    exit 2 DENY out_of_range: seed | want DENY out_of_range: seed | ok=True
+   d08_chains_not_multiple            exit 2 DENY out_of_range: chains must be a multiple of 3 | want DENY out_of_range: chains must be a multiple of 3 | ok=True
+   d09_chains_cap_p1                  exit 2 DENY out_of_range: chains | want DENY out_of_range: chains | ok=True
+   d10_prob_no_slash                  exit 2 DENY bad_rational: p-empty | want DENY bad_rational: p-empty | ok=True
+   d11_prob_gt_one                    exit 2 DENY out_of_range: p-drop | want DENY out_of_range: p-drop | ok=True
+   d12_prob_zero_den                  exit 2 DENY bad_rational: p-resolve | want DENY bad_rational: p-resolve | ok=True
+   d13_back_cap_p1                    exit 2 DENY out_of_range: back | want DENY out_of_range: back | ok=True
+   d14_repeated_option                exit 2 DENY bad_args: repeated option | want DENY bad_args: repeated option | ok=True
+   d15_out_is_script_folder           exit 2 DENY bad_out: --out must not be the script folder, inside it, or above it | want DENY bad_out: --out must not be the script folder, inside it, or above it | ok=True
+   d16_out_exists_nonempty            exit 2 DENY bad_out: --out must be a new empty folder | want DENY bad_out: --out must be a new empty folder | ok=True
+   d17_out_symlink                    exit 2 DENY bad_out: --out must be a new empty folder | want DENY bad_out: --out must be a new empty folder | ok=True
+   d18_missing_value                  exit 2 DENY bad_args: missing value | want DENY bad_args: missing value | ok=True
+== boundary runs
+   b01_seed_cap                       exit 0 | ok=True
+   b02_chains_min                     exit 0 | ok=True
+   b03_chains_cap                     exit 0 | ok=True
+   b04_back_zero                      exit 0 | ok=True
+   b05_back_cap                       exit 0 | ok=True
+   b06_p_zero                         exit 0 | ok=True
+   b07_seed_cap_minus_1               exit 0 | ok=True
+   b08_chains_min_plus_3              exit 0 | ok=True
+   b09_chains_cap_minus_3             exit 0 | ok=True
+   b10_back_min_plus_1                exit 0 | ok=True
+   b11_back_cap_minus_1               exit 0 | ok=True
+== v2 CLI probes
+   c01_int_11_digits                  exit 2 DENY bad_int: seed | want DENY bad_int: seed | ok=True
+   c02_int_leading_zeros              exit 2 DENY bad_int: seed | want DENY bad_int: seed | ok=True
+   c03_rational_5_digit_parts         exit 2 DENY bad_rational: p-empty | want DENY bad_rational: p-empty | ok=True
+   c04_rational_leading_zero          exit 2 DENY bad_rational: p-empty | want DENY bad_rational: p-empty | ok=True
+   c05_int_10_digits_in_range         exit 0  | ok=True
+   c06_rational_4_digit_parts         exit 0 | ok=True
+   c07_out_dash_is_folder_name        exit 0 folder '-' created=True | ok=True
+   c08_out_existing_empty_folder      exit 0 | ok=True
+   c09_out_missing_parents_created    exit 0 | ok=True
+   c10_zero_denominator_unmeasured    exit 0 count=4 | ok=True
+   c11_os_error_dangling_parent       exit 1 (F5: filesystem error exits 1 with traceback, outside the DENY contract) | ok=True
+all checks ok: True

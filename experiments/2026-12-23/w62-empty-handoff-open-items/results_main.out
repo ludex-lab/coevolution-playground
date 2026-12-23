@@ -1,0 +1,9 @@
+== W62 empty-handoff-open-items (prototype)
+seed=1298183283 chains=300 hops=5 items=3 p_empty=3/10 p_resolve=3/20 p_drop=1/10 back=2
+reader overwrite hidden=447/546=149/182 false_open=0/354=0
+reader carry hidden=103/546=103/546 false_open=0/354=0
+reader replay hidden=350/546=25/39 false_open=0/354=0
+reader fold hidden=0/546=0 false_open=0/354=0
+village Naru overwrite_hidden=141/171=47/57 carry_hidden=36/171=4/19 replay_hidden=113/171=113/171 fold_hidden=0/171=0
+village Yeoul overwrite_hidden=158/190=79/95 carry_hidden=34/190=17/95 replay_hidden=125/190=25/38 fold_hidden=0/190=0
+village Batang overwrite_hidden=148/185=4/5 carry_hidden=33/185=33/185 replay_hidden=112/185=112/185 fold_hidden=0/185=0
