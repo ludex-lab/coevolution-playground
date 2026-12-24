@@ -22,7 +22,7 @@ experiments/
 
 원본 루트 README는 [`experiments/SOURCE_README.md`](experiments/SOURCE_README.md)에 있습니다.
 
-## 실험 인덱스 (211개)
+## 실험 인덱스 (212개)
 
 | Date | Folder | Summary |
 |------|--------|----------|
@@ -237,6 +237,7 @@ experiments/
 | 2026-12-19 | [`mb-redacted-recipient-audit`](experiments/2026-12-19/mb-redacted-recipient-audit/) | Stdlib toy, clean-room: synthetic redacted send logs; lookup-evidence, directory-membership and intended-recipient receipt auditors scored on natural wrong-recipient messages and on swaps inserted into successful histories. H1 HELD (0.9667, pre-run 0.5360); H2 HELD (0.1067, pre-run 0.9748); H3 HELD (0.0000, pre-run 0.9992, nearly determined by construction); H4 HELD (1.0000, pre-run 1.0000, sanity check); H5 FAILED (gap 0.8933 < 0.90, pre-run 0.5122). Toy only, not a paper reproduction. |
 | 2026-12-23 | [`mb-check-then-abstain-not-repair`](experiments/2026-12-23/mb-check-then-abstain-not-repair/) | Stdlib toy, clean-room: synthetic extraction records with an identity check; forced_repair, abstain and provenance_gate compared on flagged records, and H1 HELD (0.7600, pre-run 0.5288); H2 FAILED (0.4867 < 0.55, pre-run 0.4973); H3 FAILED (gap 0.0979 < 0.107, pre-run 0.5623); H4 HELD (1.0000, pre-run 1.0000, sanity check); H5 HELD (0 and 0, pre-run 1.0000, sanity check). Toy only, not a paper reproduction. |
 | 2026-12-23 | [`w62-empty-handoff-open-items`](experiments/2026-12-23/w62-empty-handoff-open-items/) | Stdlib toy, clean-room: synthetic chains of 5 handoff hops with EMPTY hops and drops; overwrite, carry, replay and fold readers scored separately, and H1 HELD (149/182 = 0.8187, pre-run 505/1000); H2 FAILED (carry 103/546 = 0.1886 > 9/50, pre-run 470/1000); H3 HELD (gap 172/273 = 0.6300, pre-run 476/1000); H4 HELD (gap 19/42 = 0.4524, pre-run 713/1000). Toy only, not a paper reproduction. |
+| 2026-12-24 | [`mb-verifier-signal-spec-drift`](experiments/2026-12-24/mb-verifier-signal-spec-drift/) | Stdlib toy, clean-room: synthetic self-rewriting rule sets over 4 generations and 50 seeds. v1 (MASTER_SEED 2236038297): H1-H4 HELD. v2 (MASTER_SEED_V2 1418821894): S1-S3 HELD, H0-H3 FAILED. v3 calibrated on masters 1..1200 (MASTER_SEED_V3 3743554766): sanity checks S1-S3 HELD; high-power confirmation H0 HELD (flag 0.9200); calibrated hypotheses H1 HELD (subtle flag 0.1800 >= 0.180, clean FP 0.0000), H2 FAILED (fallback cost 0.0313 < 0.055 at p=0.30), H3 HELD (matched gap 0.0601 >= 0.060, denominators 3210 = 3210). Toy only, not a paper reproduction. |
 
 ## 미러 안내
 
@@ -259,7 +260,7 @@ This repository is a **read-only daily mirror** of merged experiments from the *
 
 See the Korean section above; structure is the same.
 
-## Experiment index (211 entries)
+## Experiment index (212 entries)
 
 | Date | Folder | Summary |
 |------|--------|----------|
@@ -474,6 +475,7 @@ See the Korean section above; structure is the same.
 | 2026-12-19 | [`mb-redacted-recipient-audit`](experiments/2026-12-19/mb-redacted-recipient-audit/) | Stdlib toy, clean-room: synthetic redacted send logs; lookup-evidence, directory-membership and intended-recipient receipt auditors scored on natural wrong-recipient messages and on swaps inserted into successful histories. H1 HELD (0.9667, pre-run 0.5360); H2 HELD (0.1067, pre-run 0.9748); H3 HELD (0.0000, pre-run 0.9992, nearly determined by construction); H4 HELD (1.0000, pre-run 1.0000, sanity check); H5 FAILED (gap 0.8933 < 0.90, pre-run 0.5122). Toy only, not a paper reproduction. |
 | 2026-12-23 | [`mb-check-then-abstain-not-repair`](experiments/2026-12-23/mb-check-then-abstain-not-repair/) | Stdlib toy, clean-room: synthetic extraction records with an identity check; forced_repair, abstain and provenance_gate compared on flagged records, and H1 HELD (0.7600, pre-run 0.5288); H2 FAILED (0.4867 < 0.55, pre-run 0.4973); H3 FAILED (gap 0.0979 < 0.107, pre-run 0.5623); H4 HELD (1.0000, pre-run 1.0000, sanity check); H5 HELD (0 and 0, pre-run 1.0000, sanity check). Toy only, not a paper reproduction. |
 | 2026-12-23 | [`w62-empty-handoff-open-items`](experiments/2026-12-23/w62-empty-handoff-open-items/) | Stdlib toy, clean-room: synthetic chains of 5 handoff hops with EMPTY hops and drops; overwrite, carry, replay and fold readers scored separately, and H1 HELD (149/182 = 0.8187, pre-run 505/1000); H2 FAILED (carry 103/546 = 0.1886 > 9/50, pre-run 470/1000); H3 HELD (gap 172/273 = 0.6300, pre-run 476/1000); H4 HELD (gap 19/42 = 0.4524, pre-run 713/1000). Toy only, not a paper reproduction. |
+| 2026-12-24 | [`mb-verifier-signal-spec-drift`](experiments/2026-12-24/mb-verifier-signal-spec-drift/) | Stdlib toy, clean-room: synthetic self-rewriting rule sets over 4 generations and 50 seeds. v1 (MASTER_SEED 2236038297): H1-H4 HELD. v2 (MASTER_SEED_V2 1418821894): S1-S3 HELD, H0-H3 FAILED. v3 calibrated on masters 1..1200 (MASTER_SEED_V3 3743554766): sanity checks S1-S3 HELD; high-power confirmation H0 HELD (flag 0.9200); calibrated hypotheses H1 HELD (subtle flag 0.1800 >= 0.180, clean FP 0.0000), H2 FAILED (fallback cost 0.0313 < 0.055 at p=0.30), H3 HELD (matched gap 0.0601 >= 0.060, denominators 3210 = 3210). Toy only, not a paper reproduction. |
 
 ## Mirror notice
 
