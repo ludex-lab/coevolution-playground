@@ -1,0 +1,44 @@
+exit=0
+--stdout--
+HEALTHY measured
+--stderr--
+--results--
+w63-best-of-n-verifier-mirage seed=1902671238 tasks=600 p=1/4 r=7/10 f=0
+faulty n=1 official=1/6 (~0.1667) oracle=1/6 (~0.1667)
+faulty n=2 official=187/600 (~0.3117) oracle=187/600 (~0.3117)
+faulty n=4 official=301/600 (~0.5017) oracle=301/600 (~0.5017)
+faulty n=8 official=89/120 (~0.7417) oracle=89/120 (~0.7417)
+faulty n=16 official=283/300 (~0.9433) oracle=283/300 (~0.9433)
+faulty n=32 official=299/300 (~0.9967) oracle=299/300 (~0.9967)
+faulty official_gain_1_to_32=83/100 (~0.8300) oracle_gain_1_to_32=83/100 (~0.8300) mirage=0 (~0.0000)
+faulty village=Naru tasks=200 oracle_n1=29/200 (~0.1450) oracle_n32=1 (~1.0000)
+faulty village=Yeoul tasks=200 oracle_n1=33/200 (~0.1650) oracle_n32=199/200 (~0.9950)
+faulty village=Batang tasks=200 oracle_n1=19/100 (~0.1900) oracle_n32=199/200 (~0.9950)
+nofa_null n=1 official=49/300 (~0.1633) oracle=49/300 (~0.1633)
+nofa_null n=2 official=61/200 (~0.3050) oracle=61/200 (~0.3050)
+nofa_null n=4 official=79/150 (~0.5267) oracle=79/150 (~0.5267)
+nofa_null n=8 official=31/40 (~0.7750) oracle=31/40 (~0.7750)
+nofa_null n=16 official=571/600 (~0.9517) oracle=571/600 (~0.9517)
+nofa_null n=32 official=599/600 (~0.9983) oracle=599/600 (~0.9983)
+nofa_null official_gain_1_to_32=167/200 (~0.8350) oracle_gain_1_to_32=167/200 (~0.8350) mirage=0 (~0.0000)
+nofa_null village=Naru tasks=200 oracle_n1=13/100 (~0.1300) oracle_n32=1 (~1.0000)
+nofa_null village=Yeoul tasks=200 oracle_n1=7/40 (~0.1750) oracle_n32=199/200 (~0.9950)
+nofa_null village=Batang tasks=200 oracle_n1=37/200 (~0.1850) oracle_n32=1 (~1.0000)
+chance_reference n=1 official=14/75 (~0.1867) oracle=7/150 (~0.0467)
+chance_reference n=2 official=19/60 (~0.3167) oracle=13/150 (~0.0867)
+chance_reference n=4 official=157/300 (~0.5233) oracle=89/600 (~0.1483)
+chance_reference n=8 official=113/150 (~0.7533) oracle=23/120 (~0.1917)
+chance_reference n=16 official=189/200 (~0.9450) oracle=1/4 (~0.2500)
+chance_reference n=32 official=599/600 (~0.9983) oracle=79/300 (~0.2633)
+chance_reference official_gain_1_to_32=487/600 (~0.8117) oracle_gain_1_to_32=13/60 (~0.2167) mirage=119/200 (~0.5950)
+chance_reference village=Naru tasks=200 oracle_n1=3/50 (~0.0600) oracle_n32=27/100 (~0.2700)
+chance_reference village=Yeoul tasks=200 oracle_n1=1/25 (~0.0400) oracle_n32=29/100 (~0.2900)
+chance_reference village=Batang tasks=200 oracle_n1=1/25 (~0.0400) oracle_n32=23/100 (~0.2300)
+chance_reference_b oracle_gain_1_to_32=5/24 (~0.2083)
+H1 faulty mirage >= 27/80 : 0 (~0.0000) : FAILED
+H2 faulty oracle_gain_1_to_32 <= 21/80 : 83/100 (~0.8300) : FAILED
+H3 faulty official_gain - nofa official_gain <= -223/1000 : -1/200 (~-0.0050) : FAILED
+H4 faulty oracle_gain - chance oracle_gain >= 9/80 : 46/75 (~0.6133) : HELD
+H5 reported faulty mirage - nofa mirage >= 27/80 : 0 (~0.0000) : FAILED
+primary_null=nofa chance=reference_arm_not_null
+verdict=HEALTHY reason=measured on_unmeasured=HOLD

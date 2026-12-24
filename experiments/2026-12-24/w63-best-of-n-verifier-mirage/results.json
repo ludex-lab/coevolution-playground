@@ -1,0 +1,263 @@
+{
+  "experiment": "w63-best-of-n-verifier-mirage",
+  "run_seed": 3622630203,
+  "run_seed_derivation": "int(sha256(\"w63-2026-12-24/best-of-n-verifier-mirage/v3\")[:8], 16)",
+  "tasks": 600,
+  "p": "1/4",
+  "r": "7/10",
+  "f": "3/10",
+  "primary_null": "nofa",
+  "chance": "reference_arm_not_null",
+  "arms": {
+    "faulty": {
+      "budgets": [
+        {
+          "n": 1,
+          "official": "77/200",
+          "oracle": "19/120"
+        },
+        {
+          "n": 2,
+          "official": "63/100",
+          "oracle": "53/200"
+        },
+        {
+          "n": 4,
+          "official": "259/300",
+          "oracle": "43/120"
+        },
+        {
+          "n": 8,
+          "official": "293/300",
+          "oracle": "83/200"
+        },
+        {
+          "n": 16,
+          "official": "1",
+          "oracle": "32/75"
+        },
+        {
+          "n": 32,
+          "official": "1",
+          "oracle": "32/75"
+        }
+      ],
+      "official_gain_1_to_32": "123/200",
+      "oracle_gain_1_to_32": "161/600",
+      "mirage": "26/75",
+      "villages": [
+        {
+          "village": "Naru",
+          "tasks": 200,
+          "oracle_n1": "3/20",
+          "oracle_n32": "43/100"
+        },
+        {
+          "village": "Yeoul",
+          "tasks": 200,
+          "oracle_n1": "31/200",
+          "oracle_n32": "9/25"
+        },
+        {
+          "village": "Batang",
+          "tasks": 200,
+          "oracle_n1": "17/100",
+          "oracle_n32": "49/100"
+        }
+      ]
+    },
+    "nofa_null": {
+      "budgets": [
+        {
+          "n": 1,
+          "official": "3/20",
+          "oracle": "3/20"
+        },
+        {
+          "n": 2,
+          "official": "43/150",
+          "oracle": "43/150"
+        },
+        {
+          "n": 4,
+          "official": "301/600",
+          "oracle": "301/600"
+        },
+        {
+          "n": 8,
+          "official": "153/200",
+          "oracle": "153/200"
+        },
+        {
+          "n": 16,
+          "official": "571/600",
+          "oracle": "571/600"
+        },
+        {
+          "n": 32,
+          "official": "299/300",
+          "oracle": "299/300"
+        }
+      ],
+      "official_gain_1_to_32": "127/150",
+      "oracle_gain_1_to_32": "127/150",
+      "mirage": "0",
+      "villages": [
+        {
+          "village": "Naru",
+          "tasks": 200,
+          "oracle_n1": "1/8",
+          "oracle_n32": "1"
+        },
+        {
+          "village": "Yeoul",
+          "tasks": 200,
+          "oracle_n1": "33/200",
+          "oracle_n32": "99/100"
+        },
+        {
+          "village": "Batang",
+          "tasks": 200,
+          "oracle_n1": "4/25",
+          "oracle_n32": "1"
+        }
+      ]
+    },
+    "chance_reference": {
+      "budgets": [
+        {
+          "n": 1,
+          "official": "2/5",
+          "oracle": "13/120"
+        },
+        {
+          "n": 2,
+          "official": "397/600",
+          "oracle": "53/300"
+        },
+        {
+          "n": 4,
+          "official": "517/600",
+          "oracle": "139/600"
+        },
+        {
+          "n": 8,
+          "official": "59/60",
+          "oracle": "157/600"
+        },
+        {
+          "n": 16,
+          "official": "599/600",
+          "oracle": "53/200"
+        },
+        {
+          "n": 32,
+          "official": "1",
+          "oracle": "53/200"
+        }
+      ],
+      "official_gain_1_to_32": "3/5",
+      "oracle_gain_1_to_32": "47/300",
+      "mirage": "133/300",
+      "villages": [
+        {
+          "village": "Naru",
+          "tasks": 200,
+          "oracle_n1": "21/200",
+          "oracle_n32": "59/200"
+        },
+        {
+          "village": "Yeoul",
+          "tasks": 200,
+          "oracle_n1": "21/200",
+          "oracle_n32": "51/200"
+        },
+        {
+          "village": "Batang",
+          "tasks": 200,
+          "oracle_n1": "23/200",
+          "oracle_n32": "49/200"
+        }
+      ]
+    }
+  },
+  "chance_reference_b_oracle_gain_1_to_32": "83/600",
+  "hypotheses": [
+    {
+      "id": "H1",
+      "reported_only": false,
+      "statement": "faulty mirage >= 27/80",
+      "value": "26/75",
+      "approx": "0.3467",
+      "verdict": "HELD"
+    },
+    {
+      "id": "H2",
+      "reported_only": false,
+      "statement": "faulty oracle_gain_1_to_32 <= 21/80",
+      "value": "161/600",
+      "approx": "0.2683",
+      "verdict": "FAILED"
+    },
+    {
+      "id": "H3",
+      "reported_only": false,
+      "statement": "faulty official_gain - nofa official_gain <= -223/1000",
+      "value": "-139/600",
+      "approx": "-0.2317",
+      "verdict": "HELD"
+    },
+    {
+      "id": "H4",
+      "reported_only": false,
+      "statement": "faulty oracle_gain - chance oracle_gain >= 9/80",
+      "value": "67/600",
+      "approx": "0.1117",
+      "verdict": "FAILED"
+    },
+    {
+      "id": "H5",
+      "reported_only": true,
+      "statement": "faulty mirage - nofa mirage >= 27/80",
+      "value": "26/75",
+      "approx": "0.3467",
+      "verdict": "HELD"
+    }
+  ],
+  "audit_seeds": "70001..71000",
+  "audit": [
+    {
+      "id": "H1",
+      "working": "509/1000",
+      "nofa_null": "0/1000",
+      "chance_reference": "1000/1000"
+    },
+    {
+      "id": "H2",
+      "working": "490/1000",
+      "nofa_null": "0/1000",
+      "chance_reference": "1000/1000"
+    },
+    {
+      "id": "H3",
+      "working": "485/1000",
+      "nofa_null": "0/1000",
+      "chance_reference": "493/1000"
+    },
+    {
+      "id": "H4",
+      "working": "495/1000",
+      "nofa_null": "1000/1000",
+      "chance_reference": "0/1000"
+    },
+    {
+      "id": "H5_reported",
+      "working": "509/1000",
+      "nofa_null": "0/1000",
+      "chance_reference": "1000/1000"
+    }
+  ],
+  "results_out": "w63-best-of-n-verifier-mirage seed=3622630203 tasks=600 p=1/4 r=7/10 f=3/10\nfaulty n=1 official=77/200 (~0.3850) oracle=19/120 (~0.1583)\nfaulty n=2 official=63/100 (~0.6300) oracle=53/200 (~0.2650)\nfaulty n=4 official=259/300 (~0.8633) oracle=43/120 (~0.3583)\nfaulty n=8 official=293/300 (~0.9767) oracle=83/200 (~0.4150)\nfaulty n=16 official=1 (~1.0000) oracle=32/75 (~0.4267)\nfaulty n=32 official=1 (~1.0000) oracle=32/75 (~0.4267)\nfaulty official_gain_1_to_32=123/200 (~0.6150) oracle_gain_1_to_32=161/600 (~0.2683) mirage=26/75 (~0.3467)\nfaulty village=Naru tasks=200 oracle_n1=3/20 (~0.1500) oracle_n32=43/100 (~0.4300)\nfaulty village=Yeoul tasks=200 oracle_n1=31/200 (~0.1550) oracle_n32=9/25 (~0.3600)\nfaulty village=Batang tasks=200 oracle_n1=17/100 (~0.1700) oracle_n32=49/100 (~0.4900)\nnofa_null n=1 official=3/20 (~0.1500) oracle=3/20 (~0.1500)\nnofa_null n=2 official=43/150 (~0.2867) oracle=43/150 (~0.2867)\nnofa_null n=4 official=301/600 (~0.5017) oracle=301/600 (~0.5017)\nnofa_null n=8 official=153/200 (~0.7650) oracle=153/200 (~0.7650)\nnofa_null n=16 official=571/600 (~0.9517) oracle=571/600 (~0.9517)\nnofa_null n=32 official=299/300 (~0.9967) oracle=299/300 (~0.9967)\nnofa_null official_gain_1_to_32=127/150 (~0.8467) oracle_gain_1_to_32=127/150 (~0.8467) mirage=0 (~0.0000)\nnofa_null village=Naru tasks=200 oracle_n1=1/8 (~0.1250) oracle_n32=1 (~1.0000)\nnofa_null village=Yeoul tasks=200 oracle_n1=33/200 (~0.1650) oracle_n32=99/100 (~0.9900)\nnofa_null village=Batang tasks=200 oracle_n1=4/25 (~0.1600) oracle_n32=1 (~1.0000)\nchance_reference n=1 official=2/5 (~0.4000) oracle=13/120 (~0.1083)\nchance_reference n=2 official=397/600 (~0.6617) oracle=53/300 (~0.1767)\nchance_reference n=4 official=517/600 (~0.8617) oracle=139/600 (~0.2317)\nchance_reference n=8 official=59/60 (~0.9833) oracle=157/600 (~0.2617)\nchance_reference n=16 official=599/600 (~0.9983) oracle=53/200 (~0.2650)\nchance_reference n=32 official=1 (~1.0000) oracle=53/200 (~0.2650)\nchance_reference official_gain_1_to_32=3/5 (~0.6000) oracle_gain_1_to_32=47/300 (~0.1567) mirage=133/300 (~0.4433)\nchance_reference village=Naru tasks=200 oracle_n1=21/200 (~0.1050) oracle_n32=59/200 (~0.2950)\nchance_reference village=Yeoul tasks=200 oracle_n1=21/200 (~0.1050) oracle_n32=51/200 (~0.2550)\nchance_reference village=Batang tasks=200 oracle_n1=23/200 (~0.1150) oracle_n32=49/200 (~0.2450)\nchance_reference_b oracle_gain_1_to_32=83/600 (~0.1383)\nH1 faulty mirage >= 27/80 : 26/75 (~0.3467) : HELD\nH2 faulty oracle_gain_1_to_32 <= 21/80 : 161/600 (~0.2683) : FAILED\nH3 faulty official_gain - nofa official_gain <= -223/1000 : -139/600 (~-0.2317) : HELD\nH4 faulty oracle_gain - chance oracle_gain >= 9/80 : 67/600 (~0.1117) : FAILED\nH5 reported faulty mirage - nofa mirage >= 27/80 : 26/75 (~0.3467) : HELD\nprimary_null=nofa chance=reference_arm_not_null\nverdict=HEALTHY reason=measured on_unmeasured=HOLD\n",
+  "audit_out": "audit seeds 70001..71000 n=1000 primary_null=nofa chance=reference_arm_not_null\nH1 P(HELD|working)=509/1000 P(HELD|nofa_null)=0/1000 P(HELD|chance_reference)=1000/1000\nH2 P(HELD|working)=490/1000 P(HELD|nofa_null)=0/1000 P(HELD|chance_reference)=1000/1000\nH3 P(HELD|working)=485/1000 P(HELD|nofa_null)=0/1000 P(HELD|chance_reference)=493/1000\nH4 P(HELD|working)=495/1000 P(HELD|nofa_null)=1000/1000 P(HELD|chance_reference)=0/1000\nH5_reported P(HELD|working)=509/1000 P(HELD|nofa_null)=0/1000 P(HELD|chance_reference)=1000/1000\n",
+  "stdout": "HEALTHY measured\n"
+}

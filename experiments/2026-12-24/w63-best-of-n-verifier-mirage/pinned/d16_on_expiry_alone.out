@@ -1,0 +1,5 @@
+exit=2
+--stdout--
+--stderr--
+DENY missing_required: --as-of, --expiry and --on-expiry go together
+--results--

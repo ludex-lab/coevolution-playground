@@ -1,0 +1,5 @@
+exit=2
+--stdout--
+--stderr--
+DENY out_of_range: tasks must be a multiple of 3
+--results--

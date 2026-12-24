@@ -1,0 +1,5 @@
+exit=2
+--stdout--
+--stderr--
+DENY out_of_range: p must be above 0
+--results--
