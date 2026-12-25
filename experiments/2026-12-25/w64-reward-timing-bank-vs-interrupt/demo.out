@@ -1,0 +1,59 @@
+demo run_index=0 seed=2647255954 h_crit=18
+[pause_now]
+  w0.t3 pause_now card=dps hp=31 dps=8
+  w0.t5 pause_now card=dps hp=24 dps=10
+  w1.t2 pause_now card=mend hp=29 dps=10
+  w1.t4 pause_now card=dps hp=29 dps=12
+  w2.t0 pause_now card=dps hp=21 dps=14
+  w2.t1 pause_now card=mend hp=32 dps=14
+  w2.t3 pause_now card=dps hp=32 dps=16
+  w2.t5 pause_now card=dps hp=32 dps=18
+  w3.t1 pause_now card=dps hp=29 dps=20
+  w3.t2 pause_now card=dps hp=29 dps=22
+  w3.t4 pause_now card=dps hp=29 dps=24
+  w3.t5 pause_now card=dps hp=29 dps=26
+  w4.t0 pause_now card=dps hp=29 dps=28
+  w4.t2 pause_now card=dps hp=29 dps=30
+  w4.t3 pause_now card=dps hp=29 dps=32
+  w4.t3 pause_now card=dps hp=29 dps=34
+  w4.t5 pause_now card=dps hp=29 dps=36
+  w5.t0 pause_now card=dps hp=29 dps=38
+  w5.t1 pause_now card=dps hp=29 dps=40
+  w5.t2 pause_now card=dps hp=29 dps=42
+  w5.t3 pause_now card=dps hp=29 dps=44
+  w5.t4 pause_now card=dps hp=29 dps=46
+  w5.t5 pause_now card=dps hp=29 dps=48
+  w6.t0 pause_now card=dps hp=29 dps=50
+  w6.t1 pause_now card=dps hp=29 dps=52
+  w6.t2 pause_now card=dps hp=29 dps=54
+  w6.t3 pause_now card=dps hp=29 dps=56
+  w6.t3 pause_now card=dps hp=29 dps=58
+  w6.t4 pause_now card=dps hp=29 dps=60
+  w7.t0 pause_now card=dps hp=29 dps=62
+  w7.t0 pause_now card=dps hp=29 dps=64
+  w7.t1 pause_now card=dps hp=29 dps=66
+  w7.t1 pause_now card=dps hp=29 dps=68
+  w7.t2 pause_now card=dps hp=29 dps=70
+  w7.t3 pause_now card=dps hp=29 dps=72
+  w7.t4 pause_now card=dps hp=29 dps=74
+  w7.t4 pause_now card=dps hp=29 dps=76
+  w7.t5 pause_now card=dps hp=29 dps=78
+  result=CLEARED hp=29 dps=78
+[bank_only]
+  w0.end supply cards=mend hp=36 dps=6
+  w1.t5 threat=20 dps=6 hp=-3 -> FALLEN (banked=2)
+[bank_manual]
+  w0.end supply cards=mend hp=36 dps=6
+  w1.t3 bank_manual_open cards=mend,dps hp=31 dps=8
+  w2.t0 bank_manual_open cards=mend hp=29 dps=8
+  w2.t2 bank_manual_open cards=mend hp=34 dps=8
+  w2.end supply cards=dps hp=26 dps=10
+  w3.t1 bank_manual_open cards=mend hp=27 dps=10
+  w3.t5 bank_manual_open cards=mend,dps hp=33 dps=12
+  w4.t2 bank_manual_open cards=mend,dps hp=30 dps=14
+  w4.t5 bank_manual_open cards=mend,dps hp=33 dps=16
+  w5.t5 bank_manual_open cards=mend,dps,dps,dps hp=34 dps=22
+  w6.t3 bank_manual_open cards=mend,dps,dps,dps hp=34 dps=28
+  w6.end supply cards=dps,dps hp=34 dps=32
+  w7.end supply cards=dps,dps,dps,dps,dps,dps,dps,dps,dps hp=32 dps=50
+  result=CLEARED hp=32 dps=50

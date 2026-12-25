@@ -1,0 +1,32 @@
+exit=0
+--stdout--
+HEALTHY measured
+--stderr--
+--results--
+w64-reward-timing-bank-vs-interrupt seed=7 runs=2997 h_crit=18 null_q=1/6
+pause_now clear=280/333 (~0.8408) mid_int_per_run=29675/999 (~29.7047) delay_per_card=0 (~0.0000) earned=89025 spent=89025 unspent_dead=0
+pause_now village=Naru runs=999 clear=830/999 (~0.8308)
+pause_now village=Yeoul runs=999 clear=277/333 (~0.8318)
+pause_now village=Batang runs=999 clear=859/999 (~0.8599)
+bank_only clear=1042/2997 (~0.3477) mid_int_per_run=0 (~0.0000) delay_per_card=49265/19571 (~2.5172) earned=42286 spent=39142 unspent_dead=3144
+bank_only village=Naru runs=999 clear=331/999 (~0.3313)
+bank_only village=Yeoul runs=999 clear=331/999 (~0.3313)
+bank_only village=Batang runs=999 clear=380/999 (~0.3804)
+bank_manual clear=1873/2997 (~0.6250) mid_int_per_run=12575/2997 (~4.1959) delay_per_card=135120/67753 (~1.9943) earned=67755 spent=67753 unspent_dead=2
+bank_manual village=Naru runs=999 clear=617/999 (~0.6176)
+bank_manual village=Yeoul runs=999 clear=67/111 (~0.6036)
+bank_manual village=Batang runs=999 clear=653/999 (~0.6537)
+random_open clear=170/333 (~0.5105) mid_int_per_run=12472/2997 (~4.1615) delay_per_card=91065/55651 (~1.6364) earned=57627 spent=55651 unspent_dead=1976
+random_open village=Naru runs=999 clear=503/999 (~0.5035)
+random_open village=Yeoul runs=999 clear=163/333 (~0.4895)
+random_open village=Batang runs=999 clear=538/999 (~0.5385)
+random_open_b clear=1556/2997 (~0.5192) mid_int_per_run=4201/999 (~4.2052)
+S1 bank_only mid_int == 0 : HELD
+S2 pause_now delay == 0 : HELD
+S3 card conservation all arms : HELD
+H1 bank_manual - bank_only clear >= 4/15 : 277/999 (~0.2773) : HELD
+H2 bank_manual - random_open clear >= 11/100 : 343/2997 (~0.1144) : HELD
+H3 bank_manual gain_per_int >= 127/2000 : 831/12575 (~0.0661) : HELD
+null(random_open) H1=488/2997 (~0.1628) H2=26/2997 (~0.0087) H3=61/1559 (~0.0391)
+primary_null=random_open baselines=pause_now,bank_only
+verdict=HEALTHY reason=measured on_unmeasured=HOLD

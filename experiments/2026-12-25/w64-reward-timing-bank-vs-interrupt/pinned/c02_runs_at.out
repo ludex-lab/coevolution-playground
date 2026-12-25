@@ -1,0 +1,32 @@
+exit=0
+--stdout--
+HEALTHY measured
+--stderr--
+--results--
+w64-reward-timing-bank-vs-interrupt seed=7 runs=3000 h_crit=18 null_q=1/6
+pause_now clear=841/1000 (~0.8410) mid_int_per_run=89123/3000 (~29.7077) delay_per_card=0 (~0.0000) earned=89123 spent=89123 unspent_dead=0
+pause_now village=Naru runs=1000 clear=831/1000 (~0.8310)
+pause_now village=Yeoul runs=1000 clear=104/125 (~0.8320)
+pause_now village=Batang runs=1000 clear=43/50 (~0.8600)
+bank_only clear=1043/3000 (~0.3477) mid_int_per_run=0 (~0.0000) delay_per_card=98621/39181 (~2.5171) earned=42327 spent=39181 unspent_dead=3146
+bank_only village=Naru runs=1000 clear=331/1000 (~0.3310)
+bank_only village=Yeoul runs=1000 clear=331/1000 (~0.3310)
+bank_only village=Batang runs=1000 clear=381/1000 (~0.3810)
+bank_manual clear=937/1500 (~0.6247) mid_int_per_run=4197/1000 (~4.1970) delay_per_card=135195/67802 (~1.9940) earned=67804 spent=67802 unspent_dead=2
+bank_manual village=Naru runs=1000 clear=617/1000 (~0.6170)
+bank_manual village=Yeoul runs=1000 clear=603/1000 (~0.6030)
+bank_manual village=Batang runs=1000 clear=327/500 (~0.6540)
+random_open clear=1531/3000 (~0.5103) mid_int_per_run=12481/3000 (~4.1603) delay_per_card=91133/55691 (~1.6364) earned=57669 spent=55691 unspent_dead=1978
+random_open village=Naru runs=1000 clear=503/1000 (~0.5030)
+random_open village=Yeoul runs=1000 clear=489/1000 (~0.4890)
+random_open village=Batang runs=1000 clear=539/1000 (~0.5390)
+random_open_b clear=519/1000 (~0.5190) mid_int_per_run=1577/375 (~4.2053)
+S1 bank_only mid_int == 0 : HELD
+S2 pause_now delay == 0 : HELD
+S3 card conservation all arms : HELD
+H1 bank_manual - bank_only clear >= 4/15 : 277/1000 (~0.2770) : HELD
+H2 bank_manual - random_open clear >= 11/100 : 343/3000 (~0.1143) : HELD
+H3 bank_manual gain_per_int >= 127/2000 : 277/4197 (~0.0660) : HELD
+null(random_open) H1=61/375 (~0.1627) H2=13/1500 (~0.0087) H3=488/12481 (~0.0391)
+primary_null=random_open baselines=pause_now,bank_only
+verdict=HEALTHY reason=measured on_unmeasured=HOLD

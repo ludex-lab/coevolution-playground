@@ -1,0 +1,24 @@
+c01_runs_m1.args                   exit=0 stdout=HEALTHY                                 match
+c02_runs_at.args                   exit=0 stdout=HEALTHY                                 match
+c03_runs_p1.args                   exit=2 DENY out_of_range: runs                        match
+c04_runs_min_m1.args               exit=2 DENY out_of_range: runs                        match
+c05_runs_min.args                  exit=0 stdout=HEALTHY                                 match
+c06_seed_m1.args                   exit=0 stdout=HEALTHY                                 match
+c07_seed_at.args                   exit=0 stdout=HEALTHY                                 match
+c08_seed_p1.args                   exit=2 DENY out_of_range: seed                        match
+c09_hcrit_m1.args                  exit=0 stdout=HEALTHY                                 match
+c10_hcrit_at.args                  exit=0 stdout=HEALTHY                                 match
+c11_hcrit_p1.args                  exit=2 DENY out_of_range: h-crit                      match
+d01_non_ascii.args                 exit=2 DENY non_ascii: non-ascii value                match
+d02_repeated.args                  exit=2 DENY repeated_option: --seed                   match
+d03_unknown.args                   exit=2 DENY bad_args: unknown option                  match
+d04_bool.args                      exit=2 DENY bad_int: runs                             match
+d05_leading_zero.args              exit=2 DENY bad_int: seed                             match
+d06_not_mult3.args                 exit=2 DENY out_of_range: runs must be a multiple of 3 match
+d07_bad_enum.args                  exit=2 DENY bad_enum: oracle                          match
+d08_missing_seed.args              exit=2 DENY missing_required: --seed is required      match
+t01_unknown_and_bool.args          exit=2 DENY bad_args: unknown option                  match
+t02_bad_int_and_out_of_range.args  exit=2 DENY bad_int: seed                             match
+v01_run_seed.args                  exit=0 stdout=HEALTHY                                 match
+v02_unmeasured.args                exit=1 stdout=HOLD                                    match
+fixtures=23 mismatches=0

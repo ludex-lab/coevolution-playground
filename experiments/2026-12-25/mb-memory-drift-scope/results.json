@@ -1,0 +1,134 @@
+{
+  "arms": {
+    "no_drift": {
+      "adjacent_acc": 1.0,
+      "compound_acc": 1.0,
+      "mean_predicate_scans": 1.0,
+      "overall_acc": 1.0,
+      "target_acc": 1.0
+    },
+    "reuse_unmodified": {
+      "adjacent_acc": 1.0,
+      "compound_acc": 0.11625,
+      "mean_predicate_scans": 1.0,
+      "overall_acc": 0.414167,
+      "target_acc": 0.12625
+    },
+    "scoped_adapt": {
+      "adjacent_acc": 1.0,
+      "compound_acc": 0.9575,
+      "mean_predicate_scans": 4.7,
+      "overall_acc": 0.971667,
+      "target_acc": 0.9575
+    },
+    "scoped_adapt_fp": {
+      "adjacent_acc": 1.0,
+      "compound_acc": 0.975,
+      "mean_predicate_scans": 3.45,
+      "overall_acc": 0.983333,
+      "target_acc": 0.975
+    },
+    "scoped_adapt_stress": {
+      "adjacent_acc": 1.0,
+      "compound_acc": 0.67375,
+      "mean_predicate_scans": 4.875,
+      "overall_acc": 0.825,
+      "target_acc": 0.80125
+    },
+    "unscoped_rewrite": {
+      "adjacent_acc": 0.00875,
+      "compound_acc": 0.0125,
+      "mean_predicate_scans": 25.0,
+      "overall_acc": 0.340417,
+      "target_acc": 1.0
+    },
+    "unscoped_rewrite_fp": {
+      "adjacent_acc": 0.5825,
+      "compound_acc": 0.50625,
+      "mean_predicate_scans": 16.225,
+      "overall_acc": 0.554583,
+      "target_acc": 0.575
+    }
+  },
+  "e0_probe_drift_detected": 37,
+  "hypotheses": {
+    "H1": {
+      "cutoff": 0.71,
+      "direction": ">=",
+      "label": "Noisy boundary-detection target recovery exceeds median cutoff",
+      "measured": 0.675,
+      "metric": "h1_scoped_target_recovery",
+      "verdict": "FAILED"
+    },
+    "H2": {
+      "cutoff": 0.7006,
+      "direction": ">=",
+      "label": "Compound multi-clause interaction preservation under drift noise exceeds median cutoff",
+      "measured": 0.67375,
+      "metric": "h2_scoped_compound_acc",
+      "verdict": "FAILED"
+    },
+    "H3": {
+      "cutoff": 0.2087,
+      "direction": "<=",
+      "label": "Predicate-scan verification cost ratio under false-positive stress stays at or below median cutoff",
+      "measured": 0.212635,
+      "metric": "h3_scan_cost_ratio",
+      "verdict": "FAILED"
+    }
+  },
+  "metrics": {
+    "aux_fp_spurious_damage_avoided": 0.42875,
+    "h1_scoped_target_recovery": 0.675,
+    "h2_scoped_compound_acc": 0.67375,
+    "h3_scan_cost_ratio": 0.212635,
+    "no_drift_error": 0.0,
+    "s1_target_drop": 0.87375,
+    "s3_scoped_adjacent_margin": 0.99125,
+    "s3_scoped_compound_margin": 0.945,
+    "s3_scoped_target_margin": 0.83125
+  },
+  "n_episodes": 40,
+  "prereg_sha256_pins": {
+    "PREREG.md": "1d31a3e4e1e2efba1bc7fa2e7ad3143bcf88e7abc9b464f687b3b13c7fe674fe",
+    "commit_order_check.py": "48edbee4ebf8641b3556af2325ab06c071286a6dd36bbacb149f52957d182cf6",
+    "memory_drift.py": "66c07e886a27e7ea447c88e3516fffe115698eb423cb833b578794dbfc761f21",
+    "run_experiment.py": "538359aa985c9d459afffcd42c1b6cdb73e3932bed5e9a9bf43ce4f93a4cdbc5",
+    "test_experiment.py": "6f37af1346cf6f4f6e56c07660ff742b49ed79e494f0a753650f26cfd455f664"
+  },
+  "queries_per_slice": 20,
+  "sanity_checks": {
+    "S1": {
+      "label": "Null zero-error control and silent negative transfer on target",
+      "measured": {
+        "no_drift_error": 0.0,
+        "s1_target_drop": 0.87375
+      },
+      "rule": "no_drift_error == 0.0000 and s1_target_drop >= 0.700",
+      "verdict": "OK"
+    },
+    "S2": {
+      "label": "Unscoped rewrite recovers target while collapsing adjacent and compound",
+      "measured": {
+        "unscoped_adjacent_acc": 0.00875,
+        "unscoped_compound_acc": 0.0125,
+        "unscoped_target_acc": 1.0
+      },
+      "rule": "target >= 0.900 and adjacent <= 0.300 and compound <= 0.300",
+      "verdict": "OK"
+    },
+    "S3": {
+      "label": "Clean scoped adaptation beats reuse on target and unscoped on adjacent and compound",
+      "measured": {
+        "s3_scoped_adjacent_margin": 0.99125,
+        "s3_scoped_compound_margin": 0.945,
+        "s3_scoped_target_margin": 0.83125
+      },
+      "rule": "target_margin > 0 and adjacent_margin > 0 and compound_margin > 0",
+      "verdict": "OK"
+    }
+  },
+  "schema_version": "v2",
+  "seed": 1995848862,
+  "seed_label": "mb-2026-12-25/memory-drift-scope/v2"
+}

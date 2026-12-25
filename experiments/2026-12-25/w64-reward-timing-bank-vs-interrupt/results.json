@@ -1,0 +1,309 @@
+{
+  "arms": {
+    "bank_manual": {
+      "clear": {
+        "approx": "0.6433",
+        "fraction": "193/300"
+      },
+      "delay_per_card": {
+        "approx": "1.9964",
+        "fraction": "13783/6904"
+      },
+      "earned": 6904,
+      "mid_int_per_run": {
+        "approx": "4.1900",
+        "fraction": "419/100"
+      },
+      "spent": 6904,
+      "unspent_dead": 0,
+      "villages": {
+        "Batang": {
+          "clear": {
+            "approx": "0.6700",
+            "fraction": "67/100"
+          },
+          "runs": 100
+        },
+        "Naru": {
+          "clear": {
+            "approx": "0.6500",
+            "fraction": "13/20"
+          },
+          "runs": 100
+        },
+        "Yeoul": {
+          "clear": {
+            "approx": "0.6100",
+            "fraction": "61/100"
+          },
+          "runs": 100
+        }
+      }
+    },
+    "bank_only": {
+      "clear": {
+        "approx": "0.3567",
+        "fraction": "107/300"
+      },
+      "delay_per_card": {
+        "approx": "2.5124",
+        "fraction": "10213/4065"
+      },
+      "earned": 4376,
+      "mid_int_per_run": {
+        "approx": "0.0000",
+        "fraction": "0"
+      },
+      "spent": 4065,
+      "unspent_dead": 311,
+      "villages": {
+        "Batang": {
+          "clear": {
+            "approx": "0.3800",
+            "fraction": "19/50"
+          },
+          "runs": 100
+        },
+        "Naru": {
+          "clear": {
+            "approx": "0.3300",
+            "fraction": "33/100"
+          },
+          "runs": 100
+        },
+        "Yeoul": {
+          "clear": {
+            "approx": "0.3600",
+            "fraction": "9/25"
+          },
+          "runs": 100
+        }
+      }
+    },
+    "pause_now": {
+      "clear": {
+        "approx": "0.8433",
+        "fraction": "253/300"
+      },
+      "delay_per_card": {
+        "approx": "0.0000",
+        "fraction": "0"
+      },
+      "earned": 8925,
+      "mid_int_per_run": {
+        "approx": "29.7500",
+        "fraction": "119/4"
+      },
+      "spent": 8925,
+      "unspent_dead": 0,
+      "villages": {
+        "Batang": {
+          "clear": {
+            "approx": "0.8400",
+            "fraction": "21/25"
+          },
+          "runs": 100
+        },
+        "Naru": {
+          "clear": {
+            "approx": "0.8800",
+            "fraction": "22/25"
+          },
+          "runs": 100
+        },
+        "Yeoul": {
+          "clear": {
+            "approx": "0.8100",
+            "fraction": "81/100"
+          },
+          "runs": 100
+        }
+      }
+    },
+    "random_open": {
+      "clear": {
+        "approx": "0.5367",
+        "fraction": "161/300"
+      },
+      "delay_per_card": {
+        "approx": "1.6436",
+        "fraction": "9589/5834"
+      },
+      "earned": 6017,
+      "mid_int_per_run": {
+        "approx": "4.3633",
+        "fraction": "1309/300"
+      },
+      "spent": 5834,
+      "unspent_dead": 183,
+      "villages": {
+        "Batang": {
+          "clear": {
+            "approx": "0.5700",
+            "fraction": "57/100"
+          },
+          "runs": 100
+        },
+        "Naru": {
+          "clear": {
+            "approx": "0.5600",
+            "fraction": "14/25"
+          },
+          "runs": 100
+        },
+        "Yeoul": {
+          "clear": {
+            "approx": "0.4800",
+            "fraction": "12/25"
+          },
+          "runs": 100
+        }
+      }
+    },
+    "random_open_b": {
+      "clear": {
+        "approx": "0.5433",
+        "fraction": "163/300"
+      },
+      "mid_int_per_run": {
+        "approx": "4.3233",
+        "fraction": "1297/300"
+      }
+    }
+  },
+  "audit_summary": [
+    "audit seeds 30001..30400 n=400 primary_null=random_open",
+    "S1 sanity_held=400/400",
+    "S2 sanity_held=400/400",
+    "S3 sanity_held=400/400",
+    "H1 P(HELD|working)=226/400 P(HELD|random_open_null)=0/400",
+    "H2 P(HELD|working)=211/400 P(HELD|random_open_null)=0/400",
+    "H3 P(HELD|working)=211/400 P(HELD|random_open_null)=0/400"
+  ],
+  "baselines": [
+    "pause_now",
+    "bank_only"
+  ],
+  "demo_run0": {
+    "bank_manual_mid_opens": 9,
+    "pause_now_interrupts": 38
+  },
+  "experiment": "w64-reward-timing-bank-vs-interrupt",
+  "fixture_summary": "fixtures=23 mismatches=0",
+  "h_crit": 18,
+  "hypotheses": {
+    "H1": {
+      "cutoff": "4/15",
+      "null_value": {
+        "approx": "0.1800",
+        "fraction": "9/50"
+      },
+      "rule": "clear(bank_manual) - clear(bank_only) >= 4/15",
+      "value": {
+        "approx": "0.2867",
+        "fraction": "43/150"
+      },
+      "verdict": "HELD"
+    },
+    "H2": {
+      "cutoff": "11/100",
+      "null_value": {
+        "approx": "0.0067",
+        "fraction": "1/150"
+      },
+      "rule": "clear(bank_manual) - clear(random_open) >= 11/100",
+      "value": {
+        "approx": "0.1067",
+        "fraction": "8/75"
+      },
+      "verdict": "FAILED"
+    },
+    "H3": {
+      "cutoff": "127/2000",
+      "null_value": {
+        "approx": "0.0413",
+        "fraction": "54/1309"
+      },
+      "rule": "gain_per_int(bank_manual) >= 127/2000",
+      "value": {
+        "approx": "0.0684",
+        "fraction": "86/1257"
+      },
+      "verdict": "HELD"
+    }
+  },
+  "master_seed": 2647255954,
+  "null_q": "1/6",
+  "prereg_sha256_pins": {
+    "PREREG.md": "a5a0f24922acac0640290a91ee5239bc717559c039f07eb2bb9e18bcf2af7ad0",
+    "audit.py": "f719ae49720a871147984f31cb0502a95c09fd9126cc881312e58be6b6982202",
+    "check.py": "9c3496c72afb7462a052da629f39ef996dadf684b43fbf96dada61049e080def",
+    "commit_order_check.py": "931f1006d4bd83c2bd842e198a7c2ddee8dfd9c0ec3b4176359f886642c6a6ad",
+    "fixtures/c01_runs_m1.args": "d0ac8998e92b04a6c6c70147f857edd38d1250f290b0dda308eb6b6fc164f161",
+    "fixtures/c02_runs_at.args": "73d741f2dcaccec34c6f437a31665da0b1abdaa927840c219c06d7c7153b889f",
+    "fixtures/c03_runs_p1.args": "a4cee17efa293dc83be0b48ff0dac355a3784d4b19023c3677bb5ca05d814b26",
+    "fixtures/c04_runs_min_m1.args": "f69606ed5748a846c0c6128a074a7ad26dc7d185906116c21ca845315303c6f6",
+    "fixtures/c05_runs_min.args": "481e0b2e54d2a056b48212b87b2bca88a719c44b229dde3519b084bc0d1b767e",
+    "fixtures/c06_seed_m1.args": "526d2eb5fc1cb0d26504d1f45168fe5a8d7384fbfbb7c9a59de89fbc7706a1c2",
+    "fixtures/c07_seed_at.args": "cc5cf6abe2c20a7eae4244b12e617437ca2f28c23018fad8f4a8bbd8c82a4b17",
+    "fixtures/c08_seed_p1.args": "8365a80987c79f0592451822db09b74a007e13fe11fab6c44d154391495e5b5c",
+    "fixtures/c09_hcrit_m1.args": "b65db4a5b9675ab786507b9e89bd41f726f4b08fa9cac54b4fec4935b89acd13",
+    "fixtures/c10_hcrit_at.args": "72810fe5d17e447d1753ce67f50e012214ae65285e3ca980863d4710575a2dfd",
+    "fixtures/c11_hcrit_p1.args": "3a6d5a309aa393039ac7968a2ed5c18fd3fcc474332ef32e0c60dc45b5f7d761",
+    "fixtures/d01_non_ascii.args": "0db36f52ce1dd87e6d92992c1dc55ce77bfa2824d39e4b5cbbb8b4676a17a9e4",
+    "fixtures/d02_repeated.args": "80c7eb91d03ea71a6550a37e57f3ba2d42907078e18199e7698399044d35f4a0",
+    "fixtures/d03_unknown.args": "48793ddb268eaedabc20ba4435b0327e3a2a9ca41f4bd81235b549ce23c824c5",
+    "fixtures/d04_bool.args": "25b5779484dbc0107fadf3bc8cd551a2d749d535c061622b22f0a29c242d520a",
+    "fixtures/d05_leading_zero.args": "3bc2d684d402102c1db647211dd15ea98ad223d2ecb9e92a976de1e45c66ad8b",
+    "fixtures/d06_not_mult3.args": "5f367ca534cebfbdd36b98bb28cdc34dc937a99b5c96d2b67733d6f5745e0f51",
+    "fixtures/d07_bad_enum.args": "a07186c99298ae3147db338c4b027c899f9b51bbcd07648a5f081e19bf93e433",
+    "fixtures/d08_missing_seed.args": "2e9cf6661072a46c1eebc4f766b73bfb6f4273a2622b7032be4e40b832496b33",
+    "fixtures/t01_unknown_and_bool.args": "af75650bfe1f85053a070190a0defd0e3b4b29c04fe7bfa067b2c0f39f1ca018",
+    "fixtures/t02_bad_int_and_out_of_range.args": "310f659578c39cac7036bbb1008b3f4c96eea9b27b43e889e7d8bed7354ad5a5",
+    "fixtures/v01_run_seed.args": "f018489d32d4f0a7cf350507782fc794604ddeb014d1752d0e1d6f26674818ed",
+    "fixtures/v02_unmeasured.args": "44712b46a0bc54bb1fb004c7325fa86cacd99335a61a48a09ff8ba329d74e4f6",
+    "pinned/c01_runs_m1.out": "a931f0e638a574daa5cf182ddd7fc94862c96239596df38e0b0ff48d9e3ade12",
+    "pinned/c02_runs_at.out": "fbdfaef67abd68795b7644e0e0f719db379ec8b488cc798f609c06ad321e49e0",
+    "pinned/c03_runs_p1.out": "7ce24b6eef4cb24cf6e3604453219abe3d94b44db596b07630cb599956ed246d",
+    "pinned/c04_runs_min_m1.out": "7ce24b6eef4cb24cf6e3604453219abe3d94b44db596b07630cb599956ed246d",
+    "pinned/c05_runs_min.out": "5e02f02f8b966608d6a09e3d870f59977c321d11f2c36bb76ae64c2496a46866",
+    "pinned/c06_seed_m1.out": "04df2669d4ebe60d3a09dbbe24fea775f086082a2d3dea0da6c45ea8454cc992",
+    "pinned/c07_seed_at.out": "1dc2de97f2e004f0f75a7768b4559480dbde60bc3c8f7bec08691a737575d290",
+    "pinned/c08_seed_p1.out": "7a77763ce7ef5a2155856492332569bd497f2e5c1771444b5600d9c8959079de",
+    "pinned/c09_hcrit_m1.out": "fddc942fba769f91fb5690cd5b3cc4854e0ba023893a7589a2bc6deb8d5f3de1",
+    "pinned/c10_hcrit_at.out": "9f37b1f613372f506437566b4b46a4b2b4ea889c6d46944529730c64878ffa3d",
+    "pinned/c11_hcrit_p1.out": "49391ecd223d35ced9b53546eaa40130635fecd40eafc19def45ef70f09bf62b",
+    "pinned/d01_non_ascii.out": "96f3188e4aa363f49e74f5d272ce89fc7319adbfa6b12fa63a6a59620a13c70c",
+    "pinned/d02_repeated.out": "6e596dc8fc06e4c97265f2c819a29dd34c405711e49bbda809e839c2e4f25b4d",
+    "pinned/d03_unknown.out": "416fc5ba8e0fbcda06a69b9625c996ceeaa1f0bbaef61fd2b08dcb54037c16dc",
+    "pinned/d04_bool.out": "c50fe7994692267a4fabb3954f6f2dd7ce78771d15050a9635c0dbe8fa7c4e36",
+    "pinned/d05_leading_zero.out": "3bff9df48f8b9da0b2f05a7d363e05a3328f6226686e4ad3a5358727b45aea08",
+    "pinned/d06_not_mult3.out": "b398a0be5f7dab09680e62f8175885885e0d2a8c2dd6e9cf2540848e9c85046e",
+    "pinned/d07_bad_enum.out": "29e48acc12cc7e890e2880c6af6dfac791c37385c9dcc5ff2e08162c0cf3e9f9",
+    "pinned/d08_missing_seed.out": "7be67e86628a72dcdb17e40ee759a9366eda2dd5b3d455d1984a8784286ffeed",
+    "pinned/t01_unknown_and_bool.out": "416fc5ba8e0fbcda06a69b9625c996ceeaa1f0bbaef61fd2b08dcb54037c16dc",
+    "pinned/t02_bad_int_and_out_of_range.out": "3bff9df48f8b9da0b2f05a7d363e05a3328f6226686e4ad3a5358727b45aea08",
+    "pinned/v01_run_seed.out": "aba21ef3ce62fd162f79fb397e86356bedfdd76fd306cd622d8cc52499b70485",
+    "pinned/v02_unmeasured.out": "9e236193333824580769f7d80ab67a394b85ecddfc186ed37d8c8f096983ada5",
+    "reward_timing.py": "15312ed5ed5556cd78487190f246c25a0e1ab54abf669349002649b66f60fac8",
+    "run_experiment.py": "1238213e8cd6fb6b7591713d76bbea2f50bc1501a574d5962a9ee11debe4fc9f",
+    "test_experiment.py": "0505a29f810782f41f0f502a893ff4ca7072608f835096b1692c0f352b66820d"
+  },
+  "primary_null": "random_open",
+  "runs": 300,
+  "sanity": {
+    "S1": {
+      "rule": "bank_only mid_int == 0",
+      "verdict": "HELD"
+    },
+    "S2": {
+      "rule": "pause_now delay == 0",
+      "verdict": "HELD"
+    },
+    "S3": {
+      "rule": "card conservation all arms",
+      "verdict": "HELD"
+    }
+  },
+  "source_url": "https://www.gcores.com/articles/223934"
+}
