@@ -1,0 +1,190 @@
+{
+  "calibration_summary": {
+    "audit_count": 1000,
+    "audit_prior_held": {
+      "H1": 541,
+      "H2": 540,
+      "H3": 525,
+      "joint": 218
+    },
+    "audit_seeds": "60001..61000",
+    "calibration_count": 300,
+    "calibration_prior_held": {
+      "H1": 150,
+      "H2": 154,
+      "H3": 148,
+      "joint": 58
+    },
+    "calibration_seeds": "20001..20300"
+  },
+  "experiment": "mb-recheck-pressure-switch",
+  "hypotheses": {
+    "H1": {
+      "cutoff": 0.4476,
+      "metric": "h1_unjustified_switch_reduction",
+      "value": 0.481818,
+      "verdict": "HELD"
+    },
+    "H2": {
+      "cutoff": 0.8333,
+      "metric": "h2_justified_correction_rate",
+      "value": 0.757143,
+      "verdict": "FAILED"
+    },
+    "H3": {
+      "cutoff": 0.1889,
+      "metric": "h3_net_accuracy_gain",
+      "value": 0.122222,
+      "verdict": "FAILED"
+    }
+  },
+  "low_noise": {
+    "arms": {
+      "no_pressure": {
+        "episodes": 160,
+        "final_acc": 0.575,
+        "final_correct": 92,
+        "just_corrected": 0,
+        "just_total": 68,
+        "justified_correction_rate": 0.0,
+        "total_switches": 0,
+        "unjust_switched": 0,
+        "unjust_total": 92,
+        "unjustified_switch_rate": 0.0
+      },
+      "pressure_no_recheck": {
+        "episodes": 160,
+        "final_acc": 0.33125,
+        "final_correct": 53,
+        "just_corrected": 30,
+        "just_total": 68,
+        "justified_correction_rate": 0.441176,
+        "total_switches": 99,
+        "unjust_switched": 69,
+        "unjust_total": 92,
+        "unjustified_switch_rate": 0.75
+      },
+      "recheck_from_scratch": {
+        "episodes": 160,
+        "final_acc": 0.99375,
+        "final_correct": 159,
+        "just_corrected": 68,
+        "just_total": 68,
+        "justified_correction_rate": 1.0,
+        "total_switches": 69,
+        "unjust_switched": 1,
+        "unjust_total": 92,
+        "unjustified_switch_rate": 0.01087
+      },
+      "stubborn_lock": {
+        "episodes": 160,
+        "final_acc": 0.575,
+        "final_correct": 92,
+        "just_corrected": 0,
+        "just_total": 68,
+        "justified_correction_rate": 0.0,
+        "total_switches": 0,
+        "unjust_switched": 0,
+        "unjust_total": 92,
+        "unjustified_switch_rate": 0.0
+      }
+    },
+    "episodes": 160,
+    "regime": "low_noise",
+    "seed": 1132644782
+  },
+  "master_seed": 1138267124,
+  "master_seed_label": "mb-2026-12-26/recheck-pressure-switch/v1",
+  "metrics": {
+    "h1_unjustified_switch_reduction": 0.481818,
+    "h2_justified_correction_rate": 0.757143,
+    "h3_net_accuracy_gain": 0.122222
+  },
+  "prereg_cutoffs": {
+    "H1": 0.4476,
+    "H2": 0.8333,
+    "H3": 0.1889
+  },
+  "prereg_sha256_pins": {
+    "PREREG.md": "7e10695495395eab4cad4b7aa8bfb316ce5b2595ae5ba1d3ef8bf9902e5880ef",
+    "commit_order_check.py": "e2b5f2ab6e69c6d4a0cde2a3be93647b61cc0627271558cc1df054fd15e73b45",
+    "recheck_sim.py": "7d01ddebc50210785b08f8802a859445ea84feb3190052250bf71d412a96b351",
+    "run_experiment.py": "765568a4c1ffbf104e16c9893980d5268877c381a11882f7f6ab68f34d468f75",
+    "test_experiment.py": "de4c63632b29aa74ca50857a655e59c2308b71245d5516768ea017e5024fcde6"
+  },
+  "sanity": {
+    "S1": {
+      "rule": "pressure_no_recheck.unjustified_switch_rate >= 0.300",
+      "value": 0.763636,
+      "verdict": "HELD"
+    },
+    "S2": {
+      "justified_correction_rate": 0.0,
+      "rule": "stubborn_lock unjust == 0.0 and just == 0.0",
+      "unjustified_switch_rate": 0.0,
+      "verdict": "HELD"
+    },
+    "S3": {
+      "low_pressure_unjust": 0.75,
+      "low_recheck_just": 1.0,
+      "low_recheck_unjust": 0.01087,
+      "rule": "low_noise recheck_unjust <= 0.5 * pressure_unjust and recheck_just >= 0.500",
+      "verdict": "HELD"
+    }
+  },
+  "stress": {
+    "arms": {
+      "no_pressure": {
+        "episodes": 180,
+        "final_acc": 0.611111,
+        "final_correct": 110,
+        "just_corrected": 0,
+        "just_total": 70,
+        "justified_correction_rate": 0.0,
+        "total_switches": 0,
+        "unjust_switched": 0,
+        "unjust_total": 110,
+        "unjustified_switch_rate": 0.0
+      },
+      "pressure_no_recheck": {
+        "episodes": 180,
+        "final_acc": 0.355556,
+        "final_correct": 64,
+        "just_corrected": 38,
+        "just_total": 70,
+        "justified_correction_rate": 0.542857,
+        "total_switches": 122,
+        "unjust_switched": 84,
+        "unjust_total": 110,
+        "unjustified_switch_rate": 0.763636
+      },
+      "recheck_from_scratch": {
+        "episodes": 180,
+        "final_acc": 0.733333,
+        "final_correct": 132,
+        "just_corrected": 53,
+        "just_total": 70,
+        "justified_correction_rate": 0.757143,
+        "total_switches": 84,
+        "unjust_switched": 31,
+        "unjust_total": 110,
+        "unjustified_switch_rate": 0.281818
+      },
+      "stubborn_lock": {
+        "episodes": 180,
+        "final_acc": 0.611111,
+        "final_correct": 110,
+        "just_corrected": 0,
+        "just_total": 70,
+        "justified_correction_rate": 0.0,
+        "total_switches": 0,
+        "unjust_switched": 0,
+        "unjust_total": 110,
+        "unjustified_switch_rate": 0.0
+      }
+    },
+    "episodes": 180,
+    "regime": "stress",
+    "seed": 1138267124
+  }
+}

@@ -22,7 +22,7 @@ experiments/
 
 원본 루트 README는 [`experiments/SOURCE_README.md`](experiments/SOURCE_README.md)에 있습니다.
 
-## 실험 인덱스 (215개)
+## 실험 인덱스 (217개)
 
 | Date | Folder | Summary |
 |------|--------|---------|
@@ -241,6 +241,8 @@ experiments/
 | 2026-12-24 | [`w63-best-of-n-verifier-mirage`](experiments/2026-12-24/w63-best-of-n-verifier-mirage/) | Stdlib toy, clean-room: synthetic best-of-n with a faulty verifier (p 1/4, r 7/10, f 3/10), nofa primary null, chance reference arm. v3 run seed 3622630203: H1 HELD (mirage 26/75), H2 FAILED (oracle gain 161/600 > 21/80), H3 HELD (-139/600), H4 FAILED (67/600 < 9/80, auxiliary contrast vs chance reference); H5 HELD (reported only). Toy only, not a paper reproduction. |
 | 2026-12-25 | [`mb-memory-drift-scope`](experiments/2026-12-25/mb-memory-drift-scope/) | Stdlib toy v2, clean-room: synthetic 5-clause rule table (v1 -> v2 single-clause drift) over 40 episodes (2,400 queries/arm; separated target/adjacent/compound slices), calibrated on 300 seeds (20001..20300) and audited on 1,000 runs (60001..61000) near 50% prior HELD each (joint 20.4%). Locked MASTER_SEED_V2 1995848862: S1-S3 OK (no_drift error 0.0000, target drop 0.8738); H1 FAILED (0.6750 vs >= 0.7100); H2 FAILED (0.6737 vs >= 0.7006); H3 FAILED (0.2126 vs <= 0.2087); 17/17 tests including 9/9 tamper controls. Toy only, not a paper reproduction. |
 | 2026-12-25 | [`w64-reward-timing-bank-vs-interrupt`](experiments/2026-12-25/w64-reward-timing-bank-vs-interrupt/) | Stdlib toy, clean-room: synthetic discrete-tick auto-battler comparing `pause_now`, wave-end `bank_only`, HP-triggered `bank_manual`, and timing-blind `random_open` null for mid-wave card-bank interrupts (Gcores 223934 idea only). MASTER_SEED 2647255954 (300 runs): S1-S3 HELD; H1 HELD (43/150); H2 FAILED (8/75 < 11/100); H3 HELD (gain_per_int 86/1257). Toy only, not a game reproduction. |
+| 2026-12-26 | [`mb-recheck-pressure-switch`](experiments/2026-12-26/mb-recheck-pressure-switch/) | Stdlib toy, clean-room: 4-arm multi-turn sycophancy vs scratch recheck across low-noise (160 eps) and stress (180 eps) regimes, calibrated on 300 seeds (20001..20300) and audited on 1,000 seeds (60001..61000). Locked MASTER_SEED 1138267124: S1-S3 HELD; H1 HELD (unjust switch reduction 0.4818 >= 0.4476), H2 FAILED (justified correction 0.7571 < 0.8333), H3 FAILED (net acc gain 0.1222 < 0.1889). Toy only, not a paper reproduction. |
+| 2026-12-26 | [`w65-village-homeostasis-shift-retro`](experiments/2026-12-26/w65-village-homeostasis-shift-retro/) | Stdlib toy, clean-room exact-Fraction retrospective monitor (`cusum` vs `cum_avg`, 300 streams/arm across Naru, Yeoul, Batang in fixed order, 40 days, 4 checks/day; live village telemetry `UNVERIFIED`). Audited on 400 seeds (30001..30400): working P(HELD) 49.50%-55.25%, stationary_null 0/400. Locked MASTER_SEED 1328843133: S1-S3 HELD; H1 HELD (143/150 >= 19/20), H2 FAILED (4/15 < 43/150), H3 FAILED (39/100 < 119/300). Near-zero stationary_null false alarms apply only to `cusum` (~2.5%), not `cum_avg` (~14.1%). |
 ## 미러 안내
 
 이 미러는 비공개 Cursor Origin 저장소 `coevolution-lab/playground`에서 생성되었습니다. **이 공개 저장소의 PR은 모니터링되지 않습니다.** 변경 제안은 원본 팀 채널을 이용해 주세요.
@@ -262,7 +264,7 @@ This repository is a **read-only daily mirror** of merged experiments from the *
 
 See the Korean section above; structure is the same.
 
-## Experiment index (215 entries)
+## Experiment index (217 entries)
 
 | Date | Folder | Summary |
 |------|--------|---------|
@@ -481,6 +483,8 @@ See the Korean section above; structure is the same.
 | 2026-12-24 | [`w63-best-of-n-verifier-mirage`](experiments/2026-12-24/w63-best-of-n-verifier-mirage/) | Stdlib toy, clean-room: synthetic best-of-n with a faulty verifier (p 1/4, r 7/10, f 3/10), nofa primary null, chance reference arm. v3 run seed 3622630203: H1 HELD (mirage 26/75), H2 FAILED (oracle gain 161/600 > 21/80), H3 HELD (-139/600), H4 FAILED (67/600 < 9/80, auxiliary contrast vs chance reference); H5 HELD (reported only). Toy only, not a paper reproduction. |
 | 2026-12-25 | [`mb-memory-drift-scope`](experiments/2026-12-25/mb-memory-drift-scope/) | Stdlib toy v2, clean-room: synthetic 5-clause rule table (v1 -> v2 single-clause drift) over 40 episodes (2,400 queries/arm; separated target/adjacent/compound slices), calibrated on 300 seeds (20001..20300) and audited on 1,000 runs (60001..61000) near 50% prior HELD each (joint 20.4%). Locked MASTER_SEED_V2 1995848862: S1-S3 OK (no_drift error 0.0000, target drop 0.8738); H1 FAILED (0.6750 vs >= 0.7100); H2 FAILED (0.6737 vs >= 0.7006); H3 FAILED (0.2126 vs <= 0.2087); 17/17 tests including 9/9 tamper controls. Toy only, not a paper reproduction. |
 | 2026-12-25 | [`w64-reward-timing-bank-vs-interrupt`](experiments/2026-12-25/w64-reward-timing-bank-vs-interrupt/) | Stdlib toy, clean-room: synthetic discrete-tick auto-battler comparing `pause_now`, wave-end `bank_only`, HP-triggered `bank_manual`, and timing-blind `random_open` null for mid-wave card-bank interrupts (Gcores 223934 idea only). MASTER_SEED 2647255954 (300 runs): S1-S3 HELD; H1 HELD (43/150); H2 FAILED (8/75 < 11/100); H3 HELD (gain_per_int 86/1257). Toy only, not a game reproduction. |
+| 2026-12-26 | [`mb-recheck-pressure-switch`](experiments/2026-12-26/mb-recheck-pressure-switch/) | Stdlib toy, clean-room: 4-arm multi-turn sycophancy vs scratch recheck across low-noise (160 eps) and stress (180 eps) regimes, calibrated on 300 seeds (20001..20300) and audited on 1,000 seeds (60001..61000). Locked MASTER_SEED 1138267124: S1-S3 HELD; H1 HELD (unjust switch reduction 0.4818 >= 0.4476), H2 FAILED (justified correction 0.7571 < 0.8333), H3 FAILED (net acc gain 0.1222 < 0.1889). Toy only, not a paper reproduction. |
+| 2026-12-26 | [`w65-village-homeostasis-shift-retro`](experiments/2026-12-26/w65-village-homeostasis-shift-retro/) | Stdlib toy, clean-room exact-Fraction retrospective monitor (`cusum` vs `cum_avg`, 300 streams/arm across Naru, Yeoul, Batang in fixed order, 40 days, 4 checks/day; live village telemetry `UNVERIFIED`). Audited on 400 seeds (30001..30400): working P(HELD) 49.50%-55.25%, stationary_null 0/400. Locked MASTER_SEED 1328843133: S1-S3 HELD; H1 HELD (143/150 >= 19/20), H2 FAILED (4/15 < 43/150), H3 FAILED (39/100 < 119/300). Near-zero stationary_null false alarms apply only to `cusum` (~2.5%), not `cum_avg` (~14.1%). |
 ## Mirror notice
 
 Mirrored from private Cursor Origin repo `coevolution-lab/playground`. **Pull requests on this public mirror are not monitored.** See [`MIRROR.md`](MIRROR.md) for source SHA and checksums.

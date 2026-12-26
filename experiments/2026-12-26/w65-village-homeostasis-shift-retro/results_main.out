@@ -1,0 +1,18 @@
+w65-village-homeostasis-shift-retro seed=1328843133 streams=300 days=40 shift_day=20 h_alarm=5/4
+shifted cusum_post=143/150 (~0.9533) cum_avg_post=103/150 (~0.6867) cusum_early8=57/100 (~0.5700) cum_avg_early8=9/50 (~0.1800) cusum_pre=1/75 (~0.0133) cum_avg_pre=8/75 (~0.1067)
+shifted village=Naru streams=100 cusum_post=93/100 (~0.9300) cum_avg_post=61/100 (~0.6100)
+shifted village=Yeoul streams=100 cusum_post=99/100 (~0.9900) cum_avg_post=73/100 (~0.7300)
+shifted village=Batang streams=100 cusum_post=47/50 (~0.9400) cum_avg_post=18/25 (~0.7200)
+stationary_null cusum_post=1/150 (~0.0067) cum_avg_post=1/300 (~0.0033) cusum_early8=1/300 (~0.0033) cum_avg_early8=1/300 (~0.0033) cusum_pre=1/300 (~0.0033) cum_avg_pre=8/75 (~0.1067)
+stationary_null village=Naru streams=100 cusum_post=0 (~0.0000) cum_avg_post=0 (~0.0000)
+stationary_null village=Yeoul streams=100 cusum_post=0 (~0.0000) cum_avg_post=0 (~0.0000)
+stationary_null village=Batang streams=100 cusum_post=1/50 (~0.0200) cum_avg_post=1/100 (~0.0100)
+S1 cusum state >= 0 all days : HELD
+S2 constant control 0 alarms : HELD
+S3 total-drop control detected by day 21 : day=21 : HELD
+H1 cusum post_shift_detect >= 19/20 : 143/150 (~0.9533) : HELD
+H2 cusum - cum_avg post_shift_detect >= 43/150 : 4/15 (~0.2667) : FAILED
+H3 cusum - cum_avg early_detect_8d >= 119/300 : 39/100 (~0.3900) : FAILED
+null(stationary_null) H1=1/150 (~0.0067) H2=1/300 (~0.0033) H3=0 (~0.0000)
+primary_null=stationary_null baseline_reader=cum_avg
+verdict=HEALTHY reason=measured on_unmeasured=HOLD

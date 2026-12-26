@@ -4,16 +4,16 @@
 |-------|-------|
 | Source repository | `coevolution-lab/playground` (private, Cursor Origin) |
 | Source branch | `main` |
-| Source commit SHA | `6da70263fb451a012c792c14fd85877a955942bd` |
-| Source commit date (UTC) | 2026-12-25 06:47:55 UTC |
-| Source file count | 7,949 |
+| Source commit SHA | `fe03e8713817952efe79ea07be684d6a266ab3b3` |
+| Source commit date (UTC) | 2026-12-26 08:54:36 UTC |
+| Source file count | 8,023 |
 | Total bytes (tree) | (not recomputed this sync) |
-| Tarball SHA256 (`experiments.tar.gz`) | `76f1e0bd2c39bc463eb83ff15ecf237791322e5f1ccb4da2d52c786fbdb3090e` |
+| Tarball SHA256 (`experiments.tar.gz`) | `85a3fcc52b058406df51bcc188be3d4f5972b5e0ab327c7f895007694fb96eba` |
 | Day bundle SHA256 (`experiments-2026-11-28.tar.gz`) | (not refreshed this sync) |
-| Mirrored at (UTC) | 2026-12-25 12:39:45 UTC |
+| Mirrored at (UTC) | 2026-12-26 12:36:39 UTC |
 | Excluded paths | `experiments/2026-11-08/w17-memory-scope/scope.py` (secret pattern: sk-[A-Za-z0-9_-]{16,}); `experiments/2026-11-08/w17-memory-scope/test_scope.py` (secret pattern: sk-[A-Za-z0-9_-]{16,}); `experiments/2026-11-08/w17-source-authority/NOTICE` (secret pattern: sk-[A-Za-z0-9_-]{16,}); `experiments/2026-11-08/w17-source-authority/README.md` (secret pattern: sk-[A-Za-z0-9_-]{16,}); `experiments/2026-11-08/w17-source-authority/paper_evidence.json` (secret pattern: sk-[A-Za-z0-9_-]{16,}); `experiments/2026-11-18/mb-ledger-rules/test_ledger.py` (secret pattern: (api_key\|secret\|password\|token)\s*[:=]\s*["\'][A-Za-z0-9_/+=) |
 | Source method | byte-exact git tarball export (cloud agent) verified by sha256 |
-| Previous GitHub `main` | `e6a3c96c91cfa50154795c419080a58383688e4a` |
-| Previous Origin source SHA | `b09dac31b6f9137a5f4d5f074e5ceddd2a026a27` |
+| Previous GitHub `main` | `44c5ab0a9d068dbe84c3c2d04c66c1a2729fb942` |
+| Previous Origin source SHA | `6da70263fb451a012c792c14fd85877a955942bd` |
 
 This public repository is updated from export bundles; it is not a live clone of Cursor Origin.

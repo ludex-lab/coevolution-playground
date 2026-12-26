@@ -1,0 +1,11 @@
+demo stream_index=2 village=Batang seed=1328843133 days=40 shift_day=20 cusum_alarm=22 cum_avg_alarm=33
+  day=18 rate=1/2  cusum=1/2    cum_avg=59/76 (~0.7763)
+  day=19 rate=3/4  cusum=3/8    cum_avg=31/40 (~0.7750)
+  day=20 rate=0    cusum=1      cum_avg=31/42 (~0.7381)
+  day=21 rate=3/4  cusum=7/8    cum_avg=65/88 (~0.7386)
+  day=22 rate=0    cusum=3/2    cum_avg=65/92 (~0.7065)
+  day=23 rate=3/4  cusum=11/8   cum_avg=17/24 (~0.7083)
+  day=24 rate=1/2  cusum=3/2    cum_avg=7/10 (~0.7000)
+  day=25 rate=1/4  cusum=15/8   cum_avg=71/104 (~0.6827)
+  day=26 rate=1/4  cusum=9/4    cum_avg=2/3 (~0.6667)
+  day=27 rate=1/2  cusum=19/8   cum_avg=37/56 (~0.6607)

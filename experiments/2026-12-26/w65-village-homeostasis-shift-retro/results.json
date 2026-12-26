@@ -1,0 +1,231 @@
+{
+  "experiment": "w65-village-homeostasis-shift-retro",
+  "track": "observation-retrospective",
+  "toy_notice": "Toy only, synthetic Bernoulli series; live village telemetry UNVERIFIED.",
+  "seed_label": "w65-2026-12-26/village-homeostasis-shift-retro",
+  "seed_formula": "int(hashlib.sha256(b\"w65-2026-12-26/village-homeostasis-shift-retro\").hexdigest()[:8], 16)",
+  "master_seed": 1328843133,
+  "prereg_sha256_pins": {
+    "PREREG.md": "be0d6f2f1bbb21d92dfd5f3a41247601ae32d04a1a38811073c78f9c2a8cd9dd"
+  },
+  "config": {
+    "streams_per_arm": 300,
+    "days": 40,
+    "shift_day": 20,
+    "checks_per_day": 4,
+    "p0": "3/4",
+    "p1": "1/2",
+    "cusum_slack": "1/8",
+    "cusum_h_alarm": "5/4",
+    "cum_avg_drop": "1/10",
+    "cum_avg_min_day": 9,
+    "village_order": [
+      "Naru",
+      "Yeoul",
+      "Batang"
+    ]
+  },
+  "arms": {
+    "shifted": {
+      "cusum_post": {
+        "exact": "143/150",
+        "approx": 0.953333
+      },
+      "cum_avg_post": {
+        "exact": "103/150",
+        "approx": 0.686667
+      },
+      "cusum_early8": {
+        "exact": "57/100",
+        "approx": 0.57
+      },
+      "cum_avg_early8": {
+        "exact": "9/50",
+        "approx": 0.18
+      },
+      "cusum_pre": {
+        "exact": "1/75",
+        "approx": 0.013333
+      },
+      "cum_avg_pre": {
+        "exact": "8/75",
+        "approx": 0.106667
+      },
+      "villages": [
+        {
+          "village": "Naru",
+          "streams": 100,
+          "cusum_post": {
+            "exact": "93/100",
+            "approx": 0.93
+          },
+          "cum_avg_post": {
+            "exact": "61/100",
+            "approx": 0.61
+          }
+        },
+        {
+          "village": "Yeoul",
+          "streams": 100,
+          "cusum_post": {
+            "exact": "99/100",
+            "approx": 0.99
+          },
+          "cum_avg_post": {
+            "exact": "73/100",
+            "approx": 0.73
+          }
+        },
+        {
+          "village": "Batang",
+          "streams": 100,
+          "cusum_post": {
+            "exact": "47/50",
+            "approx": 0.94
+          },
+          "cum_avg_post": {
+            "exact": "18/25",
+            "approx": 0.72
+          }
+        }
+      ]
+    },
+    "stationary_null": {
+      "cusum_post": {
+        "exact": "1/150",
+        "approx": 0.006667
+      },
+      "cum_avg_post": {
+        "exact": "1/300",
+        "approx": 0.003333
+      },
+      "cusum_early8": {
+        "exact": "1/300",
+        "approx": 0.003333
+      },
+      "cum_avg_early8": {
+        "exact": "1/300",
+        "approx": 0.003333
+      },
+      "cusum_pre": {
+        "exact": "1/300",
+        "approx": 0.003333
+      },
+      "cum_avg_pre": {
+        "exact": "8/75",
+        "approx": 0.106667
+      },
+      "villages": [
+        {
+          "village": "Naru",
+          "streams": 100,
+          "cusum_post": {
+            "exact": "0",
+            "approx": 0.0
+          },
+          "cum_avg_post": {
+            "exact": "0",
+            "approx": 0.0
+          }
+        },
+        {
+          "village": "Yeoul",
+          "streams": 100,
+          "cusum_post": {
+            "exact": "0",
+            "approx": 0.0
+          },
+          "cum_avg_post": {
+            "exact": "0",
+            "approx": 0.0
+          }
+        },
+        {
+          "village": "Batang",
+          "streams": 100,
+          "cusum_post": {
+            "exact": "1/50",
+            "approx": 0.02
+          },
+          "cum_avg_post": {
+            "exact": "1/100",
+            "approx": 0.01
+          }
+        }
+      ]
+    }
+  },
+  "sanity": {
+    "S1": {
+      "verdict": "HELD"
+    },
+    "S2": {
+      "verdict": "HELD"
+    },
+    "S3": {
+      "verdict": "HELD",
+      "detect_day": 21
+    },
+    "control_note": "S2 and S3 are deterministic structural controls."
+  },
+  "hypotheses": {
+    "H1": {
+      "bound": {
+        "exact": "19/20",
+        "approx": 0.95
+      },
+      "value": {
+        "exact": "143/150",
+        "approx": 0.953333
+      },
+      "null_value": {
+        "exact": "1/150",
+        "approx": 0.006667
+      },
+      "verdict": "HELD"
+    },
+    "H2": {
+      "bound": {
+        "exact": "43/150",
+        "approx": 0.286667
+      },
+      "value": {
+        "exact": "4/15",
+        "approx": 0.266667
+      },
+      "null_value": {
+        "exact": "1/300",
+        "approx": 0.003333
+      },
+      "verdict": "FAILED"
+    },
+    "H3": {
+      "bound": {
+        "exact": "119/300",
+        "approx": 0.396667
+      },
+      "value": {
+        "exact": "39/100",
+        "approx": 0.39
+      },
+      "null_value": {
+        "exact": "0",
+        "approx": 0.0
+      },
+      "verdict": "FAILED"
+    }
+  },
+  "demo": {
+    "stream_index": 2,
+    "village": "Batang",
+    "cusum_alarm_day": 22,
+    "cum_avg_alarm_day": 33,
+    "cusum_at_alarm": "3/2",
+    "cum_avg_at_cusum_alarm": "65/92"
+  },
+  "stationary_null_false_alarm_note": "Near-zero stationary_null false-alarm rate applies only to cusum (~2.5% any-alarm, ~1.4% post-shift), not to cum_avg (~14.1% any-alarm, mostly pre-shift).",
+  "data_provenance": "synthetic_bernoulli",
+  "live_village_telemetry": "UNVERIFIED",
+  "verdict": "HEALTHY",
+  "reason": "measured"
+}

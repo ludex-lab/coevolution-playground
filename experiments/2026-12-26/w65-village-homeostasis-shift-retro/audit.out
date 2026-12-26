@@ -1,0 +1,7 @@
+audit seeds 30001..30400 n=400 primary_null=stationary_null
+S1 sanity_held=400/400
+S2 sanity_held=400/400
+S3 sanity_held=400/400
+H1 P(HELD|working)=211/400 P(HELD|stationary_null)=0/400
+H2 P(HELD|working)=221/400 P(HELD|stationary_null)=0/400
+H3 P(HELD|working)=198/400 P(HELD|stationary_null)=0/400
