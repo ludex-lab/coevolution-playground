@@ -1,0 +1,9 @@
+mb-forget-stale-history prior HELD audit
+calibration_seeds=20001..20300 n=300
+calibration_H1=159/300 (53/100, 53.00%)
+calibration_H2=155/300 (31/60, 51.67%)
+calibration_H3=170/300 (17/30, 56.67%)
+audit_seeds=60001..60500 n=500
+audit_H1=251/500 (251/500, 50.20%)
+audit_H2=231/500 (231/500, 46.20%)
+audit_H3=274/500 (137/250, 54.80%)

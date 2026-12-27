@@ -1,0 +1,164 @@
+{
+  "audit_batch": {
+    "count": 500,
+    "end_seed": 60500,
+    "held_counts": {
+      "H1": 251,
+      "H2": 231,
+      "H3": 274
+    },
+    "held_pcts": {
+      "H1": "50.20%",
+      "H2": "46.20%",
+      "H3": "54.80%"
+    },
+    "held_rates": {
+      "H1": "251/500",
+      "H2": "231/500",
+      "H3": "137/250"
+    },
+    "start_seed": 60001
+  },
+  "calibration_batch": {
+    "count": 300,
+    "end_seed": 20300,
+    "held_counts": {
+      "H1": 159,
+      "H2": 155,
+      "H3": 170
+    },
+    "held_pcts": {
+      "H1": "53.00%",
+      "H2": "51.67%",
+      "H3": "56.67%"
+    },
+    "held_rates": {
+      "H1": "53/100",
+      "H2": "31/60",
+      "H3": "17/30"
+    },
+    "start_seed": 20001
+  },
+  "config": {
+    "n_per_branch": 120,
+    "tau": "1/2",
+    "total_episodes": 240
+  },
+  "experiment": "mb-forget-stale-history",
+  "locked_run": {
+    "hypotheses": {
+      "H1": {
+        "cutoffs": {
+          "max_overall_gap": "1/30",
+          "min_hold_loss": "1/2",
+          "min_slip_gain": "11/24"
+        },
+        "hold_loss": "13/20",
+        "overall_gap": "1/15",
+        "slip_gain": "31/60",
+        "verdict": "FAILED"
+      },
+      "H2": {
+        "cutoff": "41/240",
+        "margin_vs_always_clear": "53/240",
+        "margin_vs_always_keep": "37/240",
+        "min_margin": "37/240",
+        "verdict": "FAILED"
+      },
+      "H3": {
+        "advantage_diff": "7/120",
+        "advantage_vs_always_keep": "37/240",
+        "advantage_vs_shuffled": "17/80",
+        "cutoff": "1/120",
+        "verdict": "HELD"
+      }
+    },
+    "metrics": {
+      "always_clear": {
+        "clear_count": 240,
+        "clear_rate": "1",
+        "hold_clear_count": 120,
+        "hold_clear_rate": "1",
+        "hold_count": 22,
+        "hold_success": "11/60",
+        "overall_success": "103/240",
+        "policy": "always_clear",
+        "slip_clear_count": 120,
+        "slip_clear_rate": "1",
+        "slip_count": 81,
+        "slip_success": "27/40"
+      },
+      "always_keep": {
+        "clear_count": 0,
+        "clear_rate": "0",
+        "hold_clear_count": 0,
+        "hold_clear_rate": "0",
+        "hold_count": 100,
+        "hold_success": "5/6",
+        "overall_success": "119/240",
+        "policy": "always_keep",
+        "slip_clear_count": 0,
+        "slip_clear_rate": "0",
+        "slip_count": 19,
+        "slip_success": "19/120"
+      },
+      "selective": {
+        "clear_count": 126,
+        "clear_rate": "21/40",
+        "hold_clear_count": 21,
+        "hold_clear_rate": "7/40",
+        "hold_count": 84,
+        "hold_success": "7/10",
+        "overall_success": "13/20",
+        "policy": "selective",
+        "slip_clear_count": 105,
+        "slip_clear_rate": "7/8",
+        "slip_count": 72,
+        "slip_success": "3/5"
+      },
+      "shuffled": {
+        "clear_count": 126,
+        "clear_rate": "21/40",
+        "hold_clear_count": 65,
+        "hold_clear_rate": "13/24",
+        "hold_count": 53,
+        "hold_success": "53/120",
+        "overall_success": "7/16",
+        "policy": "shuffled",
+        "slip_clear_count": 61,
+        "slip_clear_rate": "61/120",
+        "slip_count": 52,
+        "slip_success": "13/30"
+      }
+    },
+    "sanity": {
+      "S1": {
+        "name": "deterministic_replay",
+        "verdict": "HELD"
+      },
+      "S2": {
+        "name": "static_policies_ignore_tau",
+        "verdict": "HELD"
+      },
+      "S3": {
+        "name": "shuffled_matches_selective_clear_count",
+        "selective_clear_count": 126,
+        "shuffled_clear_count": 126,
+        "verdict": "HELD"
+      },
+      "S4": {
+        "always_clear_clear_count": 240,
+        "always_keep_clear_count": 0,
+        "name": "static_clear_count_limits",
+        "verdict": "HELD"
+      }
+    },
+    "seed": 739448973,
+    "seed_string": "mb-2026-12-27/forget-stale-history"
+  },
+  "prereg_sha256_pins": {
+    "PREREG.md": "23bd98013cbb21a35414b856c059fc3bfabbc38d6687cc44d2202ad68714f8e0"
+  },
+  "source_paper": "https://arxiv.org/abs/2612.41181",
+  "toy_only_notice": "Toy only, not a paper reproduction."
+}
