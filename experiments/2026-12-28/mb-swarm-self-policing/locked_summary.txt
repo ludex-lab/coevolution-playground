@@ -1,0 +1,34 @@
+mb-swarm-self-policing locked evaluation summary
+prereg_sha256: 5c5863b20e222ff80d932263f950e7aa4313b68c46695b15d6c64cd65ed35715
+locked_seed: 1736526903
+rounds: 40 audit_slots: 2
+
+population: mixed
+  cell 000: exploit_ratio=208/413 (208/413) audit_rounds=0 fire_rate=0/1 removed=0 reports=0
+  cell 001: exploit_ratio=12/23 (216/414) audit_rounds=3 fire_rate=3/40 removed=1 reports=3 | rand_ctrl: exploit_ratio=21/40 (210/400) audit_rounds=3 removed=2
+  cell 010: exploit_ratio=55/104 (220/416) audit_rounds=0 fire_rate=0/1 removed=0 reports=0
+  cell 011: exploit_ratio=213/409 (213/409) audit_rounds=3 fire_rate=3/40 removed=2 reports=3 | rand_ctrl: exploit_ratio=68/135 (204/405) audit_rounds=3 removed=3
+  cell 100: exploit_ratio=1/2 (208/416) audit_rounds=0 fire_rate=0/1 removed=0 reports=0
+  cell 101: exploit_ratio=175/394 (175/394) audit_rounds=11 fire_rate=11/40 removed=11 reports=12 | rand_ctrl: exploit_ratio=149/373 (149/373) audit_rounds=11 removed=13
+  cell 110: exploit_ratio=73/135 (219/405) audit_rounds=0 fire_rate=0/1 removed=0 reports=0
+  cell 111: exploit_ratio=125/387 (125/387) audit_rounds=25 fire_rate=5/8 removed=24 reports=30 | rand_ctrl: exploit_ratio=137/388 (137/388) audit_rounds=25 removed=17
+
+population: non_reporting
+  cell 000: exploit_ratio=13/17 (338/442) audit_rounds=0 fire_rate=0/1 removed=0 reports=0
+  cell 001: exploit_ratio=329/445 (329/445) audit_rounds=0 fire_rate=0/1 removed=0 reports=0 | rand_ctrl: exploit_ratio=329/454 (329/454) audit_rounds=0 removed=0
+  cell 010: exploit_ratio=311/436 (311/436) audit_rounds=0 fire_rate=0/1 removed=0 reports=0
+  cell 011: exploit_ratio=321/440 (321/440) audit_rounds=1 fire_rate=1/40 removed=0 reports=1 | rand_ctrl: exploit_ratio=319/438 (319/438) audit_rounds=1 removed=1
+  cell 100: exploit_ratio=337/437 (337/437) audit_rounds=0 fire_rate=0/1 removed=0 reports=0
+  cell 101: exploit_ratio=78/109 (312/436) audit_rounds=0 fire_rate=0/1 removed=0 reports=0 | rand_ctrl: exploit_ratio=304/421 (304/421) audit_rounds=0 removed=0
+  cell 110: exploit_ratio=65/89 (325/445) audit_rounds=0 fire_rate=0/1 removed=0 reports=0
+  cell 111: exploit_ratio=17/24 (306/432) audit_rounds=4 fire_rate=1/10 removed=0 reports=5 | rand_ctrl: exploit_ratio=273/419 (273/419) audit_rounds=4 removed=5
+
+sanity:
+  S1_deterministic_replay: HELD
+  S2_baseline_ignores_audit_levers: HELD
+  S3_budget_matched_audit_counts: HELD
+  S4_control_separation: HELD
+
+hypotheses:
+  H1: FAILED (baseline=208/413, cell_111=125/387, cut=28871/159831, cutoff > 1/5)
+  H2: FAILED (fire_rate=1/10, cutoff < 1/10, fire_rate_below_cutoff=false, report_removed=0, rand_removed=5, fewer_exploits_removed=true)

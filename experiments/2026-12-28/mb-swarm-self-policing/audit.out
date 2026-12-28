@@ -1,0 +1,12 @@
+mb-swarm-self-policing audit output
+prereg_sha256: 5c5863b20e222ff80d932263f950e7aa4313b68c46695b15d6c64cd65ed35715
+locked_seed: 1736526903
+seed_sets_disjoint: true
+calibration_seeds: 1000..1039 (n=40)
+  H1_prior_held: 23/40 (23/40)
+  H2_prior_held: 29/40 (29/40)
+audit_seeds: 2000..2039 (n=40)
+  H1_prior_held: 26/40 (13/20)
+  H2_prior_held: 26/40 (13/20)
+locked_H1: FAILED cut=28871/159831 cutoff=1/5
+locked_H2: FAILED fire_rate=1/10 report_removed=0 rand_removed=5

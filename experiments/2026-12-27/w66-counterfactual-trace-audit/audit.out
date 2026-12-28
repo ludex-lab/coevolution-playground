@@ -1,0 +1,5 @@
+audit_seeds=30001..30400 n=400
+S1=400/400 S2=400/400 S3=400/400
+H1 P(HELD|working)=166/400 (0.4150) P(HELD|null)=0/400 (0.0000)
+H2 P(HELD|working)=225/400 (0.5625) P(HELD|null)=0/400 (0.0000)
+H3 P(HELD|working)=161/400 (0.4025) P(HELD|null)=0/400 (0.0000)

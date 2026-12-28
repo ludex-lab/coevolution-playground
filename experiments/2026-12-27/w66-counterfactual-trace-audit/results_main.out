@@ -1,0 +1,9 @@
+seed=1740272446 cases=300 max_q=3
+green=214 fragile_exact=116 caught_1flip=101 blind_hits=52 twoflip_only=15
+S1=OK S2=OK S3=OK
+H1=58/107 (0.5421) thresh=49/100 status=HELD null=0
+H2=49/116 (0.4224) thresh=9/20 status=FAILED null=3/58
+H3=15/116 (0.1293) thresh=3/25 status=HELD null=0
+village=Naru cases=100 green=72 fragile=43 caught_1flip=35 twoflip_only=8 blind=16
+village=Yeoul cases=100 green=74 fragile=38 caught_1flip=35 twoflip_only=3 blind=18
+village=Batang cases=100 green=68 fragile=35 caught_1flip=31 twoflip_only=4 blind=18

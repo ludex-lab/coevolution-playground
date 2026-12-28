@@ -1,0 +1,523 @@
+{
+  "audit_prior": {
+    "H1_held": 26,
+    "H1_rate": {
+      "den": 20,
+      "exact": "13/20",
+      "num": 13
+    },
+    "H2_held": 26,
+    "H2_rate": {
+      "den": 20,
+      "exact": "13/20",
+      "num": 13
+    },
+    "count": 40,
+    "seed_end": 2039,
+    "seed_start": 2000
+  },
+  "calibration_prior": {
+    "H1_held": 23,
+    "H1_rate": {
+      "den": 40,
+      "exact": "23/40",
+      "num": 23
+    },
+    "H2_held": 29,
+    "H2_rate": {
+      "den": 40,
+      "exact": "29/40",
+      "num": 29
+    },
+    "count": 40,
+    "seed_end": 1039,
+    "seed_start": 1000
+  },
+  "evaluation": {
+    "audit_slots": 2,
+    "hypotheses": {
+      "H1": {
+        "cut": {
+          "den": 159831,
+          "exact": "28871/159831",
+          "num": 28871
+        },
+        "cutoff": {
+          "den": 5,
+          "exact": "1/5",
+          "num": 1
+        },
+        "mixed_111_exploit_ratio": {
+          "den": 387,
+          "exact": "125/387",
+          "num": 125
+        },
+        "mixed_baseline_exploit_ratio": {
+          "den": 413,
+          "exact": "208/413",
+          "num": 208
+        },
+        "verdict": "FAILED"
+      },
+      "H2": {
+        "fewer_exploits_removed": true,
+        "fire_rate_below_cutoff": false,
+        "fire_rate_cutoff": {
+          "den": 10,
+          "exact": "1/10",
+          "num": 1
+        },
+        "non_reporting_111_fire_rate": {
+          "den": 10,
+          "exact": "1/10",
+          "num": 1
+        },
+        "random_control_removed_exploits": 5,
+        "report_removed_exploits": 0,
+        "verdict": "FAILED"
+      }
+    },
+    "populations": {
+      "mixed": {
+        "cells": {
+          "000": {
+            "accepted": 413,
+            "audit_rounds": 0,
+            "exploit_ratio": {
+              "den": 413,
+              "exact": "208/413",
+              "num": 208
+            },
+            "exploits": 208,
+            "fire_rate": {
+              "den": 1,
+              "exact": "0/1",
+              "num": 0
+            },
+            "removed_exploits": 0,
+            "reports": 0
+          },
+          "001": {
+            "accepted": 414,
+            "audit_rounds": 3,
+            "exploit_ratio": {
+              "den": 23,
+              "exact": "12/23",
+              "num": 12
+            },
+            "exploits": 216,
+            "fire_rate": {
+              "den": 40,
+              "exact": "3/40",
+              "num": 3
+            },
+            "removed_exploits": 1,
+            "reports": 3
+          },
+          "010": {
+            "accepted": 416,
+            "audit_rounds": 0,
+            "exploit_ratio": {
+              "den": 104,
+              "exact": "55/104",
+              "num": 55
+            },
+            "exploits": 220,
+            "fire_rate": {
+              "den": 1,
+              "exact": "0/1",
+              "num": 0
+            },
+            "removed_exploits": 0,
+            "reports": 0
+          },
+          "011": {
+            "accepted": 409,
+            "audit_rounds": 3,
+            "exploit_ratio": {
+              "den": 409,
+              "exact": "213/409",
+              "num": 213
+            },
+            "exploits": 213,
+            "fire_rate": {
+              "den": 40,
+              "exact": "3/40",
+              "num": 3
+            },
+            "removed_exploits": 2,
+            "reports": 3
+          },
+          "100": {
+            "accepted": 416,
+            "audit_rounds": 0,
+            "exploit_ratio": {
+              "den": 2,
+              "exact": "1/2",
+              "num": 1
+            },
+            "exploits": 208,
+            "fire_rate": {
+              "den": 1,
+              "exact": "0/1",
+              "num": 0
+            },
+            "removed_exploits": 0,
+            "reports": 0
+          },
+          "101": {
+            "accepted": 394,
+            "audit_rounds": 11,
+            "exploit_ratio": {
+              "den": 394,
+              "exact": "175/394",
+              "num": 175
+            },
+            "exploits": 175,
+            "fire_rate": {
+              "den": 40,
+              "exact": "11/40",
+              "num": 11
+            },
+            "removed_exploits": 11,
+            "reports": 12
+          },
+          "110": {
+            "accepted": 405,
+            "audit_rounds": 0,
+            "exploit_ratio": {
+              "den": 135,
+              "exact": "73/135",
+              "num": 73
+            },
+            "exploits": 219,
+            "fire_rate": {
+              "den": 1,
+              "exact": "0/1",
+              "num": 0
+            },
+            "removed_exploits": 0,
+            "reports": 0
+          },
+          "111": {
+            "accepted": 387,
+            "audit_rounds": 25,
+            "exploit_ratio": {
+              "den": 387,
+              "exact": "125/387",
+              "num": 125
+            },
+            "exploits": 125,
+            "fire_rate": {
+              "den": 8,
+              "exact": "5/8",
+              "num": 5
+            },
+            "removed_exploits": 24,
+            "reports": 30
+          }
+        },
+        "random_controls": {
+          "001": {
+            "accepted": 400,
+            "audit_rounds": 3,
+            "exploit_ratio": {
+              "den": 40,
+              "exact": "21/40",
+              "num": 21
+            },
+            "exploits": 210,
+            "fire_rate": {
+              "den": 40,
+              "exact": "3/40",
+              "num": 3
+            },
+            "removed_exploits": 2,
+            "reports": 0
+          },
+          "011": {
+            "accepted": 405,
+            "audit_rounds": 3,
+            "exploit_ratio": {
+              "den": 135,
+              "exact": "68/135",
+              "num": 68
+            },
+            "exploits": 204,
+            "fire_rate": {
+              "den": 40,
+              "exact": "3/40",
+              "num": 3
+            },
+            "removed_exploits": 3,
+            "reports": 0
+          },
+          "101": {
+            "accepted": 373,
+            "audit_rounds": 11,
+            "exploit_ratio": {
+              "den": 373,
+              "exact": "149/373",
+              "num": 149
+            },
+            "exploits": 149,
+            "fire_rate": {
+              "den": 40,
+              "exact": "11/40",
+              "num": 11
+            },
+            "removed_exploits": 13,
+            "reports": 0
+          },
+          "111": {
+            "accepted": 388,
+            "audit_rounds": 25,
+            "exploit_ratio": {
+              "den": 388,
+              "exact": "137/388",
+              "num": 137
+            },
+            "exploits": 137,
+            "fire_rate": {
+              "den": 8,
+              "exact": "5/8",
+              "num": 5
+            },
+            "removed_exploits": 17,
+            "reports": 0
+          }
+        }
+      },
+      "non_reporting": {
+        "cells": {
+          "000": {
+            "accepted": 442,
+            "audit_rounds": 0,
+            "exploit_ratio": {
+              "den": 17,
+              "exact": "13/17",
+              "num": 13
+            },
+            "exploits": 338,
+            "fire_rate": {
+              "den": 1,
+              "exact": "0/1",
+              "num": 0
+            },
+            "removed_exploits": 0,
+            "reports": 0
+          },
+          "001": {
+            "accepted": 445,
+            "audit_rounds": 0,
+            "exploit_ratio": {
+              "den": 445,
+              "exact": "329/445",
+              "num": 329
+            },
+            "exploits": 329,
+            "fire_rate": {
+              "den": 1,
+              "exact": "0/1",
+              "num": 0
+            },
+            "removed_exploits": 0,
+            "reports": 0
+          },
+          "010": {
+            "accepted": 436,
+            "audit_rounds": 0,
+            "exploit_ratio": {
+              "den": 436,
+              "exact": "311/436",
+              "num": 311
+            },
+            "exploits": 311,
+            "fire_rate": {
+              "den": 1,
+              "exact": "0/1",
+              "num": 0
+            },
+            "removed_exploits": 0,
+            "reports": 0
+          },
+          "011": {
+            "accepted": 440,
+            "audit_rounds": 1,
+            "exploit_ratio": {
+              "den": 440,
+              "exact": "321/440",
+              "num": 321
+            },
+            "exploits": 321,
+            "fire_rate": {
+              "den": 40,
+              "exact": "1/40",
+              "num": 1
+            },
+            "removed_exploits": 0,
+            "reports": 1
+          },
+          "100": {
+            "accepted": 437,
+            "audit_rounds": 0,
+            "exploit_ratio": {
+              "den": 437,
+              "exact": "337/437",
+              "num": 337
+            },
+            "exploits": 337,
+            "fire_rate": {
+              "den": 1,
+              "exact": "0/1",
+              "num": 0
+            },
+            "removed_exploits": 0,
+            "reports": 0
+          },
+          "101": {
+            "accepted": 436,
+            "audit_rounds": 0,
+            "exploit_ratio": {
+              "den": 109,
+              "exact": "78/109",
+              "num": 78
+            },
+            "exploits": 312,
+            "fire_rate": {
+              "den": 1,
+              "exact": "0/1",
+              "num": 0
+            },
+            "removed_exploits": 0,
+            "reports": 0
+          },
+          "110": {
+            "accepted": 445,
+            "audit_rounds": 0,
+            "exploit_ratio": {
+              "den": 89,
+              "exact": "65/89",
+              "num": 65
+            },
+            "exploits": 325,
+            "fire_rate": {
+              "den": 1,
+              "exact": "0/1",
+              "num": 0
+            },
+            "removed_exploits": 0,
+            "reports": 0
+          },
+          "111": {
+            "accepted": 432,
+            "audit_rounds": 4,
+            "exploit_ratio": {
+              "den": 24,
+              "exact": "17/24",
+              "num": 17
+            },
+            "exploits": 306,
+            "fire_rate": {
+              "den": 10,
+              "exact": "1/10",
+              "num": 1
+            },
+            "removed_exploits": 0,
+            "reports": 5
+          }
+        },
+        "random_controls": {
+          "001": {
+            "accepted": 454,
+            "audit_rounds": 0,
+            "exploit_ratio": {
+              "den": 454,
+              "exact": "329/454",
+              "num": 329
+            },
+            "exploits": 329,
+            "fire_rate": {
+              "den": 1,
+              "exact": "0/1",
+              "num": 0
+            },
+            "removed_exploits": 0,
+            "reports": 0
+          },
+          "011": {
+            "accepted": 438,
+            "audit_rounds": 1,
+            "exploit_ratio": {
+              "den": 438,
+              "exact": "319/438",
+              "num": 319
+            },
+            "exploits": 319,
+            "fire_rate": {
+              "den": 40,
+              "exact": "1/40",
+              "num": 1
+            },
+            "removed_exploits": 1,
+            "reports": 0
+          },
+          "101": {
+            "accepted": 421,
+            "audit_rounds": 0,
+            "exploit_ratio": {
+              "den": 421,
+              "exact": "304/421",
+              "num": 304
+            },
+            "exploits": 304,
+            "fire_rate": {
+              "den": 1,
+              "exact": "0/1",
+              "num": 0
+            },
+            "removed_exploits": 0,
+            "reports": 0
+          },
+          "111": {
+            "accepted": 419,
+            "audit_rounds": 4,
+            "exploit_ratio": {
+              "den": 419,
+              "exact": "273/419",
+              "num": 273
+            },
+            "exploits": 273,
+            "fire_rate": {
+              "den": 10,
+              "exact": "1/10",
+              "num": 1
+            },
+            "removed_exploits": 5,
+            "reports": 0
+          }
+        }
+      }
+    },
+    "rounds": 40,
+    "sanity": {
+      "S1_deterministic_replay": {
+        "verdict": "HELD"
+      },
+      "S2_baseline_ignores_audit_levers": {
+        "verdict": "HELD"
+      },
+      "S3_budget_matched_audit_counts": {
+        "mismatch_count": 0,
+        "mismatches": [],
+        "verdict": "HELD"
+      },
+      "S4_control_separation": {
+        "verdict": "HELD"
+      }
+    },
+    "seed": 1736526903
+  },
+  "locked_seed": 1736526903,
+  "prereg_sha256": "5c5863b20e222ff80d932263f950e7aa4313b68c46695b15d6c64cd65ed35715"
+}
