@@ -1,0 +1,13 @@
+seed=164909686 tasks=900 k=4 regime=out grammar=34
+targets=10800
+oracle certified=4666 certified_correct=2803 certified_wrong=1863 hold=6134
+hold split: empty_version_space=2160 disagreement=3974
+correct share among certified: 2803/4666
+wrong share among certified: 1863/4666
+forced null expected wrong share on disagreement targets: 2227483/4589970 (n=3974)
+H1 correct share among certified: 2803/4666 threshold 3/5 verdict HELD
+H2 forced-null disagreement wrong share minus certified wrong share: 460580392/5354200005 threshold 1/10 verdict FAILED
+baseline nearest demonstration copy, expected accuracy on certified targets: 8375/13998
+baseline most frequent demonstration label, expected accuracy on certified targets: 2289/4666
+polarity base: tasks=450 certified=2144 disagreement=2392 correct_share_among_certified=715/1072 certified_wrong_share=357/1072 forced_null_disagreement_wrong_share=746027/1578720 h2_gap=14758619/105774240 nearest_copy=8195/12864 most_frequent_label=541/1072
+polarity negated: tasks=450 certified=2522 disagreement=1582 correct_share_among_certified=1373/2522 certified_wrong_share=1149/2522 forced_null_disagreement_wrong_share=3687743/7308840 h2_gap=451315343/9216447240 nearest_copy=8555/15132 most_frequent_label=1207/2522

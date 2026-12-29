@@ -1,0 +1,147 @@
+[
+  {
+    "day": 58,
+    "issue": 42,
+    "reason": "replacement"
+  },
+  {
+    "day": 63,
+    "issue": 47,
+    "reason": "added_stories"
+  },
+  {
+    "day": 72,
+    "issue": 55,
+    "reason": "correction"
+  },
+  {
+    "day": 73,
+    "issue": 55,
+    "reason": "grade_chips"
+  },
+  {
+    "day": 102,
+    "issue": 56,
+    "reason": "withdrawal"
+  },
+  {
+    "day": 74,
+    "issue": 57,
+    "reason": "correction"
+  },
+  {
+    "day": 79,
+    "issue": 61,
+    "reason": "correction"
+  },
+  {
+    "day": 79,
+    "issue": 62,
+    "reason": "correction"
+  },
+  {
+    "day": 142,
+    "issue": 63,
+    "reason": "correction"
+  },
+  {
+    "day": 83,
+    "issue": 66,
+    "reason": "correction"
+  },
+  {
+    "day": 84,
+    "issue": 68,
+    "reason": "correction"
+  },
+  {
+    "day": 86,
+    "issue": 69,
+    "reason": "correction"
+  },
+  {
+    "day": 87,
+    "issue": 71,
+    "reason": "correction"
+  },
+  {
+    "day": 91,
+    "issue": 72,
+    "reason": "wrong_edition"
+  },
+  {
+    "day": 91,
+    "issue": 74,
+    "reason": "supplement"
+  },
+  {
+    "day": 93,
+    "issue": 76,
+    "reason": "unspecified"
+  },
+  {
+    "day": 96,
+    "issue": 78,
+    "reason": "correction"
+  },
+  {
+    "day": 98,
+    "issue": 80,
+    "reason": "correction"
+  },
+  {
+    "day": 102,
+    "issue": 82,
+    "reason": "correction"
+  },
+  {
+    "day": 102,
+    "issue": 83,
+    "reason": "withdrawal"
+  },
+  {
+    "day": 102,
+    "issue": 84,
+    "reason": "withdrawal"
+  },
+  {
+    "day": 105,
+    "issue": 86,
+    "reason": "correction"
+  },
+  {
+    "day": 114,
+    "issue": 96,
+    "reason": "correction"
+  },
+  {
+    "day": 142,
+    "issue": 98,
+    "reason": "correction"
+  },
+  {
+    "day": 140,
+    "issue": 100,
+    "reason": "supplement"
+  },
+  {
+    "day": 140,
+    "issue": 112,
+    "reason": "correction"
+  },
+  {
+    "day": 140,
+    "issue": 120,
+    "reason": "supplement"
+  },
+  {
+    "day": 141,
+    "issue": 120,
+    "reason": "correction"
+  },
+  {
+    "day": 140,
+    "issue": 121,
+    "reason": "correction"
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "grammar_size": 34,
+  "h1_threshold": "3/5",
+  "h1_verdict": "HELD",
+  "h2_threshold": "1/10",
+  "h2_verdict": "FAILED",
+  "k": 4,
+  "overall": {
+    "baseline_most_frequent_demonstration_label_accuracy_on_certified": "2289/4666",
+    "baseline_nearest_demonstration_copy_accuracy_on_certified": "8375/13998",
+    "certified": 4666,
+    "certified_correct": 2803,
+    "certified_wrong": 1863,
+    "correct_share_among_certified": "2803/4666",
+    "disagreement": 3974,
+    "empty_version_space": 2160,
+    "forced_null_expected_wrong_share_on_disagreement": "2227483/4589970",
+    "h2_gap": "460580392/5354200005",
+    "hold": 6134,
+    "targets": 10800,
+    "tasks": 900,
+    "wrong_share_among_certified": "1863/4666"
+  },
+  "polarity": {
+    "base": {
+      "baseline_most_frequent_demonstration_label_accuracy_on_certified": "541/1072",
+      "baseline_nearest_demonstration_copy_accuracy_on_certified": "8195/12864",
+      "certified": 2144,
+      "certified_correct": 1430,
+      "certified_wrong": 714,
+      "correct_share_among_certified": "715/1072",
+      "disagreement": 2392,
+      "empty_version_space": 864,
+      "forced_null_expected_wrong_share_on_disagreement": "746027/1578720",
+      "h2_gap": "14758619/105774240",
+      "hold": 3256,
+      "targets": 5400,
+      "tasks": 450,
+      "wrong_share_among_certified": "357/1072"
+    },
+    "negated": {
+      "baseline_most_frequent_demonstration_label_accuracy_on_certified": "1207/2522",
+      "baseline_nearest_demonstration_copy_accuracy_on_certified": "8555/15132",
+      "certified": 2522,
+      "certified_correct": 1373,
+      "certified_wrong": 1149,
+      "correct_share_among_certified": "1373/2522",
+      "disagreement": 1582,
+      "empty_version_space": 1296,
+      "forced_null_expected_wrong_share_on_disagreement": "3687743/7308840",
+      "h2_gap": "451315343/9216447240",
+      "hold": 2878,
+      "targets": 5400,
+      "tasks": 450,
+      "wrong_share_among_certified": "1149/2522"
+    }
+  },
+  "regime": "out",
+  "seed": 164909686,
+  "tasks": 900
+}
