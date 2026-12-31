@@ -1,0 +1,894 @@
+{
+  "batches": [
+    {
+      "batch": 0,
+      "counts": {
+        "no-repeat": 479,
+        "random": 252,
+        "random-2": 173,
+        "random-copy": 252,
+        "request": 472
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "-7/800",
+        "request_minus_random": "11/40",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "479/800",
+      "random": "63/200",
+      "random_2": "173/800",
+      "request": "59/100"
+    },
+    {
+      "batch": 1,
+      "counts": {
+        "no-repeat": 470,
+        "random": 316,
+        "random-2": 169,
+        "random-copy": 316,
+        "request": 447
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "FAILED",
+        "request_minus_no_repeat": "-23/800",
+        "request_minus_random": "131/800",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "47/80",
+      "random": "79/200",
+      "random_2": "169/800",
+      "request": "447/800"
+    },
+    {
+      "batch": 2,
+      "counts": {
+        "no-repeat": 472,
+        "random": 279,
+        "random-2": 172,
+        "random-copy": 279,
+        "request": 458
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "-7/400",
+        "request_minus_random": "179/800",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "59/100",
+      "random": "279/800",
+      "random_2": "43/200",
+      "request": "229/400"
+    },
+    {
+      "batch": 3,
+      "counts": {
+        "no-repeat": 497,
+        "random": 282,
+        "random-2": 169,
+        "random-copy": 282,
+        "request": 460
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "-37/800",
+        "request_minus_random": "89/400",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "497/800",
+      "random": "141/400",
+      "random_2": "169/800",
+      "request": "23/40"
+    },
+    {
+      "batch": 4,
+      "counts": {
+        "no-repeat": 495,
+        "random": 306,
+        "random-2": 161,
+        "random-copy": 306,
+        "request": 458
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "FAILED",
+        "request_minus_no_repeat": "-37/800",
+        "request_minus_random": "19/100",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "99/160",
+      "random": "153/400",
+      "random_2": "161/800",
+      "request": "229/400"
+    },
+    {
+      "batch": 5,
+      "counts": {
+        "no-repeat": 493,
+        "random": 281,
+        "random-2": 182,
+        "random-copy": 281,
+        "request": 452
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "-41/800",
+        "request_minus_random": "171/800",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "493/800",
+      "random": "281/800",
+      "random_2": "91/400",
+      "request": "113/200"
+    },
+    {
+      "batch": 6,
+      "counts": {
+        "no-repeat": 497,
+        "random": 309,
+        "random-2": 183,
+        "random-copy": 309,
+        "request": 428
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "FAILED",
+        "request_minus_no_repeat": "-69/800",
+        "request_minus_random": "119/800",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "497/800",
+      "random": "309/800",
+      "random_2": "183/800",
+      "request": "107/200"
+    },
+    {
+      "batch": 7,
+      "counts": {
+        "no-repeat": 465,
+        "random": 280,
+        "random-2": 168,
+        "random-copy": 280,
+        "request": 436
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "FAILED",
+        "request_minus_no_repeat": "-29/800",
+        "request_minus_random": "39/200",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "93/160",
+      "random": "7/20",
+      "random_2": "21/100",
+      "request": "109/200"
+    },
+    {
+      "batch": 8,
+      "counts": {
+        "no-repeat": 463,
+        "random": 259,
+        "random-2": 176,
+        "random-copy": 259,
+        "request": 446
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "-17/800",
+        "request_minus_random": "187/800",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "463/800",
+      "random": "259/800",
+      "random_2": "11/50",
+      "request": "223/400"
+    },
+    {
+      "batch": 9,
+      "counts": {
+        "no-repeat": 456,
+        "random": 289,
+        "random-2": 156,
+        "random-copy": 289,
+        "request": 453
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "-3/800",
+        "request_minus_random": "41/200",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "57/100",
+      "random": "289/800",
+      "random_2": "39/200",
+      "request": "453/800"
+    },
+    {
+      "batch": 10,
+      "counts": {
+        "no-repeat": 478,
+        "random": 286,
+        "random-2": 171,
+        "random-copy": 286,
+        "request": 426
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "FAILED",
+        "request_minus_no_repeat": "-13/200",
+        "request_minus_random": "7/40",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "239/400",
+      "random": "143/400",
+      "random_2": "171/800",
+      "request": "213/400"
+    },
+    {
+      "batch": 11,
+      "counts": {
+        "no-repeat": 480,
+        "random": 296,
+        "random-2": 146,
+        "random-copy": 296,
+        "request": 452
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "FAILED",
+        "request_minus_no_repeat": "-7/200",
+        "request_minus_random": "39/200",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "3/5",
+      "random": "37/100",
+      "random_2": "73/400",
+      "request": "113/200"
+    },
+    {
+      "batch": 12,
+      "counts": {
+        "no-repeat": 480,
+        "random": 287,
+        "random-2": 171,
+        "random-copy": 287,
+        "request": 458
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "-11/400",
+        "request_minus_random": "171/800",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "3/5",
+      "random": "287/800",
+      "random_2": "171/800",
+      "request": "229/400"
+    },
+    {
+      "batch": 13,
+      "counts": {
+        "no-repeat": 463,
+        "random": 278,
+        "random-2": 151,
+        "random-copy": 278,
+        "request": 439
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "-3/100",
+        "request_minus_random": "161/800",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "463/800",
+      "random": "139/400",
+      "random_2": "151/800",
+      "request": "439/800"
+    },
+    {
+      "batch": 14,
+      "counts": {
+        "no-repeat": 485,
+        "random": 281,
+        "random-2": 161,
+        "random-copy": 281,
+        "request": 454
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "-31/800",
+        "request_minus_random": "173/800",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "97/160",
+      "random": "281/800",
+      "random_2": "161/800",
+      "request": "227/400"
+    },
+    {
+      "batch": 15,
+      "counts": {
+        "no-repeat": 478,
+        "random": 261,
+        "random-2": 161,
+        "random-copy": 261,
+        "request": 440
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "-19/400",
+        "request_minus_random": "179/800",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "239/400",
+      "random": "261/800",
+      "random_2": "161/800",
+      "request": "11/20"
+    },
+    {
+      "batch": 16,
+      "counts": {
+        "no-repeat": 478,
+        "random": 302,
+        "random-2": 156,
+        "random-copy": 302,
+        "request": 450
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "FAILED",
+        "request_minus_no_repeat": "-7/200",
+        "request_minus_random": "37/200",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "239/400",
+      "random": "151/400",
+      "random_2": "39/200",
+      "request": "9/16"
+    },
+    {
+      "batch": 17,
+      "counts": {
+        "no-repeat": 488,
+        "random": 300,
+        "random-2": 159,
+        "random-copy": 300,
+        "request": 428
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "FAILED",
+        "request_minus_no_repeat": "-3/40",
+        "request_minus_random": "4/25",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "61/100",
+      "random": "3/8",
+      "random_2": "159/800",
+      "request": "107/200"
+    },
+    {
+      "batch": 18,
+      "counts": {
+        "no-repeat": 478,
+        "random": 303,
+        "random-2": 168,
+        "random-copy": 303,
+        "request": 459
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "FAILED",
+        "request_minus_no_repeat": "-19/800",
+        "request_minus_random": "39/200",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "239/400",
+      "random": "303/800",
+      "random_2": "21/100",
+      "request": "459/800"
+    },
+    {
+      "batch": 19,
+      "counts": {
+        "no-repeat": 490,
+        "random": 272,
+        "random-2": 153,
+        "random-copy": 272,
+        "request": 466
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "-3/100",
+        "request_minus_random": "97/400",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "49/80",
+      "random": "17/50",
+      "random_2": "153/800",
+      "request": "233/400"
+    },
+    {
+      "batch": 20,
+      "counts": {
+        "no-repeat": 467,
+        "random": 299,
+        "random-2": 158,
+        "random-copy": 299,
+        "request": 449
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "FAILED",
+        "request_minus_no_repeat": "-9/400",
+        "request_minus_random": "3/16",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "467/800",
+      "random": "299/800",
+      "random_2": "79/400",
+      "request": "449/800"
+    },
+    {
+      "batch": 21,
+      "counts": {
+        "no-repeat": 477,
+        "random": 297,
+        "random-2": 191,
+        "random-copy": 297,
+        "request": 447
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "FAILED",
+        "request_minus_no_repeat": "-3/80",
+        "request_minus_random": "3/16",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "477/800",
+      "random": "297/800",
+      "random_2": "191/800",
+      "request": "447/800"
+    },
+    {
+      "batch": 22,
+      "counts": {
+        "no-repeat": 481,
+        "random": 279,
+        "random-2": 168,
+        "random-copy": 279,
+        "request": 452
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "-29/800",
+        "request_minus_random": "173/800",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "481/800",
+      "random": "279/800",
+      "random_2": "21/100",
+      "request": "113/200"
+    },
+    {
+      "batch": 23,
+      "counts": {
+        "no-repeat": 489,
+        "random": 282,
+        "random-2": 155,
+        "random-copy": 282,
+        "request": 464
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "-1/32",
+        "request_minus_random": "91/400",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "489/800",
+      "random": "141/400",
+      "random_2": "31/160",
+      "request": "29/50"
+    },
+    {
+      "batch": 24,
+      "counts": {
+        "no-repeat": 505,
+        "random": 286,
+        "random-2": 175,
+        "random-copy": 286,
+        "request": 451
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "-27/400",
+        "request_minus_random": "33/160",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "101/160",
+      "random": "143/400",
+      "random_2": "7/32",
+      "request": "451/800"
+    },
+    {
+      "batch": 25,
+      "counts": {
+        "no-repeat": 518,
+        "random": 278,
+        "random-2": 158,
+        "random-copy": 278,
+        "request": 477
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "-41/800",
+        "request_minus_random": "199/800",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "259/400",
+      "random": "139/400",
+      "random_2": "79/400",
+      "request": "477/800"
+    },
+    {
+      "batch": 26,
+      "counts": {
+        "no-repeat": 480,
+        "random": 298,
+        "random-2": 162,
+        "random-copy": 298,
+        "request": 444
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "FAILED",
+        "request_minus_no_repeat": "-9/200",
+        "request_minus_random": "73/400",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "3/5",
+      "random": "149/400",
+      "random_2": "81/400",
+      "request": "111/200"
+    },
+    {
+      "batch": 27,
+      "counts": {
+        "no-repeat": 451,
+        "random": 285,
+        "random-2": 162,
+        "random-copy": 285,
+        "request": 427
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "FAILED",
+        "request_minus_no_repeat": "-3/100",
+        "request_minus_random": "71/400",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "451/800",
+      "random": "57/160",
+      "random_2": "81/400",
+      "request": "427/800"
+    },
+    {
+      "batch": 28,
+      "counts": {
+        "no-repeat": 488,
+        "random": 293,
+        "random-2": 169,
+        "random-copy": 293,
+        "request": 447
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "FAILED",
+        "request_minus_no_repeat": "-41/800",
+        "request_minus_random": "77/400",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "61/100",
+      "random": "293/800",
+      "random_2": "169/800",
+      "request": "447/800"
+    },
+    {
+      "batch": 29,
+      "counts": {
+        "no-repeat": 470,
+        "random": 266,
+        "random-2": 189,
+        "random-copy": 266,
+        "request": 456
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "-7/400",
+        "request_minus_random": "19/80",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "47/80",
+      "random": "133/400",
+      "random_2": "189/800",
+      "request": "57/100"
+    },
+    {
+      "batch": 30,
+      "counts": {
+        "no-repeat": 509,
+        "random": 307,
+        "random-2": 186,
+        "random-copy": 307,
+        "request": 444
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "FAILED",
+        "request_minus_no_repeat": "-13/160",
+        "request_minus_random": "137/800",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "509/800",
+      "random": "307/800",
+      "random_2": "93/400",
+      "request": "111/200"
+    },
+    {
+      "batch": 31,
+      "counts": {
+        "no-repeat": 468,
+        "random": 287,
+        "random-2": 183,
+        "random-copy": 287,
+        "request": 491
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "23/800",
+        "request_minus_random": "51/200",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "117/200",
+      "random": "287/800",
+      "random_2": "183/800",
+      "request": "491/800"
+    },
+    {
+      "batch": 32,
+      "counts": {
+        "no-repeat": 487,
+        "random": 310,
+        "random-2": 148,
+        "random-copy": 310,
+        "request": 443
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "FAILED",
+        "request_minus_no_repeat": "-11/200",
+        "request_minus_random": "133/800",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "487/800",
+      "random": "31/80",
+      "random_2": "37/200",
+      "request": "443/800"
+    },
+    {
+      "batch": 33,
+      "counts": {
+        "no-repeat": 485,
+        "random": 284,
+        "random-2": 166,
+        "random-copy": 284,
+        "request": 462
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "-23/800",
+        "request_minus_random": "89/400",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "97/160",
+      "random": "71/200",
+      "random_2": "83/400",
+      "request": "231/400"
+    },
+    {
+      "batch": 34,
+      "counts": {
+        "no-repeat": 508,
+        "random": 281,
+        "random-2": 164,
+        "random-copy": 281,
+        "request": 479
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "-29/800",
+        "request_minus_random": "99/400",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "127/200",
+      "random": "281/800",
+      "random_2": "41/200",
+      "request": "479/800"
+    },
+    {
+      "batch": 35,
+      "counts": {
+        "no-repeat": 483,
+        "random": 299,
+        "random-2": 160,
+        "random-copy": 299,
+        "request": 456
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "FAILED",
+        "request_minus_no_repeat": "-27/800",
+        "request_minus_random": "157/800",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "483/800",
+      "random": "299/800",
+      "random_2": "1/5",
+      "request": "57/100"
+    },
+    {
+      "batch": 36,
+      "counts": {
+        "no-repeat": 470,
+        "random": 302,
+        "random-2": 165,
+        "random-copy": 302,
+        "request": 446
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "FAILED",
+        "request_minus_no_repeat": "-3/100",
+        "request_minus_random": "9/50",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "47/80",
+      "random": "151/400",
+      "random_2": "33/160",
+      "request": "223/400"
+    },
+    {
+      "batch": 37,
+      "counts": {
+        "no-repeat": 486,
+        "random": 282,
+        "random-2": 157,
+        "random-copy": 282,
+        "request": 450
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "-9/200",
+        "request_minus_random": "21/100",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "243/400",
+      "random": "141/400",
+      "random_2": "157/800",
+      "request": "9/16"
+    },
+    {
+      "batch": 38,
+      "counts": {
+        "no-repeat": 479,
+        "random": 293,
+        "random-2": 154,
+        "random-copy": 293,
+        "request": 435
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "FAILED",
+        "request_minus_no_repeat": "-11/200",
+        "request_minus_random": "71/400",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "479/800",
+      "random": "293/800",
+      "random_2": "77/400",
+      "request": "87/160"
+    },
+    {
+      "batch": 39,
+      "counts": {
+        "no-repeat": 488,
+        "random": 276,
+        "random-2": 171,
+        "random-copy": 276,
+        "request": 461
+      },
+      "h1": {
+        "caveat": "beating random broadcast does not show that requests themselves add value.",
+        "hypothesis": "H1",
+        "outcome": "HELD",
+        "request_minus_no_repeat": "-27/800",
+        "request_minus_random": "37/160",
+        "rule": "request - random >= 1/5"
+      },
+      "no_repeat": "61/100",
+      "random": "69/200",
+      "random_2": "171/800",
+      "request": "461/800"
+    }
+  ],
+  "summary": {
+    "batches": 40,
+    "caveat": "beating random broadcast does not show that requests themselves add value.",
+    "extreme": false,
+    "mean_request_minus_no_repeat": "-1211/32000",
+    "mean_request_minus_random": "41/200",
+    "meeting_count": 21,
+    "per_batch_count": 100,
+    "prior_held_rate": "21/40"
+  }
+}

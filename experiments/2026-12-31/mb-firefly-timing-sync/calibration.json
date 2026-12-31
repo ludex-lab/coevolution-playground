@@ -1,0 +1,1343 @@
+{
+  "batch_size_seeds": 80,
+  "batches": [
+    {
+      "batch": 0,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "11/20",
+      "concentration_reference_correct": 88,
+      "h1_accuracy": "27/40",
+      "h1_bar": "3/4",
+      "h1_correct": 108,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 0 H1 FAILED: accuracy 27/40 (108 of 160 traces); concentration-reference accuracy (in-sample) 11/20; persistence-reference accuracy (in-sample) 5/8; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "1163/2400",
+        "shared": "377/800"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "1/75",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "29/80",
+          "correct": 29,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "79/80",
+          "correct": 79,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "5/8",
+      "persistence_reference_correct": 100,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 1,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "91/160",
+      "concentration_reference_correct": 91,
+      "h1_accuracy": "119/160",
+      "h1_bar": "3/4",
+      "h1_correct": 119,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 1 H1 FAILED: accuracy 119/160 (119 of 160 traces); concentration-reference accuracy (in-sample) 91/160; persistence-reference accuracy (in-sample) 97/160; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "181/384",
+        "shared": "7/15"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "3/640",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "41/80",
+          "correct": 41,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "39/40",
+          "correct": 78,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "97/160",
+      "persistence_reference_correct": 97,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 2,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "87/160",
+      "concentration_reference_correct": 87,
+      "h1_accuracy": "11/16",
+      "h1_bar": "3/4",
+      "h1_correct": 110,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 2 H1 FAILED: accuracy 11/16 (110 of 160 traces); concentration-reference accuracy (in-sample) 87/160; persistence-reference accuracy (in-sample) 13/20; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "1531/3200",
+        "shared": "2281/4800"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "31/9600",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "33/80",
+          "correct": 33,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "77/80",
+          "correct": 77,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "13/20",
+      "persistence_reference_correct": 104,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 3,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "87/160",
+      "concentration_reference_correct": 87,
+      "h1_accuracy": "7/10",
+      "h1_bar": "3/4",
+      "h1_correct": 112,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 3 H1 FAILED: accuracy 7/10 (112 of 160 traces); concentration-reference accuracy (in-sample) 87/160; persistence-reference accuracy (in-sample) 47/80; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "4633/9600",
+        "shared": "2233/4800"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "167/9600",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "7/16",
+          "correct": 35,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "77/80",
+          "correct": 77,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "47/80",
+      "persistence_reference_correct": 94,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 4,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "23/40",
+      "concentration_reference_correct": 92,
+      "h1_accuracy": "117/160",
+      "h1_bar": "3/4",
+      "h1_correct": 117,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 4 H1 FAILED: accuracy 117/160 (117 of 160 traces); concentration-reference accuracy (in-sample) 23/40; persistence-reference accuracy (in-sample) 19/32; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "1139/2400",
+        "shared": "1483/3200"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "107/9600",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "37/80",
+          "correct": 37,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "1/1",
+          "correct": 80,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "19/32",
+      "persistence_reference_correct": 95,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 5,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "15/32",
+      "concentration_reference_correct": 75,
+      "h1_accuracy": "7/10",
+      "h1_bar": "3/4",
+      "h1_correct": 112,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 5 H1 FAILED: accuracy 7/10 (112 of 160 traces); concentration-reference accuracy (in-sample) 15/32; persistence-reference accuracy (in-sample) 23/40; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "47/100",
+        "shared": "1151/2400"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "-23/2400",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "2/5",
+          "correct": 32,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "1/1",
+          "correct": 80,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "23/40",
+      "persistence_reference_correct": 92,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 6,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "23/40",
+      "concentration_reference_correct": 92,
+      "h1_accuracy": "23/32",
+      "h1_bar": "3/4",
+      "h1_correct": 115,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 6 H1 FAILED: accuracy 23/32 (115 of 160 traces); concentration-reference accuracy (in-sample) 23/40; persistence-reference accuracy (in-sample) 103/160; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "749/1600",
+        "shared": "4363/9600"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "131/9600",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "9/20",
+          "correct": 36,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "79/80",
+          "correct": 79,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "103/160",
+      "persistence_reference_correct": 103,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 7,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "41/80",
+      "concentration_reference_correct": 82,
+      "h1_accuracy": "29/40",
+      "h1_bar": "3/4",
+      "h1_correct": 116,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 7 H1 FAILED: accuracy 29/40 (116 of 160 traces); concentration-reference accuracy (in-sample) 41/80; persistence-reference accuracy (in-sample) 97/160; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "907/1920",
+        "shared": "449/960"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "3/640",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "19/40",
+          "correct": 38,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "39/40",
+          "correct": 78,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "97/160",
+      "persistence_reference_correct": 97,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 8,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "17/32",
+      "concentration_reference_correct": 85,
+      "h1_accuracy": "29/40",
+      "h1_bar": "3/4",
+      "h1_correct": 116,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 8 H1 FAILED: accuracy 29/40 (116 of 160 traces); concentration-reference accuracy (in-sample) 17/32; persistence-reference accuracy (in-sample) 17/32; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "461/960",
+        "shared": "387/800"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "-17/4800",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "37/80",
+          "correct": 37,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "79/80",
+          "correct": 79,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "17/32",
+      "persistence_reference_correct": 85,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 9,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "11/20",
+      "concentration_reference_correct": 88,
+      "h1_accuracy": "27/40",
+      "h1_bar": "3/4",
+      "h1_correct": 108,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 9 H1 FAILED: accuracy 27/40 (108 of 160 traces); concentration-reference accuracy (in-sample) 11/20; persistence-reference accuracy (in-sample) 5/8; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "2317/4800",
+        "shared": "1129/2400"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "59/4800",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "3/8",
+          "correct": 30,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "39/40",
+          "correct": 78,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "5/8",
+      "persistence_reference_correct": 100,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 10,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "89/160",
+      "concentration_reference_correct": 89,
+      "h1_accuracy": "27/40",
+      "h1_bar": "3/4",
+      "h1_correct": 108,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 10 H1 FAILED: accuracy 27/40 (108 of 160 traces); concentration-reference accuracy (in-sample) 89/160; persistence-reference accuracy (in-sample) 13/20; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "4637/9600",
+        "shared": "2231/4800"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "7/384",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "3/8",
+          "correct": 30,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "39/40",
+          "correct": 78,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "13/20",
+      "persistence_reference_correct": 104,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 11,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "87/160",
+      "concentration_reference_correct": 87,
+      "h1_accuracy": "57/80",
+      "h1_bar": "3/4",
+      "h1_correct": 114,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 11 H1 FAILED: accuracy 57/80 (114 of 160 traces); concentration-reference accuracy (in-sample) 87/160; persistence-reference accuracy (in-sample) 99/160; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "1517/3200",
+        "shared": "4421/9600"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "13/960",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "17/40",
+          "correct": 34,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "1/1",
+          "correct": 80,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "99/160",
+      "persistence_reference_correct": 99,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 12,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "9/16",
+      "concentration_reference_correct": 90,
+      "h1_accuracy": "29/40",
+      "h1_bar": "3/4",
+      "h1_correct": 116,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 12 H1 FAILED: accuracy 29/40 (116 of 160 traces); concentration-reference accuracy (in-sample) 9/16; persistence-reference accuracy (in-sample) 49/80; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "2303/4800",
+        "shared": "4463/9600"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "143/9600",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "9/20",
+          "correct": 36,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "1/1",
+          "correct": 80,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "49/80",
+      "persistence_reference_correct": 98,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 13,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "11/20",
+      "concentration_reference_correct": 88,
+      "h1_accuracy": "3/4",
+      "h1_bar": "3/4",
+      "h1_correct": 120,
+      "h1_outcome": "HELD",
+      "line": "calibration batch 13 H1 HELD: accuracy 3/4 (120 of 160 traces); concentration-reference accuracy (in-sample) 11/20; persistence-reference accuracy (in-sample) 87/160; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "1533/3200",
+        "shared": "4501/9600"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "49/4800",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "1/2",
+          "correct": 40,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "1/1",
+          "correct": 80,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "87/160",
+      "persistence_reference_correct": 87,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 14,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "7/16",
+      "concentration_reference_correct": 70,
+      "h1_accuracy": "11/16",
+      "h1_bar": "3/4",
+      "h1_correct": 110,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 14 H1 FAILED: accuracy 11/16 (110 of 160 traces); concentration-reference accuracy (in-sample) 7/16; persistence-reference accuracy (in-sample) 23/40; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "189/400",
+        "shared": "377/800"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "1/800",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "31/80",
+          "correct": 31,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "79/80",
+          "correct": 79,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "23/40",
+      "persistence_reference_correct": 92,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 15,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "79/160",
+      "concentration_reference_correct": 79,
+      "h1_accuracy": "29/40",
+      "h1_bar": "3/4",
+      "h1_correct": 116,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 15 H1 FAILED: accuracy 29/40 (116 of 160 traces); concentration-reference accuracy (in-sample) 79/160; persistence-reference accuracy (in-sample) 87/160; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "15/32",
+        "shared": "4513/9600"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "-13/9600",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "19/40",
+          "correct": 38,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "39/40",
+          "correct": 78,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "87/160",
+      "persistence_reference_correct": 87,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 16,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "79/160",
+      "concentration_reference_correct": 79,
+      "h1_accuracy": "53/80",
+      "h1_bar": "3/4",
+      "h1_correct": 106,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 16 H1 FAILED: accuracy 53/80 (106 of 160 traces); concentration-reference accuracy (in-sample) 79/160; persistence-reference accuracy (in-sample) 97/160; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "2317/4800",
+        "shared": "193/400"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "1/4800",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "29/80",
+          "correct": 29,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "77/80",
+          "correct": 77,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "97/160",
+      "persistence_reference_correct": 97,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 17,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "83/160",
+      "concentration_reference_correct": 83,
+      "h1_accuracy": "109/160",
+      "h1_bar": "3/4",
+      "h1_correct": 109,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 17 H1 FAILED: accuracy 109/160 (109 of 160 traces); concentration-reference accuracy (in-sample) 83/160; persistence-reference accuracy (in-sample) 97/160; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "4631/9600",
+        "shared": "4601/9600"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "1/320",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "31/80",
+          "correct": 31,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "39/40",
+          "correct": 78,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "97/160",
+      "persistence_reference_correct": 97,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 18,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "9/16",
+      "concentration_reference_correct": 90,
+      "h1_accuracy": "23/32",
+      "h1_bar": "3/4",
+      "h1_correct": 115,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 18 H1 FAILED: accuracy 23/32 (115 of 160 traces); concentration-reference accuracy (in-sample) 9/16; persistence-reference accuracy (in-sample) 93/160; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "23/48",
+        "shared": "1507/3200"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "79/9600",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "9/20",
+          "correct": 36,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "79/80",
+          "correct": 79,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "93/160",
+      "persistence_reference_correct": 93,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 19,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "1/2",
+      "concentration_reference_correct": 80,
+      "h1_accuracy": "57/80",
+      "h1_bar": "3/4",
+      "h1_correct": 114,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 19 H1 FAILED: accuracy 57/80 (114 of 160 traces); concentration-reference accuracy (in-sample) 1/2; persistence-reference accuracy (in-sample) 97/160; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "181/384",
+        "shared": "4529/9600"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "-1/2400",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "9/20",
+          "correct": 36,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "39/40",
+          "correct": 78,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "97/160",
+      "persistence_reference_correct": 97,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 20,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "81/160",
+      "concentration_reference_correct": 81,
+      "h1_accuracy": "119/160",
+      "h1_bar": "3/4",
+      "h1_correct": 119,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 20 H1 FAILED: accuracy 119/160 (119 of 160 traces); concentration-reference accuracy (in-sample) 81/160; persistence-reference accuracy (in-sample) 19/32; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "283/600",
+        "shared": "4529/9600"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "-1/9600",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "1/2",
+          "correct": 40,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "79/80",
+          "correct": 79,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "19/32",
+      "persistence_reference_correct": 95,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 21,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "83/160",
+      "concentration_reference_correct": 83,
+      "h1_accuracy": "3/4",
+      "h1_bar": "3/4",
+      "h1_correct": 120,
+      "h1_outcome": "HELD",
+      "line": "calibration batch 21 H1 HELD: accuracy 3/4 (120 of 160 traces); concentration-reference accuracy (in-sample) 83/160; persistence-reference accuracy (in-sample) 11/20; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "61/128",
+        "shared": "1139/2400"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "19/9600",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "21/40",
+          "correct": 42,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "39/40",
+          "correct": 78,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "11/20",
+      "persistence_reference_correct": 88,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 22,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "41/80",
+      "concentration_reference_correct": 82,
+      "h1_accuracy": "107/160",
+      "h1_bar": "3/4",
+      "h1_correct": 107,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 22 H1 FAILED: accuracy 107/160 (107 of 160 traces); concentration-reference accuracy (in-sample) 41/80; persistence-reference accuracy (in-sample) 93/160; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "4549/9600",
+        "shared": "383/800"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "-47/9600",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "7/20",
+          "correct": 28,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "79/80",
+          "correct": 79,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "93/160",
+      "persistence_reference_correct": 93,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 23,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "19/40",
+      "concentration_reference_correct": 76,
+      "h1_accuracy": "57/80",
+      "h1_bar": "3/4",
+      "h1_correct": 114,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 23 H1 FAILED: accuracy 57/80 (114 of 160 traces); concentration-reference accuracy (in-sample) 19/40; persistence-reference accuracy (in-sample) 5/8; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "2291/4800",
+        "shared": "2273/4800"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "3/800",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "17/40",
+          "correct": 34,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "1/1",
+          "correct": 80,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "5/8",
+      "persistence_reference_correct": 100,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 24,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "11/20",
+      "concentration_reference_correct": 88,
+      "h1_accuracy": "107/160",
+      "h1_bar": "3/4",
+      "h1_correct": 107,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 24 H1 FAILED: accuracy 107/160 (107 of 160 traces); concentration-reference accuracy (in-sample) 11/20; persistence-reference accuracy (in-sample) 101/160; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "4649/9600",
+        "shared": "4537/9600"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "7/600",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "27/80",
+          "correct": 27,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "1/1",
+          "correct": 80,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "101/160",
+      "persistence_reference_correct": 101,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 25,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "21/40",
+      "concentration_reference_correct": 84,
+      "h1_accuracy": "111/160",
+      "h1_bar": "3/4",
+      "h1_correct": 111,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 25 H1 FAILED: accuracy 111/160 (111 of 160 traces); concentration-reference accuracy (in-sample) 21/40; persistence-reference accuracy (in-sample) 19/32; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "4559/9600",
+        "shared": "911/1920"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "1/2400",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "7/16",
+          "correct": 35,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "19/20",
+          "correct": 76,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "19/32",
+      "persistence_reference_correct": 95,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 26,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "83/160",
+      "concentration_reference_correct": 83,
+      "h1_accuracy": "29/40",
+      "h1_bar": "3/4",
+      "h1_correct": 116,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 26 H1 FAILED: accuracy 29/40 (116 of 160 traces); concentration-reference accuracy (in-sample) 83/160; persistence-reference accuracy (in-sample) 11/20; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "2317/4800",
+        "shared": "377/800"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "11/960",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "39/80",
+          "correct": 39,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "77/80",
+          "correct": 77,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "11/20",
+      "persistence_reference_correct": 88,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 27,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "17/32",
+      "concentration_reference_correct": 85,
+      "h1_accuracy": "113/160",
+      "h1_bar": "3/4",
+      "h1_correct": 113,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 27 H1 FAILED: accuracy 113/160 (113 of 160 traces); concentration-reference accuracy (in-sample) 17/32; persistence-reference accuracy (in-sample) 97/160; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "1529/3200",
+        "shared": "4531/9600"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "7/1200",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "9/20",
+          "correct": 36,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "77/80",
+          "correct": 77,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "97/160",
+      "persistence_reference_correct": 97,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 28,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "71/160",
+      "concentration_reference_correct": 71,
+      "h1_accuracy": "117/160",
+      "h1_bar": "3/4",
+      "h1_correct": 117,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 28 H1 FAILED: accuracy 117/160 (117 of 160 traces); concentration-reference accuracy (in-sample) 71/160; persistence-reference accuracy (in-sample) 9/16; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "1503/3200",
+        "shared": "4607/9600"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "-49/4800",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "1/2",
+          "correct": 40,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "77/80",
+          "correct": 77,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "9/16",
+      "persistence_reference_correct": 90,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 29,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "9/16",
+      "concentration_reference_correct": 90,
+      "h1_accuracy": "23/32",
+      "h1_bar": "3/4",
+      "h1_correct": 115,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 29 H1 FAILED: accuracy 23/32 (115 of 160 traces); concentration-reference accuracy (in-sample) 9/16; persistence-reference accuracy (in-sample) 5/8; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "4529/9600",
+        "shared": "1499/3200"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "1/300",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "37/80",
+          "correct": 37,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "39/40",
+          "correct": 78,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "5/8",
+      "persistence_reference_correct": 100,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 30,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "81/160",
+      "concentration_reference_correct": 81,
+      "h1_accuracy": "61/80",
+      "h1_bar": "3/4",
+      "h1_correct": 122,
+      "h1_outcome": "HELD",
+      "line": "calibration batch 30 H1 HELD: accuracy 61/80 (122 of 160 traces); concentration-reference accuracy (in-sample) 81/160; persistence-reference accuracy (in-sample) 11/20; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "4547/9600",
+        "shared": "2279/4800"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "-11/9600",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "43/80",
+          "correct": 43,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "79/80",
+          "correct": 79,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "11/20",
+      "persistence_reference_correct": 88,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 31,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "91/160",
+      "concentration_reference_correct": 91,
+      "h1_accuracy": "11/16",
+      "h1_bar": "3/4",
+      "h1_correct": 110,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 31 H1 FAILED: accuracy 11/16 (110 of 160 traces); concentration-reference accuracy (in-sample) 91/160; persistence-reference accuracy (in-sample) 91/160; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "2279/4800",
+        "shared": "59/128"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "133/9600",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "3/8",
+          "correct": 30,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "1/1",
+          "correct": 80,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "91/160",
+      "persistence_reference_correct": 91,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 32,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "21/40",
+      "concentration_reference_correct": 84,
+      "h1_accuracy": "59/80",
+      "h1_bar": "3/4",
+      "h1_correct": 118,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 32 H1 FAILED: accuracy 59/80 (118 of 160 traces); concentration-reference accuracy (in-sample) 21/40; persistence-reference accuracy (in-sample) 23/40; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "151/320",
+        "shared": "1527/3200"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "-17/3200",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "39/80",
+          "correct": 39,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "79/80",
+          "correct": 79,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "23/40",
+      "persistence_reference_correct": 92,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 33,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "19/40",
+      "concentration_reference_correct": 76,
+      "h1_accuracy": "59/80",
+      "h1_bar": "3/4",
+      "h1_correct": 118,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 33 H1 FAILED: accuracy 59/80 (118 of 160 traces); concentration-reference accuracy (in-sample) 19/40; persistence-reference accuracy (in-sample) 11/20; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "2219/4800",
+        "shared": "4459/9600"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "-7/3200",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "39/80",
+          "correct": 39,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "79/80",
+          "correct": 79,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "11/20",
+      "persistence_reference_correct": 88,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 34,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "17/32",
+      "concentration_reference_correct": 85,
+      "h1_accuracy": "7/10",
+      "h1_bar": "3/4",
+      "h1_correct": 112,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 34 H1 FAILED: accuracy 7/10 (112 of 160 traces); concentration-reference accuracy (in-sample) 17/32; persistence-reference accuracy (in-sample) 97/160; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "1183/2400",
+        "shared": "463/960"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "17/1600",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "9/20",
+          "correct": 36,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "19/20",
+          "correct": 76,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "97/160",
+      "persistence_reference_correct": 97,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 35,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "17/32",
+      "concentration_reference_correct": 85,
+      "h1_accuracy": "117/160",
+      "h1_bar": "3/4",
+      "h1_correct": 117,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 35 H1 FAILED: accuracy 117/160 (117 of 160 traces); concentration-reference accuracy (in-sample) 17/32; persistence-reference accuracy (in-sample) 13/20; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "4549/9600",
+        "shared": "4511/9600"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "19/4800",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "39/80",
+          "correct": 39,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "39/40",
+          "correct": 78,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "13/20",
+      "persistence_reference_correct": 104,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 36,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "81/160",
+      "concentration_reference_correct": 81,
+      "h1_accuracy": "63/80",
+      "h1_bar": "3/4",
+      "h1_correct": 126,
+      "h1_outcome": "HELD",
+      "line": "calibration batch 36 H1 HELD: accuracy 63/80 (126 of 160 traces); concentration-reference accuracy (in-sample) 81/160; persistence-reference accuracy (in-sample) 91/160; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "1519/3200",
+        "shared": "749/1600"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "21/3200",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "3/5",
+          "correct": 48,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "39/40",
+          "correct": 78,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "91/160",
+      "persistence_reference_correct": 91,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 37,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "81/160",
+      "concentration_reference_correct": 81,
+      "h1_accuracy": "23/32",
+      "h1_bar": "3/4",
+      "h1_correct": 115,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 37 H1 FAILED: accuracy 23/32 (115 of 160 traces); concentration-reference accuracy (in-sample) 81/160; persistence-reference accuracy (in-sample) 91/160; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "4553/9600",
+        "shared": "2281/4800"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "-3/3200",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "9/20",
+          "correct": 36,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "79/80",
+          "correct": 79,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "91/160",
+      "persistence_reference_correct": 91,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 38,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "21/40",
+      "concentration_reference_correct": 84,
+      "h1_accuracy": "61/80",
+      "h1_bar": "3/4",
+      "h1_correct": 122,
+      "h1_outcome": "HELD",
+      "line": "calibration batch 38 H1 HELD: accuracy 61/80 (122 of 160 traces); concentration-reference accuracy (in-sample) 21/40; persistence-reference accuracy (in-sample) 97/160; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "4531/9600",
+        "shared": "1503/3200"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "11/4800",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "21/40",
+          "correct": 42,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "1/1",
+          "correct": 80,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "97/160",
+      "persistence_reference_correct": 97,
+      "reference_accuracies_in_sample": true
+    },
+    {
+      "batch": 39,
+      "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "concentration_reference_accuracy": "41/80",
+      "concentration_reference_correct": 82,
+      "h1_accuracy": "7/10",
+      "h1_bar": "3/4",
+      "h1_correct": 112,
+      "h1_outcome": "FAILED",
+      "line": "calibration batch 39 H1 FAILED: accuracy 7/10 (112 of 160 traces); concentration-reference accuracy (in-sample) 41/80; persistence-reference accuracy (in-sample) 49/80; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+      "mean_concentration": {
+        "coupling": "1141/2400",
+        "shared": "1511/3200"
+      },
+      "n_traces": 160,
+      "paired_difference_coupling_minus_preference": "31/9600",
+      "per_arm": {
+        "coupling": {
+          "accuracy": "33/80",
+          "correct": 33,
+          "n": 80
+        },
+        "shared": {
+          "accuracy": "79/80",
+          "correct": 79,
+          "n": 80
+        }
+      },
+      "persistence_reference_accuracy": "49/80",
+      "persistence_reference_correct": 98,
+      "reference_accuracies_in_sample": true
+    }
+  ],
+  "experiment": "mb-firefly-timing-sync",
+  "frozen_concentration": {
+    "direction_preference_if": "<",
+    "threshold": "19/40"
+  },
+  "frozen_persistence": {
+    "direction_preference_if": "<",
+    "threshold": "18/19"
+  },
+  "kind": "calibration",
+  "mean_batch_accuracy": "1143/1600",
+  "n_batches": 40,
+  "pooled": {
+    "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+    "concentration_reference_accuracy": "671/1280",
+    "concentration_reference_correct": 3355,
+    "h1_accuracy": "1143/1600",
+    "h1_bar": "3/4",
+    "h1_correct": 4572,
+    "h1_outcome": "FAILED",
+    "mean_concentration": {
+      "coupling": "60941/128000",
+      "shared": "12067/25600"
+    },
+    "n_traces": 6400,
+    "paired_difference_coupling_minus_preference": "303/64000",
+    "per_arm": {
+      "coupling": {
+        "accuracy": "179/400",
+        "correct": 1432,
+        "n": 3200
+      },
+      "shared": {
+        "accuracy": "157/160",
+        "correct": 3140,
+        "n": 3200
+      }
+    },
+    "persistence_reference_accuracy": "1901/3200",
+    "persistence_reference_correct": 3802,
+    "reference_accuracies_in_sample": true
+  },
+  "prior_held_batches": 5,
+  "prior_held_rate": "1/8",
+  "prior_rate_line": "Prior HELD rate on calibration batches: 5 of 40 (1/8); mean batch accuracy 1143/1600; pooled accuracy 1143/1600 (4572 of 6400 traces); concentration-reference accuracy (in-sample) 671/1280; persistence-reference accuracy (in-sample) 1901/3200; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+  "refit_concentration": {
+    "correct": 3355,
+    "direction_preference_if": "<",
+    "n": 6400,
+    "threshold": "19/40"
+  },
+  "refit_matches_frozen": true,
+  "refit_persistence": {
+    "correct": 3802,
+    "direction_preference_if": "<",
+    "n": 6400,
+    "threshold": "18/19"
+  }
+}

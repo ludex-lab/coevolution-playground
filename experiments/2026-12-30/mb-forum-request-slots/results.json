@@ -1,0 +1,97 @@
+{
+  "agents_per_seed": 8,
+  "arms": {
+    "no-repeat": {
+      "complete_agents": 479,
+      "fraction": "479/800",
+      "total_agents": 800
+    },
+    "random": {
+      "complete_agents": 293,
+      "fraction": "293/800",
+      "total_agents": 800
+    },
+    "random-2": {
+      "complete_agents": 152,
+      "fraction": "19/100",
+      "total_agents": 800
+    },
+    "random-copy": {
+      "complete_agents": 293,
+      "fraction": "293/800",
+      "total_agents": 800
+    },
+    "request": {
+      "complete_agents": 445,
+      "fraction": "89/160",
+      "total_agents": 800
+    }
+  },
+  "controls_note": "no-repeat, random-2 and random-copy are controls, not hypotheses.",
+  "differences": {
+    "request_minus_no_repeat": "-17/400",
+    "request_minus_random": "19/100",
+    "request_minus_random_2": "293/800"
+  },
+  "experiment": "mb-forum-request-slots",
+  "h1": {
+    "caveat": "beating random broadcast does not show that requests themselves add value.",
+    "hypothesis": "H1",
+    "outcome": "FAILED",
+    "request_minus_no_repeat": "-17/400",
+    "request_minus_random": "19/100",
+    "rule": "request - random >= 1/5"
+  },
+  "locked_seeds": 100,
+  "paper": "arXiv 2612.45269",
+  "prior": {
+    "audit": {
+      "batches": 40,
+      "caveat": "beating random broadcast does not show that requests themselves add value.",
+      "extreme": false,
+      "mean_request_minus_no_repeat": "-1211/32000",
+      "mean_request_minus_random": "41/200",
+      "meeting_count": 21,
+      "per_batch_count": 100,
+      "prior_held_rate": "21/40"
+    },
+    "calibration": {
+      "batches": 40,
+      "caveat": "beating random broadcast does not show that requests themselves add value.",
+      "extreme": false,
+      "mean_request_minus_no_repeat": "-633/16000",
+      "mean_request_minus_random": "3307/16000",
+      "meeting_count": 23,
+      "per_batch_count": 100,
+      "prior_held_rate": "23/40"
+    }
+  },
+  "sanity": {
+    "deterministic_replay": {
+      "mismatches": 0,
+      "ok": true,
+      "runs_compared": 500
+    },
+    "identical_start": {
+      "mismatches": 0,
+      "ok": true
+    },
+    "no_fact_lost": {
+      "ok": true,
+      "violations": 0
+    },
+    "random_copy_difference": {
+      "ok": true,
+      "random_copy_minus_random": "0/1"
+    },
+    "slot_capacity": {
+      "max_fact_posts_in_request_round": 2,
+      "max_slots_in_a_round": 3,
+      "ok": true,
+      "request_rounds_over_2_fact_posts": 0,
+      "rounds_observed": 8000,
+      "rounds_over_3_slots": 0
+    }
+  },
+  "total_agents": 800
+}

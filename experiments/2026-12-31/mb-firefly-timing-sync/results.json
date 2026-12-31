@@ -1,0 +1,55 @@
+{
+  "experiment": "mb-firefly-timing-sync",
+  "h1": {
+    "caveat": "caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents.",
+    "concentration_reference_accuracy": "83/160",
+    "concentration_reference_correct": 83,
+    "h1_accuracy": "29/40",
+    "h1_bar": "3/4",
+    "h1_correct": 116,
+    "h1_outcome": "FAILED",
+    "mean_concentration": {
+      "coupling": "4561/9600",
+      "shared": "899/1920"
+    },
+    "n_traces": 160,
+    "paired_difference_coupling_minus_preference": "11/1600",
+    "per_arm": {
+      "coupling": {
+        "accuracy": "19/40",
+        "correct": 38,
+        "n": 80
+      },
+      "shared": {
+        "accuracy": "39/40",
+        "correct": 78,
+        "n": 80
+      }
+    },
+    "persistence_reference_accuracy": "19/32",
+    "persistence_reference_correct": 95,
+    "reference_accuracies_in_sample": false
+  },
+  "references": {
+    "chance": "1/2",
+    "concentration": {
+      "direction_preference_if": "<",
+      "threshold": "19/40"
+    },
+    "persistence": {
+      "direction_preference_if": "<",
+      "threshold": "18/19"
+    }
+  },
+  "sanity": {
+    "choices_in_range_with_shape": true,
+    "classifier_reads_choices_only": true,
+    "deterministic_replay": true,
+    "duplicate_trace_same_label": true,
+    "hand_made_eight_of_ten": true,
+    "hand_made_seven_of_ten": true,
+    "rule_at_three_quarters": true,
+    "rule_just_below_three_quarters": true
+  },
+  "seed_count": 80
+}

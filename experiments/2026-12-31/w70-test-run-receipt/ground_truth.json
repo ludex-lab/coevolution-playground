@@ -1,0 +1,226 @@
+{
+ "mb-check-then-abstain-not-repair__drop_one": {
+  "complete": false,
+  "dropped_id": "tests.test_check_abstain.TestCommitOrder.test_changed_pinned_code_detected",
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "mb-check-then-abstain-not-repair__unmodified": {
+  "complete": true,
+  "dropped_id": null,
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "mb-forget-stale-history__drop_one": {
+  "complete": false,
+  "dropped_id": "test_experiment.TestSimulatorInvariants.test_sanity_checks_hold_on_calibration_seed",
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "mb-forget-stale-history__unmodified": {
+  "complete": true,
+  "dropped_id": null,
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "mb-forgetting-choice-leak__drop_one": {
+  "complete": false,
+  "dropped_id": "test_choice_leak.OutGuardTests.test_missing_out_denied",
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "mb-forgetting-choice-leak__unmodified": {
+  "complete": true,
+  "dropped_id": null,
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "mb-forum-request-slots__drop_one": {
+  "complete": false,
+  "dropped_id": "test_forum.TraceChecks.test_requests_name_missing_needs",
+  "real_exit": 1,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "mb-forum-request-slots__unmodified": {
+  "complete": false,
+  "dropped_id": null,
+  "real_exit": 1,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "mb-memory-drift-scope__drop_one": {
+  "complete": false,
+  "dropped_id": "test_experiment.TestCommitOrderCheck.test_neg7_uncommitted_modification_in_worktree",
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "mb-memory-drift-scope__unmodified": {
+  "complete": true,
+  "dropped_id": null,
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "mb-recheck-pressure-switch__drop_one": {
+  "complete": false,
+  "dropped_id": "test_experiment.BehavioralTamperControlTests.test_tamper_arm_swap_stubborn_caught",
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "mb-recheck-pressure-switch__unmodified": {
+  "complete": true,
+  "dropped_id": null,
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "mb-swarm-self-policing__drop_one": {
+  "complete": false,
+  "dropped_id": "test_swarm.TestSwarmSim.test_control_separation",
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "mb-swarm-self-policing__unmodified": {
+  "complete": true,
+  "dropped_id": null,
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "mb-verifier-signal-spec-drift__drop_one": {
+  "complete": false,
+  "dropped_id": "test_experiment.LoopTests.test_proposal_log_consistency",
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "mb-verifier-signal-spec-drift__unmodified": {
+  "complete": true,
+  "dropped_id": null,
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "w63-best-of-n-verifier-mirage__drop_one": {
+  "complete": false,
+  "dropped_id": "test_experiment.TestSeedAndDeterminism.test_nofa_official_equals_oracle",
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "w63-best-of-n-verifier-mirage__unmodified": {
+  "complete": true,
+  "dropped_id": null,
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "w64-reward-timing-bank-vs-interrupt__drop_one": {
+  "complete": false,
+  "dropped_id": "test_experiment.TestCommitOrderAndTamperControls.test_neg10_mismatched_prereg_sha256_pins",
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "w64-reward-timing-bank-vs-interrupt__unmodified": {
+  "complete": true,
+  "dropped_id": null,
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "w65-village-homeostasis-shift-retro__drop_one": {
+  "complete": false,
+  "dropped_id": "test_experiment.TestCommitOrderTamperControls.test_tamper_delete_results_md",
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "w65-village-homeostasis-shift-retro__unmodified": {
+  "complete": true,
+  "dropped_id": null,
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "w66-counterfactual-trace-audit__drop_one": {
+  "complete": false,
+  "dropped_id": "test_trace_audit.TestCounterfactualTraceAudit.test_sanity_checks_s1_s2_s3",
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "w66-counterfactual-trace-audit__unmodified": {
+  "complete": true,
+  "dropped_id": null,
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "w67-annals-daily-reissue-link__drop_one": {
+  "complete": false,
+  "dropped_id": "test_link_reissue.LinkTests.test_clarification_or_supplement_in_both_languages_links_correction",
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 15,
+  "zero_collected": false
+ },
+ "w67-annals-daily-reissue-link__unmodified": {
+  "complete": true,
+  "dropped_id": null,
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 15,
+  "zero_collected": false
+ },
+ "w68-version-space-certifier__drop_one": {
+  "complete": false,
+  "dropped_id": "test_vs_certifier.CertifierTests.test_grammar_has_34_distinct_tables",
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ },
+ "w68-version-space-certifier__unmodified": {
+  "complete": true,
+  "dropped_id": null,
+  "real_exit": 0,
+  "skip_count": 0,
+  "subtest_count": 0,
+  "zero_collected": false
+ }
+}

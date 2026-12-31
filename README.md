@@ -22,10 +22,13 @@ experiments/
 
 원본 루트 README는 [`experiments/SOURCE_README.md`](experiments/SOURCE_README.md)에 있습니다.
 
-## 실험 인덱스 (223개)
+## 실험 인덱스 (226개)
 
 | Date | Folder | Summary |
 |------|--------|---------|
+| 2026-12-31 | [`w70-test-run-receipt`](experiments/2026-12-31/w70-test-run-receipt/) | H1 HELD (0/13 incomplete ACCEPT on the 12 unseen folders, decision; 0/15 on all 14, reference; near-forced on form b); H2 HELD (11/11 complete ACCEPT on the 12 unseen folders, decision; 13/13 on all 14, reference); exit_base GREEN on incomplete/complete runs: 12 folders 12/13 and 11/11, 14 folders 14/15 and 13/13; nofail_base GREEN on incomplete/complete runs: 12 folders 11/13 and 11/11, 14 folders 13/15 and 13/13; skips=0, subTests=0, zero_collected=0 (12 folders). |
+| 2026-12-31 | [`mb-firefly-timing-sync`](experiments/2026-12-31/mb-firefly-timing-sync/) | H1 FAILED: accuracy 29/40 (116 of 160 traces); concentration-reference accuracy 83/160; persistence-reference accuracy 19/32; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents. |
+| 2026-12-30 | [`mb-forum-request-slots`](experiments/2026-12-30/mb-forum-request-slots/) | H1 FAILED: request - random = 19/100 (bar 1/5); request - no-repeat = -17/400; beating random broadcast does not show that requests themselves add value. |
 | 2026-12-29 | [`mb-forgetting-choice-leak`](experiments/2026-12-29/mb-forgetting-choice-leak/) | Locked seed: retain 3151/12000, delete 1381/3000, seed-repeat 3151/12000, fresh 979/1000; delete-retain 791/4000 so H1 (delete-retain >= 1/5) FAILED; seed-repeat-retain 0/1 so H2 (seed-repeat <= retain + 1/50) HELD, structurally certain under the always-listed rule. |
 | 2026-12-29 | [`w68-version-space-certifier`](experiments/2026-12-29/w68-version-space-certifier/) | Locked seed `164909686` (out, k=4, 900 tasks): H1 correct share among certified 2803/4666 >= 3/5 HELD; H2 gap 460580392/5354200005 < 1/10 FAILED |
 | 2026-12-28 | [`mb-swarm-self-policing`](experiments/2026-12-28/mb-swarm-self-policing/) | Locked seed `1736526903` (40 rounds): S1–S4 HELD; H1 FAILED (mixed `111` cut `28871/159831` vs `> 1/5`, `208/413` to `125/387`); H2 FAILED (non-reporting `111` fired `1/10` vs `< 1/10`, removing `0` vs `5` exploits in random control). |
@@ -270,10 +273,13 @@ This repository is a **read-only daily mirror** of merged experiments from the *
 
 See the Korean section above; structure is the same.
 
-## Experiment index (223 entries)
+## Experiment index (226 entries)
 
 | Date | Folder | Summary |
 |------|--------|---------|
+| 2026-12-31 | [`w70-test-run-receipt`](experiments/2026-12-31/w70-test-run-receipt/) | H1 HELD (0/13 incomplete ACCEPT on the 12 unseen folders, decision; 0/15 on all 14, reference; near-forced on form b); H2 HELD (11/11 complete ACCEPT on the 12 unseen folders, decision; 13/13 on all 14, reference); exit_base GREEN on incomplete/complete runs: 12 folders 12/13 and 11/11, 14 folders 14/15 and 13/13; nofail_base GREEN on incomplete/complete runs: 12 folders 11/13 and 11/11, 14 folders 13/15 and 13/13; skips=0, subTests=0, zero_collected=0 (12 folders). |
+| 2026-12-31 | [`mb-firefly-timing-sync`](experiments/2026-12-31/mb-firefly-timing-sync/) | H1 FAILED: accuracy 29/40 (116 of 160 traces); concentration-reference accuracy 83/160; persistence-reference accuracy 19/32; caveat: this holds only for these two hand-written rules at matched concentration and does not show how to tell copying from shared preference in real agents. |
+| 2026-12-30 | [`mb-forum-request-slots`](experiments/2026-12-30/mb-forum-request-slots/) | H1 FAILED: request - random = 19/100 (bar 1/5); request - no-repeat = -17/400; beating random broadcast does not show that requests themselves add value. |
 | 2026-12-29 | [`mb-forgetting-choice-leak`](experiments/2026-12-29/mb-forgetting-choice-leak/) | Locked seed: retain 3151/12000, delete 1381/3000, seed-repeat 3151/12000, fresh 979/1000; delete-retain 791/4000 so H1 (delete-retain >= 1/5) FAILED; seed-repeat-retain 0/1 so H2 (seed-repeat <= retain + 1/50) HELD, structurally certain under the always-listed rule. |
 | 2026-12-29 | [`w68-version-space-certifier`](experiments/2026-12-29/w68-version-space-certifier/) | Locked seed `164909686` (out, k=4, 900 tasks): H1 correct share among certified 2803/4666 >= 3/5 HELD; H2 gap 460580392/5354200005 < 1/10 FAILED |
 | 2026-12-28 | [`mb-swarm-self-policing`](experiments/2026-12-28/mb-swarm-self-policing/) | Locked seed `1736526903` (40 rounds): S1–S4 HELD; H1 FAILED (mixed `111` cut `28871/159831` vs `> 1/5`, `208/413` to `125/387`); H2 FAILED (non-reporting `111` fired `1/10` vs `< 1/10`, removing `0` vs `5` exploits in random control). |
