@@ -1,0 +1,34 @@
+# Hand labels by R of hypothesis outcomes stated in each day-README result cell (table rows, 2026-12-15..2027-01-01).
+# Written before outcome_retro.py existed. Format: day slug | LABEL=VERDICT ... | row-level caveat flags
+# Scope rule: count an outcome the row states for a hypothesis label H<n>[letter] or M<n>, including earlier versions,
+# sensitivity runs and earlier runs of the same wave, each tagged. Do not count S<n> sanity checks, P(H1 HELD) probability
+# phrases, or bare HELD/FAILED/UNDECIDABLE lists. Ranges H1-H4 HELD expand to each label.
+# Caveat flags: construction (by construction / structurally certain / predetermined / near-guaranteed / near-forced),
+# sanity (sanity check), reported_only.
+2026-12-15 mb-debate-free-rider-deposit | - |
+2026-12-15 w57-batang-intervention-predictions | - |
+2026-12-15 w58-rulebook-growth-pruning | H3=FAILED |
+2026-12-16 mb-instruction-drift | - | construction
+2026-12-16 w59-anchor-shift-per-caretaker | H1=HELD(main) H1=FAILED(sensitivity) |
+2026-12-17 mb-placebo-paired-influence | H1=HELD H2=HELD | sanity
+2026-12-17 w60-prereg-informativeness-gate | H1=FAILED(earlier) |
+2026-12-18 mb-indexical-memory-merges | M1=HELD H1=HELD H2=FAILED | sanity construction
+2026-12-19 mb-redacted-recipient-audit | H1=HELD H2=HELD H3=HELD H4=HELD H5=FAILED | construction sanity
+2026-12-23 mb-check-then-abstain-not-repair | H1=HELD H2=FAILED H3=FAILED H4=HELD H5=HELD | sanity
+2026-12-23 w62-empty-handoff-open-items | H1=HELD H2=FAILED H3=HELD H4=HELD |
+2026-12-24 mb-verifier-signal-spec-drift | H1=HELD H2=HELD H3=HELD H4=HELD(v1) H0=FAILED H1=FAILED H2=FAILED H3=FAILED(v2) H0=HELD H1=HELD H2=FAILED H3=HELD(v3) |
+2026-12-24 w63-best-of-n-verifier-mirage | H1=HELD H2=FAILED H3=HELD H4=FAILED H5=HELD | reported_only
+2026-12-25 mb-memory-drift-scope | H1=FAILED H2=FAILED H3=FAILED |
+2026-12-25 w64-reward-timing-bank-vs-interrupt | H1=HELD H2=FAILED H3=HELD |
+2026-12-26 mb-recheck-pressure-switch | H1=HELD H2=FAILED H3=FAILED |
+2026-12-26 w65-village-homeostasis-shift-retro | H1=HELD H2=FAILED H3=FAILED |
+2026-12-27 mb-forget-stale-history | H1=FAILED H2=FAILED H3=HELD |
+2026-12-27 w66-counterfactual-trace-audit | H1=HELD H2=FAILED H3=HELD |
+2026-12-28 mb-swarm-self-policing | H1=FAILED H2=FAILED |
+2026-12-28 w67-annals-daily-reissue-link | - |
+2026-12-29 mb-forgetting-choice-leak | H1=FAILED H2=HELD | construction
+2026-12-29 w68-version-space-certifier | H1=HELD H2=FAILED |
+2026-12-30 mb-forum-request-slots | H1=FAILED |
+2026-12-31 mb-firefly-timing-sync | H1=FAILED |
+2026-12-31 w70-test-run-receipt | H1=HELD H2=HELD | construction
+2027-01-01 mb-finish-vs-timed-restart | H1=HELD |

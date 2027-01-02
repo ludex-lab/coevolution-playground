@@ -1,0 +1,36 @@
+Scope: every table row in raw/day-readmes from 2026-12-15 to 2027-01-01 (27 rows).
+Rule used: multiset of (label, HELD|FAILED) for H-labels and M-labels stated as outcomes in the result cell.
+Excluded: S-labels; probability phrases such as P(H1 HELD | ...); vocabulary mentions such as "judged HELD/FAILED/UNDECIDABLE"; non-H decisions such as "FIX 5 decision rule HELD".
+Included: earlier versions (v1, v2, v3), sensitivity runs, earlier reported runs, ranges H1-H4 expanded, verdicts written after the clause, backticked labels.
+Format: date | slug | outcomes | caveats noted
+
+2026-12-15 | mb-debate-free-rider-deposit | (none) |
+2026-12-15 | w57-batang-intervention-predictions | (none; "judged HELD/FAILED/UNDECIDABLE" is vocabulary) |
+2026-12-15 | w58-rulebook-growth-pruning | H3 FAILED |
+2026-12-16 | mb-instruction-drift | (none; hypothesis 'supported') | construction
+2026-12-16 | w59-anchor-shift-per-caretaker | H1 HELD (main), H1 FAILED (sensitivity) |
+2026-12-17 | mb-placebo-paired-influence | H1 HELD, H2 HELD | sanity (H1); P(H1 HELD | ...) masked
+2026-12-17 | w60-prereg-informativeness-gate | H1 FAILED (earlier W60 H1, reported) | P(H1 HELD | working) masked
+2026-12-18 | mb-indexical-memory-merges | M1 HELD, H1 HELD, H2 FAILED | sanity (M1), construction (H1)
+2026-12-19 | mb-redacted-recipient-audit | H1 HELD, H2 HELD, H3 HELD, H4 HELD, H5 FAILED | construction (H3), sanity (H4)
+2026-12-23 | mb-check-then-abstain-not-repair | H1 HELD, H2 FAILED, H3 FAILED, H4 HELD, H5 HELD | sanity (H4, H5)
+2026-12-23 | w62-empty-handoff-open-items | H1 HELD, H2 FAILED, H3 HELD, H4 HELD |
+2026-12-24 | mb-verifier-signal-spec-drift | v1: H1 HELD, H2 HELD, H3 HELD, H4 HELD; v2: H0 FAILED, H1 FAILED, H2 FAILED, H3 FAILED; v3: H0 HELD, H1 HELD, H2 FAILED, H3 HELD | sanity (S only)
+2026-12-24 | w63-best-of-n-verifier-mirage | H1 HELD, H2 FAILED, H3 HELD, H4 FAILED, H5 HELD | reported only (H5)
+2026-12-25 | mb-memory-drift-scope | H1 FAILED, H2 FAILED, H3 FAILED |
+2026-12-25 | w64-reward-timing-bank-vs-interrupt | H1 HELD, H2 FAILED, H3 HELD |
+2026-12-26 | mb-recheck-pressure-switch | H1 HELD, H2 FAILED, H3 FAILED |
+2026-12-26 | w65-village-homeostasis-shift-retro | H1 HELD, H2 FAILED, H3 FAILED |
+2026-12-27 | mb-forget-stale-history | H1 FAILED, H2 FAILED, H3 HELD |
+2026-12-27 | w66-counterfactual-trace-audit | H1 HELD, H2 FAILED, H3 HELD |
+2026-12-28 | mb-swarm-self-policing | H1 FAILED, H2 FAILED |
+2026-12-28 | w67-annals-daily-reissue-link | (none) |
+2026-12-29 | mb-forgetting-choice-leak | H1 FAILED, H2 HELD | structurally certain (H2)
+2026-12-29 | w68-version-space-certifier | H1 HELD, H2 FAILED |
+2026-12-30 | mb-forum-request-slots | H1 FAILED |
+2026-12-31 | mb-firefly-timing-sync | H1 FAILED |
+2026-12-31 | w70-test-run-receipt | H1 HELD, H2 HELD | near-forced (H1)
+2027-01-01 | mb-finish-vs-timed-restart | H1 HELD |
+
+Notes: no row in this range says SILENCE, REVISE or INCOMPLETE as a row outcome. 12-31 w70 mentions "incomplete ACCEPT" as a measured case, not a row status.
+Uncertain calls flagged for later comparison: 12-17 w60 earlier H1 FAILED; 12-16 w59 sensitivity H1 FAILED; 12-24 v1/v2 ranges; M1 on 12-18.

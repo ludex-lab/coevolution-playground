@@ -1,0 +1,16 @@
+Pinned label inputs for the retro list.
+
+The day READMEs are not shipped. They are read from the repo by relative path
+experiments/YYYY-MM-DD/README.md at pinned commit
+d14c9e353275bf17a1455c172ca2d0ac9666a5ca. Their git blob SHAs are recorded in
+results.json plus RESULTS.md.
+
+digest sha256 for data/r-labels.txt (R's gold-labels.txt, copied verbatim):
+83f5890843e899d51d097f68a8d05e3655639380c1d9e8aa06e3f1bdd673a24d  r-labels.txt
+
+data/reviewer-labels.txt is a line excerpt of the reviewer's primary label file.
+reviewer primary label file sha256:
+112111f8617b21dc901f304f9f79c1ee3515065bad5123676aa099b8c7d1fa9e
+excerpt sha256:
+2eb5683b9d728c57bb5ab079bd9fd28e281f6709011ded12f22f5c71ef4280fd  reviewer-labels.txt
+excerpt = original minus its first line (a one-line provenance header), dropped only for the word scan; the label content is unchanged.

@@ -1,0 +1,1556 @@
+{
+  "experiment": "w72-hypothesis-outcome-retro",
+  "kind": "retro list from a small utility, not a confirmed finding",
+  "commit1": "43572a55a8c8ca27ac9fcbf32c4f14c936130f76",
+  "ls_remote": "43572a55a8c8ca27ac9fcbf32c4f14c936130f76\trefs/heads/2027-01-02/w72-hypothesis-outcome-retro",
+  "ls_remote_check": "one-line format <40 hex><TAB>refs/heads/<branch>, with the sha equal to commit1; the remote was not queried by this program",
+  "expected_branch": "2027-01-02/w72-hypothesis-outcome-retro",
+  "retention_rule": "held-out retro mismatches = 0 AND strictly fewer held-out retro mismatches than naive, evaluated on the 27-row held-out split against R labels and against reviewer labels; met only if it holds against both",
+  "pinned_commit": "d14c9e353275bf17a1455c172ca2d0ac9666a5ca",
+  "day_readme_blobs": [
+    {
+      "day": "2026-12-15",
+      "path": "experiments/2026-12-15/README.md",
+      "git_blob": "7d8a0512a55fc7d4e5ef4d56f7f7d82677a0d854"
+    },
+    {
+      "day": "2026-12-16",
+      "path": "experiments/2026-12-16/README.md",
+      "git_blob": "ba5da55d52f00ee89887b782afd7e83a8e44b59c"
+    },
+    {
+      "day": "2026-12-17",
+      "path": "experiments/2026-12-17/README.md",
+      "git_blob": "6aa84031f792501aa352541986ac5f22888702dd"
+    },
+    {
+      "day": "2026-12-18",
+      "path": "experiments/2026-12-18/README.md",
+      "git_blob": "ce4d171bb17ea7c60e734e6b67b9677c2e9ddccc"
+    },
+    {
+      "day": "2026-12-19",
+      "path": "experiments/2026-12-19/README.md",
+      "git_blob": "b6dc8013f2f58870bbc0450b15bb90e7a76ca24a"
+    },
+    {
+      "day": "2026-12-23",
+      "path": "experiments/2026-12-23/README.md",
+      "git_blob": "b96ed58149177fa3cd5893fab5fb12ffb69f1e85"
+    },
+    {
+      "day": "2026-12-24",
+      "path": "experiments/2026-12-24/README.md",
+      "git_blob": "b877bfe24a207654139edb88daca603312104910"
+    },
+    {
+      "day": "2026-12-25",
+      "path": "experiments/2026-12-25/README.md",
+      "git_blob": "326a767a6eed3a60422649c7d2cd14a2c3a4444d"
+    },
+    {
+      "day": "2026-12-26",
+      "path": "experiments/2026-12-26/README.md",
+      "git_blob": "956c91d1ab691aac65bd224b2b687bdcf3ba4e79"
+    },
+    {
+      "day": "2026-12-27",
+      "path": "experiments/2026-12-27/README.md",
+      "git_blob": "b842ee24d0f8819351175fca61506cc7ff423ec0"
+    },
+    {
+      "day": "2026-12-28",
+      "path": "experiments/2026-12-28/README.md",
+      "git_blob": "586bf3e5b113e7e8002b008c3e4bef45d065854f"
+    },
+    {
+      "day": "2026-12-29",
+      "path": "experiments/2026-12-29/README.md",
+      "git_blob": "24a99a9d93169f1e871f8ea5a49e0708f5bff931"
+    },
+    {
+      "day": "2026-12-30",
+      "path": "experiments/2026-12-30/README.md",
+      "git_blob": "c96592c98478fed6b1019c0ce8755e947cb0be83"
+    },
+    {
+      "day": "2026-12-31",
+      "path": "experiments/2026-12-31/README.md",
+      "git_blob": "57e032ba57ab63a2efd11912f627fdff7dc60c02"
+    },
+    {
+      "day": "2027-01-01",
+      "path": "experiments/2027-01-01/README.md",
+      "git_blob": "d40afb5b7720b3bfebac133d71ca3b4a1edbd275"
+    }
+  ],
+  "label_files": {
+    "r_labels_sha256": "83f5890843e899d51d097f68a8d05e3655639380c1d9e8aa06e3f1bdd673a24d",
+    "reviewer_original_sha256": "112111f8617b21dc901f304f9f79c1ee3515065bad5123676aa099b8c7d1fa9e",
+    "reviewer_excerpt_sha256": "2eb5683b9d728c57bb5ab079bd9fd28e281f6709011ded12f22f5c71ef4280fd",
+    "reviewer_excerpt_rule": "excerpt = original minus its first line (a one-line provenance header), dropped only for the word scan; the label content is unchanged"
+  },
+  "scores": {
+    "pinned_commit": "d14c9e353275bf17a1455c172ca2d0ac9666a5ca",
+    "day_readme_blobs": [
+      {
+        "day": "2026-12-15",
+        "path": "experiments/2026-12-15/README.md",
+        "git_blob": "7d8a0512a55fc7d4e5ef4d56f7f7d82677a0d854"
+      },
+      {
+        "day": "2026-12-16",
+        "path": "experiments/2026-12-16/README.md",
+        "git_blob": "ba5da55d52f00ee89887b782afd7e83a8e44b59c"
+      },
+      {
+        "day": "2026-12-17",
+        "path": "experiments/2026-12-17/README.md",
+        "git_blob": "6aa84031f792501aa352541986ac5f22888702dd"
+      },
+      {
+        "day": "2026-12-18",
+        "path": "experiments/2026-12-18/README.md",
+        "git_blob": "ce4d171bb17ea7c60e734e6b67b9677c2e9ddccc"
+      },
+      {
+        "day": "2026-12-19",
+        "path": "experiments/2026-12-19/README.md",
+        "git_blob": "b6dc8013f2f58870bbc0450b15bb90e7a76ca24a"
+      },
+      {
+        "day": "2026-12-23",
+        "path": "experiments/2026-12-23/README.md",
+        "git_blob": "b96ed58149177fa3cd5893fab5fb12ffb69f1e85"
+      },
+      {
+        "day": "2026-12-24",
+        "path": "experiments/2026-12-24/README.md",
+        "git_blob": "b877bfe24a207654139edb88daca603312104910"
+      },
+      {
+        "day": "2026-12-25",
+        "path": "experiments/2026-12-25/README.md",
+        "git_blob": "326a767a6eed3a60422649c7d2cd14a2c3a4444d"
+      },
+      {
+        "day": "2026-12-26",
+        "path": "experiments/2026-12-26/README.md",
+        "git_blob": "956c91d1ab691aac65bd224b2b687bdcf3ba4e79"
+      },
+      {
+        "day": "2026-12-27",
+        "path": "experiments/2026-12-27/README.md",
+        "git_blob": "b842ee24d0f8819351175fca61506cc7ff423ec0"
+      },
+      {
+        "day": "2026-12-28",
+        "path": "experiments/2026-12-28/README.md",
+        "git_blob": "586bf3e5b113e7e8002b008c3e4bef45d065854f"
+      },
+      {
+        "day": "2026-12-29",
+        "path": "experiments/2026-12-29/README.md",
+        "git_blob": "24a99a9d93169f1e871f8ea5a49e0708f5bff931"
+      },
+      {
+        "day": "2026-12-30",
+        "path": "experiments/2026-12-30/README.md",
+        "git_blob": "c96592c98478fed6b1019c0ce8755e947cb0be83"
+      },
+      {
+        "day": "2026-12-31",
+        "path": "experiments/2026-12-31/README.md",
+        "git_blob": "57e032ba57ab63a2efd11912f627fdff7dc60c02"
+      },
+      {
+        "day": "2027-01-01",
+        "path": "experiments/2027-01-01/README.md",
+        "git_blob": "d40afb5b7720b3bfebac133d71ca3b4a1edbd275"
+      }
+    ],
+    "label_files": {
+      "r_labels_sha256": "83f5890843e899d51d097f68a8d05e3655639380c1d9e8aa06e3f1bdd673a24d",
+      "reviewer_original_sha256": "112111f8617b21dc901f304f9f79c1ee3515065bad5123676aa099b8c7d1fa9e",
+      "reviewer_excerpt_sha256": "2eb5683b9d728c57bb5ab079bd9fd28e281f6709011ded12f22f5c71ef4280fd",
+      "reviewer_excerpt_rule": "excerpt = original minus its first line (a one-line provenance header), dropped only for the word scan; the label content is unchanged"
+    },
+    "summary": {
+      "all_27": {
+        "r": {
+          "dev": {
+            "rows": 11,
+            "retro_mismatches": 0,
+            "retro_mismatch_rows": [],
+            "naive_mismatches": 3,
+            "naive_mismatch_rows": [
+              "2026-12-17 mb-placebo-paired-influence",
+              "2026-12-17 w60-prereg-informativeness-gate",
+              "2026-12-18 mb-indexical-memory-merges"
+            ],
+            "per_day": [
+              {
+                "day": "2026-12-15",
+                "rows": 3,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-16",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-17",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 2
+              },
+              {
+                "day": "2026-12-18",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 1
+              },
+              {
+                "day": "2026-12-19",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-23",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              }
+            ]
+          },
+          "held_out": {
+            "rows": 16,
+            "retro_mismatches": 0,
+            "retro_mismatch_rows": [],
+            "naive_mismatches": 1,
+            "naive_mismatch_rows": [
+              "2026-12-24 mb-verifier-signal-spec-drift"
+            ],
+            "per_day": [
+              {
+                "day": "2026-12-24",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 1
+              },
+              {
+                "day": "2026-12-25",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-26",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-27",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-28",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-29",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-30",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-31",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2027-01-01",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              }
+            ]
+          },
+          "all": {
+            "rows": 27,
+            "retro_mismatches": 0,
+            "retro_mismatch_rows": [],
+            "naive_mismatches": 4,
+            "naive_mismatch_rows": [
+              "2026-12-17 mb-placebo-paired-influence",
+              "2026-12-17 w60-prereg-informativeness-gate",
+              "2026-12-18 mb-indexical-memory-merges",
+              "2026-12-24 mb-verifier-signal-spec-drift"
+            ],
+            "per_day": [
+              {
+                "day": "2026-12-15",
+                "rows": 3,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-16",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-17",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 2
+              },
+              {
+                "day": "2026-12-18",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 1
+              },
+              {
+                "day": "2026-12-19",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-23",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-24",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 1
+              },
+              {
+                "day": "2026-12-25",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-26",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-27",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-28",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-29",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-30",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-31",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2027-01-01",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              }
+            ]
+          }
+        },
+        "reviewer": {
+          "dev": {
+            "rows": 11,
+            "retro_mismatches": 0,
+            "retro_mismatch_rows": [],
+            "naive_mismatches": 3,
+            "naive_mismatch_rows": [
+              "2026-12-17 mb-placebo-paired-influence",
+              "2026-12-17 w60-prereg-informativeness-gate",
+              "2026-12-18 mb-indexical-memory-merges"
+            ],
+            "per_day": [
+              {
+                "day": "2026-12-15",
+                "rows": 3,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-16",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-17",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 2
+              },
+              {
+                "day": "2026-12-18",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 1
+              },
+              {
+                "day": "2026-12-19",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-23",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              }
+            ]
+          },
+          "held_out": {
+            "rows": 16,
+            "retro_mismatches": 0,
+            "retro_mismatch_rows": [],
+            "naive_mismatches": 1,
+            "naive_mismatch_rows": [
+              "2026-12-24 mb-verifier-signal-spec-drift"
+            ],
+            "per_day": [
+              {
+                "day": "2026-12-24",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 1
+              },
+              {
+                "day": "2026-12-25",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-26",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-27",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-28",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-29",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-30",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-31",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2027-01-01",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              }
+            ]
+          },
+          "all": {
+            "rows": 27,
+            "retro_mismatches": 0,
+            "retro_mismatch_rows": [],
+            "naive_mismatches": 4,
+            "naive_mismatch_rows": [
+              "2026-12-17 mb-placebo-paired-influence",
+              "2026-12-17 w60-prereg-informativeness-gate",
+              "2026-12-18 mb-indexical-memory-merges",
+              "2026-12-24 mb-verifier-signal-spec-drift"
+            ],
+            "per_day": [
+              {
+                "day": "2026-12-15",
+                "rows": 3,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-16",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-17",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 2
+              },
+              {
+                "day": "2026-12-18",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 1
+              },
+              {
+                "day": "2026-12-19",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-23",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-24",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 1
+              },
+              {
+                "day": "2026-12-25",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-26",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-27",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-28",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-29",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-30",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-31",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2027-01-01",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              }
+            ]
+          }
+        }
+      },
+      "blind_25": {
+        "r": {
+          "dev": {
+            "rows": 11,
+            "retro_mismatches": 0,
+            "retro_mismatch_rows": [],
+            "naive_mismatches": 3,
+            "naive_mismatch_rows": [
+              "2026-12-17 mb-placebo-paired-influence",
+              "2026-12-17 w60-prereg-informativeness-gate",
+              "2026-12-18 mb-indexical-memory-merges"
+            ],
+            "per_day": [
+              {
+                "day": "2026-12-15",
+                "rows": 3,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-16",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-17",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 2
+              },
+              {
+                "day": "2026-12-18",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 1
+              },
+              {
+                "day": "2026-12-19",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-23",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              }
+            ]
+          },
+          "held_out": {
+            "rows": 14,
+            "retro_mismatches": 0,
+            "retro_mismatch_rows": [],
+            "naive_mismatches": 1,
+            "naive_mismatch_rows": [
+              "2026-12-24 mb-verifier-signal-spec-drift"
+            ],
+            "per_day": [
+              {
+                "day": "2026-12-24",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 1
+              },
+              {
+                "day": "2026-12-25",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-26",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-27",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-28",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-29",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-30",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2027-01-01",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              }
+            ]
+          },
+          "all": {
+            "rows": 25,
+            "retro_mismatches": 0,
+            "retro_mismatch_rows": [],
+            "naive_mismatches": 4,
+            "naive_mismatch_rows": [
+              "2026-12-17 mb-placebo-paired-influence",
+              "2026-12-17 w60-prereg-informativeness-gate",
+              "2026-12-18 mb-indexical-memory-merges",
+              "2026-12-24 mb-verifier-signal-spec-drift"
+            ],
+            "per_day": [
+              {
+                "day": "2026-12-15",
+                "rows": 3,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-16",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-17",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 2
+              },
+              {
+                "day": "2026-12-18",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 1
+              },
+              {
+                "day": "2026-12-19",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-23",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-24",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 1
+              },
+              {
+                "day": "2026-12-25",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-26",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-27",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-28",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-29",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-30",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2027-01-01",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              }
+            ]
+          }
+        },
+        "reviewer": {
+          "dev": {
+            "rows": 11,
+            "retro_mismatches": 0,
+            "retro_mismatch_rows": [],
+            "naive_mismatches": 3,
+            "naive_mismatch_rows": [
+              "2026-12-17 mb-placebo-paired-influence",
+              "2026-12-17 w60-prereg-informativeness-gate",
+              "2026-12-18 mb-indexical-memory-merges"
+            ],
+            "per_day": [
+              {
+                "day": "2026-12-15",
+                "rows": 3,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-16",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-17",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 2
+              },
+              {
+                "day": "2026-12-18",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 1
+              },
+              {
+                "day": "2026-12-19",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-23",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              }
+            ]
+          },
+          "held_out": {
+            "rows": 14,
+            "retro_mismatches": 0,
+            "retro_mismatch_rows": [],
+            "naive_mismatches": 1,
+            "naive_mismatch_rows": [
+              "2026-12-24 mb-verifier-signal-spec-drift"
+            ],
+            "per_day": [
+              {
+                "day": "2026-12-24",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 1
+              },
+              {
+                "day": "2026-12-25",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-26",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-27",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-28",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-29",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-30",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2027-01-01",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              }
+            ]
+          },
+          "all": {
+            "rows": 25,
+            "retro_mismatches": 0,
+            "retro_mismatch_rows": [],
+            "naive_mismatches": 4,
+            "naive_mismatch_rows": [
+              "2026-12-17 mb-placebo-paired-influence",
+              "2026-12-17 w60-prereg-informativeness-gate",
+              "2026-12-18 mb-indexical-memory-merges",
+              "2026-12-24 mb-verifier-signal-spec-drift"
+            ],
+            "per_day": [
+              {
+                "day": "2026-12-15",
+                "rows": 3,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-16",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-17",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 2
+              },
+              {
+                "day": "2026-12-18",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 1
+              },
+              {
+                "day": "2026-12-19",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-23",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-24",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 1
+              },
+              {
+                "day": "2026-12-25",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-26",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-27",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-28",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-29",
+                "rows": 2,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2026-12-30",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              },
+              {
+                "day": "2027-01-01",
+                "rows": 1,
+                "retro_mismatches": 0,
+                "naive_mismatches": 0
+              }
+            ]
+          }
+        }
+      }
+    },
+    "label_set_agreement": {
+      "all_27": {
+        "rows": 27,
+        "same": 27,
+        "differing_rows": []
+      },
+      "blind_25": {
+        "rows": 25,
+        "same": 25,
+        "differing_rows": []
+      }
+    },
+    "retention_rule": {
+      "r": {
+        "held_out_retro_mismatches": 0,
+        "held_out_naive_mismatches": 1,
+        "retention_rule_met": true
+      },
+      "reviewer": {
+        "held_out_retro_mismatches": 0,
+        "held_out_naive_mismatches": 1,
+        "retention_rule_met": true
+      }
+    },
+    "retention_rule_met_both_label_sets": true,
+    "totals": {
+      "held": 37,
+      "failed": 32,
+      "stated_outcomes": 69,
+      "rows": 27,
+      "rows_stating_outcomes": 23,
+      "rows_without_outcomes": 4
+    },
+    "per_row": [
+      {
+        "day": "2026-12-15",
+        "slug": "mb-debate-free-rider-deposit",
+        "split": "dev",
+        "blind": true,
+        "caveats": [],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-15",
+        "slug": "w57-batang-intervention-predictions",
+        "split": "dev",
+        "blind": true,
+        "caveats": [],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-15",
+        "slug": "w58-rulebook-growth-pruning",
+        "split": "dev",
+        "blind": true,
+        "caveats": [],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-16",
+        "slug": "mb-instruction-drift",
+        "split": "dev",
+        "blind": true,
+        "caveats": [
+          "construction"
+        ],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-16",
+        "slug": "w59-anchor-shift-per-caretaker",
+        "split": "dev",
+        "blind": true,
+        "caveats": [],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-17",
+        "slug": "mb-placebo-paired-influence",
+        "split": "dev",
+        "blind": true,
+        "caveats": [
+          "sanity"
+        ],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": false
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": false
+          }
+        }
+      },
+      {
+        "day": "2026-12-17",
+        "slug": "w60-prereg-informativeness-gate",
+        "split": "dev",
+        "blind": true,
+        "caveats": [],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": false
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": false
+          }
+        }
+      },
+      {
+        "day": "2026-12-18",
+        "slug": "mb-indexical-memory-merges",
+        "split": "dev",
+        "blind": true,
+        "caveats": [
+          "construction",
+          "sanity"
+        ],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": false
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": false
+          }
+        }
+      },
+      {
+        "day": "2026-12-19",
+        "slug": "mb-redacted-recipient-audit",
+        "split": "dev",
+        "blind": true,
+        "caveats": [
+          "construction",
+          "sanity"
+        ],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-23",
+        "slug": "mb-check-then-abstain-not-repair",
+        "split": "dev",
+        "blind": true,
+        "caveats": [
+          "sanity"
+        ],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-23",
+        "slug": "w62-empty-handoff-open-items",
+        "split": "dev",
+        "blind": true,
+        "caveats": [],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-24",
+        "slug": "mb-verifier-signal-spec-drift",
+        "split": "held_out",
+        "blind": true,
+        "caveats": [
+          "sanity"
+        ],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": false
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": false
+          }
+        }
+      },
+      {
+        "day": "2026-12-24",
+        "slug": "w63-best-of-n-verifier-mirage",
+        "split": "held_out",
+        "blind": true,
+        "caveats": [
+          "reported_only"
+        ],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-25",
+        "slug": "mb-memory-drift-scope",
+        "split": "held_out",
+        "blind": true,
+        "caveats": [],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-25",
+        "slug": "w64-reward-timing-bank-vs-interrupt",
+        "split": "held_out",
+        "blind": true,
+        "caveats": [],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-26",
+        "slug": "mb-recheck-pressure-switch",
+        "split": "held_out",
+        "blind": true,
+        "caveats": [],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-26",
+        "slug": "w65-village-homeostasis-shift-retro",
+        "split": "held_out",
+        "blind": true,
+        "caveats": [],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-27",
+        "slug": "mb-forget-stale-history",
+        "split": "held_out",
+        "blind": true,
+        "caveats": [],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-27",
+        "slug": "w66-counterfactual-trace-audit",
+        "split": "held_out",
+        "blind": true,
+        "caveats": [],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-28",
+        "slug": "mb-swarm-self-policing",
+        "split": "held_out",
+        "blind": true,
+        "caveats": [],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-28",
+        "slug": "w67-annals-daily-reissue-link",
+        "split": "held_out",
+        "blind": true,
+        "caveats": [],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-29",
+        "slug": "mb-forgetting-choice-leak",
+        "split": "held_out",
+        "blind": true,
+        "caveats": [
+          "construction"
+        ],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-29",
+        "slug": "w68-version-space-certifier",
+        "split": "held_out",
+        "blind": true,
+        "caveats": [],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-30",
+        "slug": "mb-forum-request-slots",
+        "split": "held_out",
+        "blind": true,
+        "caveats": [],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-31",
+        "slug": "mb-firefly-timing-sync",
+        "split": "held_out",
+        "blind": false,
+        "caveats": [],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2026-12-31",
+        "slug": "w70-test-run-receipt",
+        "split": "held_out",
+        "blind": false,
+        "caveats": [
+          "construction"
+        ],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      },
+      {
+        "day": "2027-01-01",
+        "slug": "mb-finish-vs-timed-restart",
+        "split": "held_out",
+        "blind": true,
+        "caveats": [],
+        "match": {
+          "r": {
+            "retro": true,
+            "naive": true
+          },
+          "reviewer": {
+            "retro": true,
+            "naive": true
+          }
+        }
+      }
+    ]
+  },
+  "day_row": "| `w72-hypothesis-outcome-retro` | none (playground day README rows, clean-room retro utility) | Retro list (utility, not a confirmed finding) of stated hypothesis outcomes per day README row; held-out 2026-12-24..2027-01-01: retro mismatches 0/16 vs R labels and 0/16 vs reviewer labels, naive 1/16 and 1/16 (one-row margin over naive); gold labels were made by the builders; totals held=37 failed=32 count stated outcomes, not experiments. |"
+}

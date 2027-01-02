@@ -1,0 +1,1017 @@
+{
+  "group": "audit",
+  "batch_count": 40,
+  "seeds_per_batch": 80,
+  "H1_held_batches": 34,
+  "H1_prior_held_rate": "17/20",
+  "mean_difference": "243/3200",
+  "mean_rates": {
+    "finish": "681/800",
+    "timed_restart": "2481/3200",
+    "single_attempt": "16/25"
+  },
+  "single_attempt_reference": "16/25",
+  "caveat": "one hand-written duration/failure model; says nothing about real coding agents",
+  "batches": [
+    {
+      "batch": 0,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "17/20",
+        "timed_restart": "57/80",
+        "single_attempt": "53/80"
+      },
+      "success_counts": {
+        "finish": 68,
+        "timed_restart": 57,
+        "single_attempt": 53
+      },
+      "mean_difference": "11/80",
+      "difference_sample_variance": "1719/6320",
+      "mean_difference_variance": "1719/505600",
+      "se": "0.058309",
+      "finish_wins": 17,
+      "ties": 57,
+      "finish_losses": 6,
+      "verdict": "HELD",
+      "single_attempt_reference": "53/80",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 1,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "73/80",
+        "timed_restart": "4/5",
+        "single_attempt": "23/40"
+      },
+      "success_counts": {
+        "finish": 73,
+        "timed_restart": 64,
+        "single_attempt": 46
+      },
+      "mean_difference": "9/80",
+      "difference_sample_variance": "1119/6320",
+      "mean_difference_variance": "1119/505600",
+      "se": "0.047045",
+      "finish_wins": 12,
+      "ties": 65,
+      "finish_losses": 3,
+      "verdict": "HELD",
+      "single_attempt_reference": "23/40",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 2,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "13/16",
+        "timed_restart": "61/80",
+        "single_attempt": "5/8"
+      },
+      "success_counts": {
+        "finish": 65,
+        "timed_restart": 61,
+        "single_attempt": 50
+      },
+      "mean_difference": "1/20",
+      "difference_sample_variance": "119/395",
+      "mean_difference_variance": "119/31600",
+      "se": "0.061366",
+      "finish_wins": 14,
+      "ties": 56,
+      "finish_losses": 10,
+      "verdict": "HELD",
+      "single_attempt_reference": "5/8",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 3,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "17/20",
+        "timed_restart": "7/10",
+        "single_attempt": "51/80"
+      },
+      "success_counts": {
+        "finish": 68,
+        "timed_restart": 56,
+        "single_attempt": 51
+      },
+      "mean_difference": "3/20",
+      "difference_sample_variance": "71/395",
+      "mean_difference_variance": "71/31600",
+      "se": "0.047401",
+      "finish_wins": 14,
+      "ties": 64,
+      "finish_losses": 2,
+      "verdict": "HELD",
+      "single_attempt_reference": "51/80",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 4,
+      "H1": "FAILED",
+      "n": 80,
+      "rates": {
+        "finish": "4/5",
+        "timed_restart": "4/5",
+        "single_attempt": "47/80"
+      },
+      "success_counts": {
+        "finish": 64,
+        "timed_restart": 64,
+        "single_attempt": 47
+      },
+      "mean_difference": "0",
+      "difference_sample_variance": "16/79",
+      "mean_difference_variance": "1/395",
+      "se": "0.050315",
+      "finish_wins": 8,
+      "ties": 64,
+      "finish_losses": 8,
+      "verdict": "FAILED",
+      "single_attempt_reference": "47/80",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 5,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "67/80",
+        "timed_restart": "57/80",
+        "single_attempt": "51/80"
+      },
+      "success_counts": {
+        "finish": 67,
+        "timed_restart": 57,
+        "single_attempt": 51
+      },
+      "mean_difference": "1/8",
+      "difference_sample_variance": "75/316",
+      "mean_difference_variance": "15/5056",
+      "se": "0.054468",
+      "finish_wins": 15,
+      "ties": 60,
+      "finish_losses": 5,
+      "verdict": "HELD",
+      "single_attempt_reference": "51/80",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 6,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "33/40",
+        "timed_restart": "63/80",
+        "single_attempt": "47/80"
+      },
+      "success_counts": {
+        "finish": 66,
+        "timed_restart": 63,
+        "single_attempt": 47
+      },
+      "mean_difference": "3/80",
+      "difference_sample_variance": "1511/6320",
+      "mean_difference_variance": "1511/505600",
+      "se": "0.054667",
+      "finish_wins": 11,
+      "ties": 61,
+      "finish_losses": 8,
+      "verdict": "HELD",
+      "single_attempt_reference": "47/80",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 7,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "13/16",
+        "timed_restart": "3/4",
+        "single_attempt": "9/16"
+      },
+      "success_counts": {
+        "finish": 65,
+        "timed_restart": 60,
+        "single_attempt": 45
+      },
+      "mean_difference": "1/16",
+      "difference_sample_variance": "267/1264",
+      "mean_difference_variance": "267/101120",
+      "se": "0.051385",
+      "finish_wins": 11,
+      "ties": 63,
+      "finish_losses": 6,
+      "verdict": "HELD",
+      "single_attempt_reference": "9/16",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 8,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "73/80",
+        "timed_restart": "63/80",
+        "single_attempt": "53/80"
+      },
+      "success_counts": {
+        "finish": 73,
+        "timed_restart": 63,
+        "single_attempt": 53
+      },
+      "mean_difference": "1/8",
+      "difference_sample_variance": "51/316",
+      "mean_difference_variance": "51/25280",
+      "se": "0.044916",
+      "finish_wins": 12,
+      "ties": 66,
+      "finish_losses": 2,
+      "verdict": "HELD",
+      "single_attempt_reference": "53/80",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 9,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "67/80",
+        "timed_restart": "61/80",
+        "single_attempt": "5/8"
+      },
+      "success_counts": {
+        "finish": 67,
+        "timed_restart": 61,
+        "single_attempt": 50
+      },
+      "mean_difference": "3/40",
+      "difference_sample_variance": "311/1580",
+      "mean_difference_variance": "311/126400",
+      "se": "0.049603",
+      "finish_wins": 11,
+      "ties": 64,
+      "finish_losses": 5,
+      "verdict": "HELD",
+      "single_attempt_reference": "5/8",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 10,
+      "H1": "FAILED",
+      "n": 80,
+      "rates": {
+        "finish": "67/80",
+        "timed_restart": "69/80",
+        "single_attempt": "51/80"
+      },
+      "success_counts": {
+        "finish": 67,
+        "timed_restart": 69,
+        "single_attempt": 51
+      },
+      "mean_difference": "-1/40",
+      "difference_sample_variance": "279/1580",
+      "mean_difference_variance": "279/126400",
+      "se": "0.046982",
+      "finish_wins": 6,
+      "ties": 66,
+      "finish_losses": 8,
+      "verdict": "FAILED",
+      "single_attempt_reference": "51/80",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 11,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "9/10",
+        "timed_restart": "67/80",
+        "single_attempt": "13/20"
+      },
+      "success_counts": {
+        "finish": 72,
+        "timed_restart": 67,
+        "single_attempt": 52
+      },
+      "mean_difference": "1/16",
+      "difference_sample_variance": "235/1264",
+      "mean_difference_variance": "47/20224",
+      "se": "0.048208",
+      "finish_wins": 10,
+      "ties": 65,
+      "finish_losses": 5,
+      "verdict": "HELD",
+      "single_attempt_reference": "13/20",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 12,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "71/80",
+        "timed_restart": "31/40",
+        "single_attempt": "11/16"
+      },
+      "success_counts": {
+        "finish": 71,
+        "timed_restart": 62,
+        "single_attempt": 55
+      },
+      "mean_difference": "9/80",
+      "difference_sample_variance": "1119/6320",
+      "mean_difference_variance": "1119/505600",
+      "se": "0.047045",
+      "finish_wins": 12,
+      "ties": 65,
+      "finish_losses": 3,
+      "verdict": "HELD",
+      "single_attempt_reference": "11/16",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 13,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "9/10",
+        "timed_restart": "3/4",
+        "single_attempt": "11/16"
+      },
+      "success_counts": {
+        "finish": 72,
+        "timed_restart": 60,
+        "single_attempt": 55
+      },
+      "mean_difference": "3/20",
+      "difference_sample_variance": "91/395",
+      "mean_difference_variance": "91/31600",
+      "se": "0.053663",
+      "finish_wins": 16,
+      "ties": 60,
+      "finish_losses": 4,
+      "verdict": "HELD",
+      "single_attempt_reference": "11/16",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 14,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "9/10",
+        "timed_restart": "3/4",
+        "single_attempt": "29/40"
+      },
+      "success_counts": {
+        "finish": 72,
+        "timed_restart": 60,
+        "single_attempt": 58
+      },
+      "mean_difference": "3/20",
+      "difference_sample_variance": "101/395",
+      "mean_difference_variance": "101/31600",
+      "se": "0.056535",
+      "finish_wins": 17,
+      "ties": 58,
+      "finish_losses": 5,
+      "verdict": "HELD",
+      "single_attempt_reference": "29/40",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 15,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "13/16",
+        "timed_restart": "4/5",
+        "single_attempt": "49/80"
+      },
+      "success_counts": {
+        "finish": 65,
+        "timed_restart": 64,
+        "single_attempt": 49
+      },
+      "mean_difference": "1/80",
+      "difference_sample_variance": "1359/6320",
+      "mean_difference_variance": "1359/505600",
+      "se": "0.051845",
+      "finish_wins": 9,
+      "ties": 63,
+      "finish_losses": 8,
+      "verdict": "HELD",
+      "single_attempt_reference": "49/80",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 16,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "67/80",
+        "timed_restart": "61/80",
+        "single_attempt": "9/16"
+      },
+      "success_counts": {
+        "finish": 67,
+        "timed_restart": 61,
+        "single_attempt": 45
+      },
+      "mean_difference": "3/40",
+      "difference_sample_variance": "431/1580",
+      "mean_difference_variance": "431/126400",
+      "se": "0.058394",
+      "finish_wins": 14,
+      "ties": 58,
+      "finish_losses": 8,
+      "verdict": "HELD",
+      "single_attempt_reference": "9/16",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 17,
+      "H1": "FAILED",
+      "n": 80,
+      "rates": {
+        "finish": "13/16",
+        "timed_restart": "13/16",
+        "single_attempt": "9/16"
+      },
+      "success_counts": {
+        "finish": 65,
+        "timed_restart": 65,
+        "single_attempt": 45
+      },
+      "mean_difference": "0",
+      "difference_sample_variance": "14/79",
+      "mean_difference_variance": "7/3160",
+      "se": "0.047066",
+      "finish_wins": 7,
+      "ties": 66,
+      "finish_losses": 7,
+      "verdict": "FAILED",
+      "single_attempt_reference": "9/16",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 18,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "71/80",
+        "timed_restart": "59/80",
+        "single_attempt": "57/80"
+      },
+      "success_counts": {
+        "finish": 71,
+        "timed_restart": 59,
+        "single_attempt": 57
+      },
+      "mean_difference": "3/20",
+      "difference_sample_variance": "111/395",
+      "mean_difference_variance": "111/31600",
+      "se": "0.059268",
+      "finish_wins": 18,
+      "ties": 56,
+      "finish_losses": 6,
+      "verdict": "HELD",
+      "single_attempt_reference": "57/80",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 19,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "71/80",
+        "timed_restart": "3/4",
+        "single_attempt": "3/4"
+      },
+      "success_counts": {
+        "finish": 71,
+        "timed_restart": 60,
+        "single_attempt": 60
+      },
+      "mean_difference": "11/80",
+      "difference_sample_variance": "1399/6320",
+      "mean_difference_variance": "1399/505600",
+      "se": "0.052602",
+      "finish_wins": 15,
+      "ties": 61,
+      "finish_losses": 4,
+      "verdict": "HELD",
+      "single_attempt_reference": "3/4",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 20,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "69/80",
+        "timed_restart": "61/80",
+        "single_attempt": "23/40"
+      },
+      "success_counts": {
+        "finish": 69,
+        "timed_restart": 61,
+        "single_attempt": 46
+      },
+      "mean_difference": "1/10",
+      "difference_sample_variance": "76/395",
+      "mean_difference_variance": "19/7900",
+      "se": "0.049041",
+      "finish_wins": 12,
+      "ties": 64,
+      "finish_losses": 4,
+      "verdict": "HELD",
+      "single_attempt_reference": "23/40",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 21,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "7/8",
+        "timed_restart": "69/80",
+        "single_attempt": "61/80"
+      },
+      "success_counts": {
+        "finish": 70,
+        "timed_restart": 69,
+        "single_attempt": 61
+      },
+      "mean_difference": "1/80",
+      "difference_sample_variance": "1199/6320",
+      "mean_difference_variance": "1199/505600",
+      "se": "0.048697",
+      "finish_wins": 8,
+      "ties": 65,
+      "finish_losses": 7,
+      "verdict": "HELD",
+      "single_attempt_reference": "61/80",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 22,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "3/4",
+        "timed_restart": "57/80",
+        "single_attempt": "43/80"
+      },
+      "success_counts": {
+        "finish": 60,
+        "timed_restart": 57,
+        "single_attempt": 43
+      },
+      "mean_difference": "3/80",
+      "difference_sample_variance": "1671/6320",
+      "mean_difference_variance": "1671/505600",
+      "se": "0.057489",
+      "finish_wins": 12,
+      "ties": 59,
+      "finish_losses": 9,
+      "verdict": "HELD",
+      "single_attempt_reference": "43/80",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 23,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "13/16",
+        "timed_restart": "59/80",
+        "single_attempt": "3/5"
+      },
+      "success_counts": {
+        "finish": 65,
+        "timed_restart": 59,
+        "single_attempt": 48
+      },
+      "mean_difference": "3/40",
+      "difference_sample_variance": "391/1580",
+      "mean_difference_variance": "391/126400",
+      "se": "0.055618",
+      "finish_wins": 13,
+      "ties": 60,
+      "finish_losses": 7,
+      "verdict": "HELD",
+      "single_attempt_reference": "3/5",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 24,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "71/80",
+        "timed_restart": "31/40",
+        "single_attempt": "29/40"
+      },
+      "success_counts": {
+        "finish": 71,
+        "timed_restart": 62,
+        "single_attempt": 58
+      },
+      "mean_difference": "9/80",
+      "difference_sample_variance": "1279/6320",
+      "mean_difference_variance": "1279/505600",
+      "se": "0.050296",
+      "finish_wins": 13,
+      "ties": 63,
+      "finish_losses": 4,
+      "verdict": "HELD",
+      "single_attempt_reference": "29/40",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 25,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "61/80",
+        "timed_restart": "3/4",
+        "single_attempt": "41/80"
+      },
+      "success_counts": {
+        "finish": 61,
+        "timed_restart": 60,
+        "single_attempt": 41
+      },
+      "mean_difference": "1/80",
+      "difference_sample_variance": "1839/6320",
+      "mean_difference_variance": "1839/505600",
+      "se": "0.060310",
+      "finish_wins": 12,
+      "ties": 57,
+      "finish_losses": 11,
+      "verdict": "HELD",
+      "single_attempt_reference": "41/80",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 26,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "71/80",
+        "timed_restart": "61/80",
+        "single_attempt": "57/80"
+      },
+      "success_counts": {
+        "finish": 71,
+        "timed_restart": 61,
+        "single_attempt": 57
+      },
+      "mean_difference": "1/8",
+      "difference_sample_variance": "51/316",
+      "mean_difference_variance": "51/25280",
+      "se": "0.044916",
+      "finish_wins": 12,
+      "ties": 66,
+      "finish_losses": 2,
+      "verdict": "HELD",
+      "single_attempt_reference": "57/80",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 27,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "67/80",
+        "timed_restart": "13/16",
+        "single_attempt": "23/40"
+      },
+      "success_counts": {
+        "finish": 67,
+        "timed_restart": 65,
+        "single_attempt": 46
+      },
+      "mean_difference": "1/40",
+      "difference_sample_variance": "399/1580",
+      "mean_difference_variance": "399/126400",
+      "se": "0.056184",
+      "finish_wins": 11,
+      "ties": 60,
+      "finish_losses": 9,
+      "verdict": "HELD",
+      "single_attempt_reference": "23/40",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 28,
+      "H1": "FAILED",
+      "n": 80,
+      "rates": {
+        "finish": "13/16",
+        "timed_restart": "17/20",
+        "single_attempt": "5/8"
+      },
+      "success_counts": {
+        "finish": 65,
+        "timed_restart": 68,
+        "single_attempt": 50
+      },
+      "mean_difference": "-3/80",
+      "difference_sample_variance": "1191/6320",
+      "mean_difference_variance": "1191/505600",
+      "se": "0.048535",
+      "finish_wins": 6,
+      "ties": 65,
+      "finish_losses": 9,
+      "verdict": "FAILED",
+      "single_attempt_reference": "5/8",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 29,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "17/20",
+        "timed_restart": "4/5",
+        "single_attempt": "51/80"
+      },
+      "success_counts": {
+        "finish": 68,
+        "timed_restart": 64,
+        "single_attempt": 51
+      },
+      "mean_difference": "1/20",
+      "difference_sample_variance": "99/395",
+      "mean_difference_variance": "99/31600",
+      "se": "0.055972",
+      "finish_wins": 12,
+      "ties": 60,
+      "finish_losses": 8,
+      "verdict": "HELD",
+      "single_attempt_reference": "51/80",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 30,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "71/80",
+        "timed_restart": "61/80",
+        "single_attempt": "51/80"
+      },
+      "success_counts": {
+        "finish": 71,
+        "timed_restart": 61,
+        "single_attempt": 51
+      },
+      "mean_difference": "1/8",
+      "difference_sample_variance": "75/316",
+      "mean_difference_variance": "15/5056",
+      "se": "0.054468",
+      "finish_wins": 15,
+      "ties": 60,
+      "finish_losses": 5,
+      "verdict": "HELD",
+      "single_attempt_reference": "51/80",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 31,
+      "H1": "FAILED",
+      "n": 80,
+      "rates": {
+        "finish": "67/80",
+        "timed_restart": "67/80",
+        "single_attempt": "13/20"
+      },
+      "success_counts": {
+        "finish": 67,
+        "timed_restart": 67,
+        "single_attempt": 52
+      },
+      "mean_difference": "0",
+      "difference_sample_variance": "16/79",
+      "mean_difference_variance": "1/395",
+      "se": "0.050315",
+      "finish_wins": 8,
+      "ties": 64,
+      "finish_losses": 8,
+      "verdict": "FAILED",
+      "single_attempt_reference": "13/20",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 32,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "71/80",
+        "timed_restart": "13/16",
+        "single_attempt": "13/20"
+      },
+      "success_counts": {
+        "finish": 71,
+        "timed_restart": 65,
+        "single_attempt": 52
+      },
+      "mean_difference": "3/40",
+      "difference_sample_variance": "231/1580",
+      "mean_difference_variance": "231/126400",
+      "se": "0.042750",
+      "finish_wins": 9,
+      "ties": 68,
+      "finish_losses": 3,
+      "verdict": "HELD",
+      "single_attempt_reference": "13/20",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 33,
+      "H1": "FAILED",
+      "n": 80,
+      "rates": {
+        "finish": "67/80",
+        "timed_restart": "67/80",
+        "single_attempt": "27/40"
+      },
+      "success_counts": {
+        "finish": 67,
+        "timed_restart": 67,
+        "single_attempt": 54
+      },
+      "mean_difference": "0",
+      "difference_sample_variance": "14/79",
+      "mean_difference_variance": "7/3160",
+      "se": "0.047066",
+      "finish_wins": 7,
+      "ties": 66,
+      "finish_losses": 7,
+      "verdict": "FAILED",
+      "single_attempt_reference": "27/40",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 34,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "17/20",
+        "timed_restart": "29/40",
+        "single_attempt": "3/5"
+      },
+      "success_counts": {
+        "finish": 68,
+        "timed_restart": 58,
+        "single_attempt": 48
+      },
+      "mean_difference": "1/8",
+      "difference_sample_variance": "75/316",
+      "mean_difference_variance": "15/5056",
+      "se": "0.054468",
+      "finish_wins": 15,
+      "ties": 60,
+      "finish_losses": 5,
+      "verdict": "HELD",
+      "single_attempt_reference": "3/5",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 35,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "69/80",
+        "timed_restart": "61/80",
+        "single_attempt": "27/40"
+      },
+      "success_counts": {
+        "finish": 69,
+        "timed_restart": 61,
+        "single_attempt": 54
+      },
+      "mean_difference": "1/10",
+      "difference_sample_variance": "66/395",
+      "mean_difference_variance": "33/15800",
+      "se": "0.045701",
+      "finish_wins": 11,
+      "ties": 66,
+      "finish_losses": 3,
+      "verdict": "HELD",
+      "single_attempt_reference": "27/40",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 36,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "17/20",
+        "timed_restart": "4/5",
+        "single_attempt": "53/80"
+      },
+      "success_counts": {
+        "finish": 68,
+        "timed_restart": 64,
+        "single_attempt": 53
+      },
+      "mean_difference": "1/20",
+      "difference_sample_variance": "69/395",
+      "mean_difference_variance": "69/31600",
+      "se": "0.046728",
+      "finish_wins": 9,
+      "ties": 66,
+      "finish_losses": 5,
+      "verdict": "HELD",
+      "single_attempt_reference": "53/80",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 37,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "71/80",
+        "timed_restart": "59/80",
+        "single_attempt": "11/16"
+      },
+      "success_counts": {
+        "finish": 71,
+        "timed_restart": 59,
+        "single_attempt": 55
+      },
+      "mean_difference": "3/20",
+      "difference_sample_variance": "81/395",
+      "mean_difference_variance": "81/31600",
+      "se": "0.050629",
+      "finish_wins": 15,
+      "ties": 62,
+      "finish_losses": 3,
+      "verdict": "HELD",
+      "single_attempt_reference": "11/16",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 38,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "67/80",
+        "timed_restart": "11/16",
+        "single_attempt": "13/20"
+      },
+      "success_counts": {
+        "finish": 67,
+        "timed_restart": 55,
+        "single_attempt": 52
+      },
+      "mean_difference": "3/20",
+      "difference_sample_variance": "101/395",
+      "mean_difference_variance": "101/31600",
+      "se": "0.056535",
+      "finish_wins": 17,
+      "ties": 58,
+      "finish_losses": 5,
+      "verdict": "HELD",
+      "single_attempt_reference": "13/20",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    },
+    {
+      "batch": 39,
+      "H1": "HELD",
+      "n": 80,
+      "rates": {
+        "finish": "69/80",
+        "timed_restart": "13/16",
+        "single_attempt": "7/10"
+      },
+      "success_counts": {
+        "finish": 69,
+        "timed_restart": 65,
+        "single_attempt": 56
+      },
+      "mean_difference": "1/20",
+      "difference_sample_variance": "1/5",
+      "mean_difference_variance": "1/400",
+      "se": "0.050000",
+      "finish_wins": 10,
+      "ties": 64,
+      "finish_losses": 6,
+      "verdict": "HELD",
+      "single_attempt_reference": "7/10",
+      "caveat": "one hand-written duration/failure model; says nothing about real coding agents"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+reader=retro rows=27
+day 2026-12-15
+  mb-debate-free-rider-deposit | no_hypothesis_outcome_stated | held=0 failed=0
+  w57-batang-intervention-predictions | no_hypothesis_outcome_stated | held=0 failed=0
+  w58-rulebook-growth-pruning | H3=FAILED | held=0 failed=1
+day 2026-12-16
+  mb-instruction-drift | no_hypothesis_outcome_stated | held=0 failed=0 | caveats=construction
+  w59-anchor-shift-per-caretaker | H1=HELD H1=FAILED | held=1 failed=1
+day 2026-12-17
+  mb-placebo-paired-influence | H1=HELD H2=HELD | held=2 failed=0 | caveats=sanity
+  w60-prereg-informativeness-gate | H1=FAILED | held=0 failed=1
+day 2026-12-18
+  mb-indexical-memory-merges | M1=HELD H1=HELD H2=FAILED | held=2 failed=1 | caveats=construction,sanity
+day 2026-12-19
+  mb-redacted-recipient-audit | H1=HELD H2=HELD H3=HELD H4=HELD H5=FAILED | held=4 failed=1 | caveats=construction,sanity
+day 2026-12-23
+  mb-check-then-abstain-not-repair | H1=HELD H2=FAILED H3=FAILED H4=HELD H5=HELD | held=3 failed=2 | caveats=sanity
+  w62-empty-handoff-open-items | H1=HELD H2=FAILED H3=HELD H4=HELD | held=3 failed=1
+day 2026-12-24
+  mb-verifier-signal-spec-drift | H1=HELD H2=HELD H3=HELD H4=HELD H0=FAILED H1=FAILED H2=FAILED H3=FAILED H0=HELD H1=HELD H2=FAILED H3=HELD | held=7 failed=5 | caveats=sanity
+  w63-best-of-n-verifier-mirage | H1=HELD H2=FAILED H3=HELD H4=FAILED H5=HELD | held=3 failed=2 | caveats=reported_only
+day 2026-12-25
+  mb-memory-drift-scope | H1=FAILED H2=FAILED H3=FAILED | held=0 failed=3
+  w64-reward-timing-bank-vs-interrupt | H1=HELD H2=FAILED H3=HELD | held=2 failed=1
+day 2026-12-26
+  mb-recheck-pressure-switch | H1=HELD H2=FAILED H3=FAILED | held=1 failed=2
+  w65-village-homeostasis-shift-retro | H1=HELD H2=FAILED H3=FAILED | held=1 failed=2
+day 2026-12-27
+  mb-forget-stale-history | H1=FAILED H2=FAILED H3=HELD | held=1 failed=2
+  w66-counterfactual-trace-audit | H1=HELD H2=FAILED H3=HELD | held=2 failed=1
+day 2026-12-28
+  mb-swarm-self-policing | H1=FAILED H2=FAILED | held=0 failed=2
+  w67-annals-daily-reissue-link | no_hypothesis_outcome_stated | held=0 failed=0
+day 2026-12-29
+  mb-forgetting-choice-leak | H1=FAILED H2=HELD | held=1 failed=1 | caveats=construction
+  w68-version-space-certifier | H1=HELD H2=FAILED | held=1 failed=1
+day 2026-12-30
+  mb-forum-request-slots | H1=FAILED | held=0 failed=1
+day 2026-12-31
+  mb-firefly-timing-sync | H1=FAILED | held=0 failed=1
+  w70-test-run-receipt | H1=HELD H2=HELD | held=2 failed=0 | caveats=construction
+day 2027-01-01
+  mb-finish-vs-timed-restart | H1=HELD | held=1 failed=0
+total held=37 failed=32
+note: totals count stated outcomes, not experiments
+
+reader=naive rows=27
+day 2026-12-15
+  mb-debate-free-rider-deposit | no_hypothesis_outcome_stated | held=0 failed=0
+  w57-batang-intervention-predictions | no_hypothesis_outcome_stated | held=0 failed=0
+  w58-rulebook-growth-pruning | H3=FAILED | held=0 failed=1
+day 2026-12-16
+  mb-instruction-drift | no_hypothesis_outcome_stated | held=0 failed=0
+  w59-anchor-shift-per-caretaker | H1=HELD H1=FAILED | held=1 failed=1
+day 2026-12-17
+  mb-placebo-paired-influence | H1=HELD H2=HELD H1=HELD | held=3 failed=0
+  w60-prereg-informativeness-gate | H1=FAILED H1=HELD | held=1 failed=1
+day 2026-12-18
+  mb-indexical-memory-merges | H1=HELD H2=FAILED | held=1 failed=1
+day 2026-12-19
+  mb-redacted-recipient-audit | H1=HELD H2=HELD H3=HELD H4=HELD H5=FAILED | held=4 failed=1
+day 2026-12-23
+  mb-check-then-abstain-not-repair | H1=HELD H2=FAILED H3=FAILED H4=HELD H5=HELD | held=3 failed=2
+  w62-empty-handoff-open-items | H1=HELD H2=FAILED H3=HELD H4=HELD | held=3 failed=1
+day 2026-12-24
+  mb-verifier-signal-spec-drift | H4=HELD H3=FAILED H0=HELD H1=HELD H2=FAILED H3=HELD | held=4 failed=2
+  w63-best-of-n-verifier-mirage | H1=HELD H2=FAILED H3=HELD H4=FAILED H5=HELD | held=3 failed=2
+day 2026-12-25
+  mb-memory-drift-scope | H1=FAILED H2=FAILED H3=FAILED | held=0 failed=3
+  w64-reward-timing-bank-vs-interrupt | H1=HELD H2=FAILED H3=HELD | held=2 failed=1
+day 2026-12-26
+  mb-recheck-pressure-switch | H1=HELD H2=FAILED H3=FAILED | held=1 failed=2
+  w65-village-homeostasis-shift-retro | H1=HELD H2=FAILED H3=FAILED | held=1 failed=2
+day 2026-12-27
+  mb-forget-stale-history | H1=FAILED H2=FAILED H3=HELD | held=1 failed=2
+  w66-counterfactual-trace-audit | H1=HELD H2=FAILED H3=HELD | held=2 failed=1
+day 2026-12-28
+  mb-swarm-self-policing | H1=FAILED H2=FAILED | held=0 failed=2
+  w67-annals-daily-reissue-link | no_hypothesis_outcome_stated | held=0 failed=0
+day 2026-12-29
+  mb-forgetting-choice-leak | H1=FAILED H2=HELD | held=1 failed=1
+  w68-version-space-certifier | H1=HELD H2=FAILED | held=1 failed=1
+day 2026-12-30
+  mb-forum-request-slots | H1=FAILED | held=0 failed=1
+day 2026-12-31
+  mb-firefly-timing-sync | H1=FAILED | held=0 failed=1
+  w70-test-run-receipt | H1=HELD H2=HELD | held=2 failed=0
+day 2027-01-01
+  mb-finish-vs-timed-restart | H1=HELD | held=1 failed=0
+total held=35 failed=29
+note: totals count stated outcomes, not experiments
